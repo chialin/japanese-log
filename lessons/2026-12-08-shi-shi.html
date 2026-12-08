@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>〜し、〜し — 把幾個理由疊在一起說</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+<style>
+/* 文法課 — 青碧／松葉綠色票 */
+:root{--paper:#f2f7f0;--paper-deep:#e2ecdf;--ink:#16261c;--ink-soft:#33513e;--ink-mute:#6a8a76;--accent:#3f7a52;--accent-soft:#a8cbb4;--accent-pale:#e0efe4;--line:#cfe1d4;--bg-spot-1:#eaf4e8;--bg-spot-2:#d8ecdc;}
+
+.j-mark{display:inline-block;background:var(--accent-pale);color:var(--accent);font-weight:600;padding:0 4px;border-radius:2px;font-family:'Klee One','Shippori Mincho',serif;}
+
+.lead{margin-bottom:14px;color:var(--ink-soft);font-size:14px;line-height:1.8;}
+
+/* 接法表 */
+.joshi-table{width:100%;border-collapse:collapse;margin:18px 0;background:rgba(255,255,255,.5);font-size:14px;}
+.joshi-table th,.joshi-table td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top;}
+.joshi-table th{background:var(--accent-pale);color:var(--accent);font-family:'Shippori Mincho',serif;font-weight:600;}
+.joshi-table td b{color:var(--accent);}
+.tj{font-family:'Klee One','Shippori Mincho',serif;font-size:15px;}
+.tj .ro{display:block;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:13px;color:var(--ink-mute);}
+
+/* 句型公式 */
+.formula{border:1px solid var(--line);background:rgba(255,255,255,.6);border-radius:8px;padding:18px 20px;margin:16px 0;}
+.formula h4{margin:0 0 10px;font-family:'Shippori Mincho',serif;font-size:16px;color:var(--accent);}
+.fx{font-family:'Klee One','Shippori Mincho',serif;font-size:17px;line-height:2.2;color:var(--ink);}
+.fx b{color:var(--accent);}
+.fx .arw{color:var(--ink-mute);margin:0 8px;}
+
+/* 兩欄對照 */
+.vs-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0;}
+.vs-col{border:1px solid var(--line);background:rgba(255,255,255,.55);padding:16px 18px;border-radius:8px;}
+.vs-col h4{font-family:'Shippori Mincho',serif;font-size:15px;color:var(--accent);margin:0 0 4px;}
+.vs-col .vs-sub{font-size:13px;color:var(--ink-mute);margin-bottom:10px;line-height:1.6;}
+.vs-col ul{margin:0;padding-left:18px;font-size:14px;line-height:2;color:var(--ink-soft);}
+.vs-col .ro{display:block;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:13px;color:var(--ink-mute);line-height:1.5;}
+@media(max-width:560px){.vs-grid{grid-template-columns:1fr;}}
+
+/* Self-Quiz */
+.quiz-box{background:rgba(255,255,255,.7);border:1px solid var(--line);border-left:4px solid var(--accent);padding:16px 20px;margin-top:20px;border-radius:4px;}
+.quiz-title{font-family:'Shippori Mincho',serif;font-size:18px;font-weight:700;color:var(--ink);margin-bottom:10px;}
+.quiz-ol{margin:0;padding-left:20px;color:var(--ink-soft);line-height:1.8;font-size:15px;}
+.quiz-ol li{margin-bottom:14px;}
+.quiz-ans{margin-top:6px;background:var(--paper-deep);padding:8px 14px;border-radius:4px;font-size:14px;color:var(--ink-soft);}
+.quiz-ans summary{cursor:pointer;font-weight:600;color:var(--accent);}
+.quiz-ans p{margin:8px 0 0 0;line-height:1.9;}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@300;400;500;600&family=Klee+One:wght@400;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../shared.css" />
+<script src="../js/site-chrome.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+<site-header></site-header>
+
+  <h1 class="page-title">A<span class="accent">し</span>、B<span class="accent">し</span></h1>
+  <div class="page-meta">文法 · Grammar · 2026 / 12 / 08</div>
+  <p class="page-subtitle">把幾個理由疊在一起說：彼は明るいし、親切だし；新字 咳</p>
+
+  <div class="speed-control">
+    <label for="rate">速度</label>
+    <input type="range" id="rate" min="0.5" max="1.2" step="0.1" value="1">
+    <span class="speed-value" id="rateValue">1.0x</span>
+  </div>
+
+  <div class="tip">
+    <span class="ui-ic ui-tip" aria-hidden="true"></span><strong>讀完這篇可以這樣用</strong><br>
+    想說「他個性開朗，人又親切」「她又咳嗽又發燒」，把好幾個理由或特點一個一個疊上去，日文用 〜し、〜し。讀完這篇可以：
+    <ul class="tip-list">
+      <li>用 Aし、Bし 列出兩三個理由，後面再接結論，說「又 A 又 B，所以…」</li>
+      <li>知道 し 前面放普通形：い形容詞和動詞直接加 し，な形容詞和名詞要加 だし</li>
+      <li>知道說到 し 就停也可以，聽的人會自己接上「所以…」</li>
+      <li>分清楚 から（講一個明確的原因）和 し（疊好幾個理由）</li>
+    </ul>
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="kihon">一、〜し、〜し 是把幾個理由疊在一起說的</div>
+
+  <p class="lead">
+    〜し 的意思接近中文的「又…又…」或「而且…」。它不只是在列事情，還帶著「這些就是理由」的口氣，
+    所以後面常常接一個結論：「他又開朗又親切，所以大家都喜歡他」。
+    <a href="2026-10-29-atarashii-kutsu.html#shi" style="color:var(--accent);">10/29〈新しい靴を買いました〉</a>的會話裡講舊攀岩鞋時說過 きついし、痛いし，用的就是這個 し。
+  </p>
+
+  <div class="formula">
+    <h4>〜し、〜し 的骨架</h4>
+    <div class="fx">
+      普通形＋<b>し</b>、普通形＋<b>し</b>、（結論） <span class="arw">→</span> 又 A 又 B（所以…）
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><span class="ui-ic ui-book" aria-hidden="true"></span>例句</div>
+
+    <div class="word-item" data-text="彼は明るいし、親切だし。">
+      <div class="word-content">
+        <div class="word-ja"><ruby>彼<rt>かれ</rt></ruby>は　<ruby>明<rt>あか</rt></ruby>るい<span class="j-mark">し</span>、<ruby>親<rt>しん</rt>切<rt>せつ</rt></ruby>だ<span class="j-mark">し</span>。</div>
+        <div class="word-romaji">kare wa akarui shi, shinsetsu da shi.</div>
+        <div class="word-meaning">他個性開朗，人又親切。（い形容詞＋な形容詞）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="彼女は咳が出るし、熱があるし。">
+      <div class="word-content">
+        <div class="word-ja"><ruby>彼<rt>かの</rt>女<rt>じょ</rt></ruby>は　<ruby>咳<rt>せき</rt></ruby>が　<ruby>出<rt>で</rt></ruby>る<span class="j-mark">し</span>、<ruby>熱<rt>ねつ</rt></ruby>が　ある<span class="j-mark">し</span>。</div>
+        <div class="word-romaji">kanojo wa seki ga deru shi, netsu ga aru shi.</div>
+        <div class="word-meaning">她又咳嗽，又發燒。（動詞）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="この店は安いし、おいしいし、よく来ます。">
+      <div class="word-content">
+        <div class="word-ja">この<ruby>店<rt>みせ</rt></ruby>は　<ruby>安<rt>やす</rt></ruby>い<span class="j-mark">し</span>、おいしい<span class="j-mark">し</span>、よく　<ruby>来<rt>き</rt></ruby>ます。</div>
+        <div class="word-romaji">kono mise wa yasui shi, oishii shi, yoku kimasu.</div>
+        <div class="word-meaning">這家店又便宜又好吃，我常來。（い形容詞）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="駅から近いし、静かだし、この部屋が好きです。">
+      <div class="word-content">
+        <div class="word-ja"><ruby>駅<rt>えき</rt></ruby>から　<ruby>近<rt>ちか</rt></ruby>い<span class="j-mark">し</span>、<ruby>静<rt>しず</rt></ruby>か<span class="j-mark">だし</span>、この　<ruby>部<rt>へ</rt>屋<rt>や</rt></ruby>が　<ruby>好<rt>す</rt></ruby>きです。</div>
+        <div class="word-romaji">eki kara chikai shi, shizuka da shi, kono heya ga suki desu.</div>
+        <div class="word-meaning">離車站近，又安靜，我喜歡這個房間。（い形容詞＋な形容詞）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="今日は雨だし、寒いし、家にいます。">
+      <div class="word-content">
+        <div class="word-ja"><ruby>今日<rt>きょう</rt></ruby>は　<ruby>雨<rt>あめ</rt></ruby><span class="j-mark">だし</span>、<ruby>寒<rt>さむ</rt></ruby>い<span class="j-mark">し</span>、<ruby>家<rt>いえ</rt></ruby>に　います。</div>
+        <div class="word-romaji">kyou wa ame da shi, samui shi, ie ni imasu.</div>
+        <div class="word-meaning">今天又下雨又冷，我待在家。（名詞＋い形容詞）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+  </div>
+
+  <p class="lead">
+    彼（かれ）和 彼女（かのじょ）在 <a href="2026-05-13-jinshou.html" style="color:var(--accent);">5/13〈人稱代名詞〉</a>學過。
+    明るい 在 <a href="2026-10-27-hantaigo.html" style="color:var(--accent);">10/27〈形容詞的反義詞〉</a>學的是「明亮」，用在人身上就是「個性開朗」，跟中文說人「很陽光」差不多。
+    親切 是 <a href="2026-09-12-na-keiyoushi-meishi.html" style="color:var(--accent);">9/12〈な形容詞＋名詞〉</a>的 親切な先生，它是な形容詞，這一點在第二節很重要。
+    熱があります（發燒）是 <a href="2026-08-14-ne-no-tango.html" style="color:var(--accent);">8/14〈ね・の 開頭的單字〉</a>學的，這裡用的是普通形 熱がある。
+  </p>
+
+  <div class="section">
+    <div class="section-title"><span class="ui-ic ui-book" aria-hidden="true"></span>本課的新字</div>
+
+    <div class="word-item" data-text="咳">
+      <div class="word-content">
+        <div class="word-ja"><ruby>咳<rt>せき</rt></ruby></div>
+        <div class="word-romaji">seki</div>
+        <div class="word-pos">名詞</div>
+        <div class="word-meaning">咳嗽 — 日文說咳嗽是「咳跑出來」：咳が出ます（seki ga demasu）。出る 就是 8/11 學過的 出ます 的原形</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="咳が出ます。">
+      <div class="word-content">
+        <div class="word-ja"><ruby>咳<rt>せき</rt></ruby>が　<ruby>出<rt>で</rt></ruby>ます。</div>
+        <div class="word-romaji">seki ga demasu.</div>
+        <div class="word-meaning">會咳嗽、一直咳 — 普通形是 咳が出る</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+  </div>
+
+  <div class="mnemonic">
+    <span class="mi mi-memo" aria-hidden="true"></span><strong>我的記憶小撇步 — 咳 是「跑出來」的東西</strong><br>
+    中文說「咳嗽」是一個動作，日文把 咳 當成一樣東西，它會從喉嚨「跑出來」，所以動詞用 <span class="compare">出る</span>。
+    同樣的說法還有 熱が出る（發燒）、涙が出る（掉眼淚），身體自己冒出來的東西都用 出る。
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="setsuzoku">二、し 前面要放普通形，な形容詞和名詞要加 だ</div>
+
+  <p class="lead">
+    し 前面一般放普通形，也就是不帶 です・ます 的那個形（有禮貌的版本放在這一節最後）。
+    四種詞的接法分成兩組：い形容詞和動詞直接加 し；な形容詞和名詞要先補一個 だ，再加 し。
+  </p>
+
+  <div class="tbl-scroll">
+  <table class="joshi-table">
+    <thead>
+      <tr><th>前面的詞</th><th>接法</th><th>例</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>い形容詞</td><td>直接加 し</td><td class="tj"><ruby>明<rt>あか</rt></ruby>るい<b>し</b><span class="ro">akarui shi</span></td></tr>
+      <tr><td>動詞</td><td>普通形加 し</td><td class="tj"><ruby>出<rt>で</rt></ruby>る<b>し</b>、ある<b>し</b><span class="ro">deru shi, aru shi</span></td></tr>
+      <tr><td>な形容詞</td><td>加 <b>だ</b>し</td><td class="tj"><ruby>親<rt>しん</rt>切<rt>せつ</rt></ruby><b>だし</b><span class="ro">shinsetsu da shi</span></td></tr>
+      <tr><td>名詞</td><td>加 <b>だ</b>し</td><td class="tj"><ruby>雨<rt>あめ</rt></ruby><b>だし</b><span class="ro">ame da shi</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p class="lead">
+    な形容詞和名詞的 だ，就是 です 的普通形。明るい 本身就能結束一句話，所以不用補；
+    親切、雨 後面要有 です 或 だ 才算一句話，所以要補上 だ。
+  </p>
+
+  <p class="lead">
+    要說得有禮貌一點，可以把 です・ます 放在 し 前面：<span class="compare">熱がありますし</span>（netsu ga arimasu shi）、<span class="compare">親切ですし</span>（shinsetsu desu shi）。
+    跟老師、店員說話時用這個版本，跟朋友聊天用普通形就好。
+  </p>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="ketsuron">三、後面接上結論是這樣用的</div>
+
+  <p class="lead">
+    〜し、〜し 列完理由之後，最常見的是接一句結論。結論句的句尾才是整句話的時態和禮貌程度，
+    所以前面用普通形、最後用 です・ます，整句聽起來還是有禮貌的。
+  </p>
+
+  <div class="section">
+    <div class="section-title"><span class="ui-ic ui-book" aria-hidden="true"></span>理由加結論</div>
+
+    <div class="word-item" data-text="彼は明るいし、親切だし、いい人です。">
+      <div class="word-content">
+        <div class="word-ja"><ruby>彼<rt>かれ</rt></ruby>は　<ruby>明<rt>あか</rt></ruby>るい<span class="j-mark">し</span>、<ruby>親<rt>しん</rt>切<rt>せつ</rt></ruby>だ<span class="j-mark">し</span>、いい　<ruby>人<rt>ひと</rt></ruby>です。</div>
+        <div class="word-romaji">kare wa akarui shi, shinsetsu da shi, ii hito desu.</div>
+        <div class="word-meaning">他個性開朗又親切，是個好人。</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="彼女は咳が出るし、熱があるし、今日は休みます。">
+      <div class="word-content">
+        <div class="word-ja"><ruby>彼<rt>かの</rt>女<rt>じょ</rt></ruby>は　<ruby>咳<rt>せき</rt></ruby>が　<ruby>出<rt>で</rt></ruby>る<span class="j-mark">し</span>、<ruby>熱<rt>ねつ</rt></ruby>が　ある<span class="j-mark">し</span>、<ruby>今日<rt>きょう</rt></ruby>は　<ruby>休<rt>やす</rt></ruby>みます。</div>
+        <div class="word-romaji">kanojo wa seki ga deru shi, netsu ga aru shi, kyou wa yasumimasu.</div>
+        <div class="word-meaning">她又咳嗽又發燒，今天請假。</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+  </div>
+
+  <p class="lead">
+    反過來，說到 し 就停也可以。第一節那兩句就是這樣，結論沒說出口，聽的人會自己接上「所以…」。
+    被問「為什麼不去？」時回一句 <span class="compare">雨だし…</span>（ame da shi，下雨啊…），口氣就是「理由很多，這是其中一個」。
+  </p>
+
+  <p class="lead">
+    只放一個 し 也很常見，意思是「而且也…」，暗示還有別的理由沒講：
+  </p>
+
+  <div class="section">
+    <div class="section-title"><span class="ui-ic ui-book" aria-hidden="true"></span>只放一個 し</div>
+
+    <div class="word-item" data-text="もう遅いし、帰ります。">
+      <div class="word-content">
+        <div class="word-ja">もう　<ruby>遅<rt>おそ</rt></ruby>い<span class="j-mark">し</span>、<ruby>帰<rt>かえ</rt></ruby>ります。</div>
+        <div class="word-romaji">mou osoi shi, kaerimasu.</div>
+        <div class="word-meaning">也已經很晚了，我回去了。</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="kara">四、から 和 し 都能講理由，差別在哪裡</div>
+
+  <p class="lead">
+    <a href="2026-10-06-doushite-ndesu.html" style="color:var(--accent);">10/6〈どうして〜んですか〉</a>用 から 講原因。
+    から 是把一個原因明確地講出來；し 是把好幾個理由一個一個疊上去，口氣比較軟，也暗示「不只這些」。
+  </p>
+
+  <div class="vs-grid">
+    <div class="vs-col">
+      <h4>〜から</h4>
+      <div class="vs-sub">一個明確的原因</div>
+      <ul>
+        <li><ruby>熱<rt>ねつ</rt></ruby>がありますから、<ruby>休<rt>やす</rt></ruby>みます。<span class="ro">netsu ga arimasu kara, yasumimasu.</span></li>
+        <li>因為發燒，所以請假。</li>
+      </ul>
+    </div>
+    <div class="vs-col">
+      <h4>〜し、〜し</h4>
+      <div class="vs-sub">疊好幾個理由，口氣比較軟</div>
+      <ul>
+        <li><ruby>咳<rt>せき</rt></ruby>が<ruby>出<rt>で</rt></ruby>るし、<ruby>熱<rt>ねつ</rt></ruby>があるし、<ruby>休<rt>やす</rt></ruby>みます。<span class="ro">seki ga deru shi, netsu ga aru shi, yasumimasu.</span></li>
+        <li>又咳嗽又發燒，所以請假。</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="lead">
+    另外，<a href="2026-11-19-tari-tari.html" style="color:var(--accent);">11/19〈〜たり〜たりします〉</a>和
+    <a href="2026-11-23-joshi-ya.html" style="color:var(--accent);">11/23〈助詞「や」〉</a>也是「挑幾個出來講」，但它們舉的是例子（做了哪些事、買了哪些東西），
+    し 舉的是理由或特點。中文會說「之類的」就是 たり／や，會說「又…又…所以」就是 し。
+  </p>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="machigai">五、有兩個地方容易講錯</div>
+
+  <div class="alert">
+    <span class="ui-ic ui-alert" aria-hidden="true"></span><strong>① な形容詞和名詞忘了加 だ</strong><br>
+    <s>親切し</s>、<s>雨し</s> 都不對，要說 <span class="compare">親切だし</span>、<span class="compare">雨だし</span>。
+    最容易漏掉的是 <span class="compare">きれい</span>：它長得像い形容詞，其實是な形容詞，所以是 きれいだし，不是 <s>きれいし</s>。
+  </div>
+
+  <div class="alert">
+    <span class="ui-ic ui-alert" aria-hidden="true"></span><strong>② い形容詞多加了 だ</strong><br>
+    反過來，い形容詞不用補 だ。<s>明るいだし</s>、<s>寒いだし</s> 都不對，直接說 <span class="compare">明るいし</span>、<span class="compare">寒いし</span>。
+    判斷方法：這個字單獨能不能結束一句話？明るい 可以，親切 不行，不行的才要補 だ。
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="matome">六、最後把字分成兩邊：い形容詞和動詞直接加 し，其他加 だし</div>
+
+  <p class="lead">
+    一邊是本身就能結束句子的詞，直接接 し；另一邊是要靠 だ 才能結束句子的詞，接 だし。
+    要說過去的事，也是先變成普通形的過去，再加 し。
+  </p>
+
+  <div class="sum-bins">
+    <div class="sum-bin">
+      <h4>直接加 <b>し</b></h4>
+      <div class="who">い形容詞、動詞</div>
+      <table>
+        <tr><td class="jp"><ruby>高<rt>たか</rt></ruby>い</td><td class="arw">→</td><td class="jp"><ruby>高<rt>たか</rt></ruby>い<b>し</b></td><td class="ro">takai shi</td></tr>
+        <tr><td class="jp"><ruby>忙<rt>いそが</rt></ruby>しい</td><td class="arw">→</td><td class="jp"><ruby>忙<rt>いそが</rt></ruby>しい<b>し</b></td><td class="ro">isogashii shi</td></tr>
+        <tr><td class="jp"><ruby>降<rt>ふ</rt></ruby>る</td><td class="arw">→</td><td class="jp"><ruby>降<rt>ふ</rt></ruby>る<b>し</b></td><td class="ro">furu shi</td></tr>
+        <tr><td class="jp">いる</td><td class="arw">→</td><td class="jp">いる<b>し</b></td><td class="ro">iru shi</td></tr>
+      </table>
+    </div>
+    <div class="sum-bin">
+      <h4>加 <b>だし</b></h4>
+      <div class="who">な形容詞、名詞</div>
+      <table>
+        <tr><td class="jp">きれい</td><td class="arw">→</td><td class="jp">きれい<b>だし</b></td><td class="ro">kirei da shi</td></tr>
+        <tr><td class="jp"><ruby>便<rt>べん</rt>利<rt>り</rt></ruby></td><td class="arw">→</td><td class="jp"><ruby>便<rt>べん</rt>利<rt>り</rt></ruby><b>だし</b></td><td class="ro">benri da shi</td></tr>
+        <tr><td class="jp"><ruby>日<rt>にち</rt>曜<rt>よう</rt>日<rt>び</rt></ruby></td><td class="arw">→</td><td class="jp"><ruby>日<rt>にち</rt>曜<rt>よう</rt>日<rt>び</rt></ruby><b>だし</b></td><td class="ro">nichiyoubi da shi</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="sum-exc">
+    <span class="exc-tag">過去</span>
+    <div>
+      <div class="jp"><ruby>寒<rt>さむ</rt></ruby>かった<b>し</b>、<ruby>雨<rt>あめ</rt></ruby>だった<b>し</b> <span class="ro">samukatta shi, ame datta shi</span></div>
+      <div class="exc-note">說已經發生的事，先換成普通形的過去（かった、だった、た形），再加 し。例：<ruby>昨日<rt>きのう</rt></ruby>は<ruby>寒<rt>さむ</rt></ruby>かったし、<ruby>雨<rt>あめ</rt></ruby>だったし、<ruby>家<rt>いえ</rt></ruby>にいました（kinou wa samukatta shi, ame datta shi, ie ni imashita，昨天又冷又下雨，我待在家）</div>
+    </div>
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="quiz">七、換你自己做做看 · Self-Quiz</div>
+
+  <div class="quiz-box">
+    <div class="quiz-title"><span class="ui-ic ui-quiz" aria-hidden="true"></span>依提示寫出日文</div>
+    <ol class="quiz-ol">
+      <li>「這家店又便宜又好吃」用 〜し 怎麼說？
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>この店は安いし、おいしいし。<br>kono mise wa yasui shi, oishii shi.<br>兩個都是い形容詞，直接加 し。</p>
+        </details>
+      </li>
+      <li>把 静か（な形容詞）和 学生（名詞）接上 し。
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>静かだし（shizuka da shi）、学生だし（gakusei da shi）<br>な形容詞和名詞都要補 だ。</p>
+        </details>
+      </li>
+      <li>這句哪裡錯？ 彼女はきれいし、明るいし。
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>きれい 是な形容詞，要說 きれいだし：彼女はきれいだし、明るいし。<br>kanojo wa kirei da shi, akarui shi.</p>
+        </details>
+      </li>
+      <li>「又下雨又冷，今天待在家。」
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>雨だし、寒いし、今日は家にいます。<br>ame da shi, samui shi, kyou wa ie ni imasu.</p>
+        </details>
+      </li>
+      <li>朋友說「熱があるし…」就停了，他想表達什麼？
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>「我在發燒啊（所以…）」，結論沒說出口，可能是不想去、想休息。<br>netsu ga aru shi…</p>
+        </details>
+      </li>
+    </ol>
+  </div>
+
+  <a href="2026-10-06-doushite-ndesu.html" class="next-link">
+    <span class="next-kicker">— Related —</span>
+    <span class="next-title">どうして〜んですか <span class="next-arrow">→</span></span>
+    <span class="next-sub">10/6：用 から 和 んです 講一個原因，跟 し 疊好幾個理由對照</span>
+  </a>
+
+  <a href="2026-11-19-tari-tari.html" class="next-link">
+    <span class="next-kicker">— Related —</span>
+    <span class="next-title">〜たり〜たりします <span class="next-arrow">→</span></span>
+    <span class="next-sub">11/19：たり 舉例動作，し 列理由</span>
+  </a>
+
+  <a href="2026-10-29-atarashii-kutsu.html#shi" class="next-link">
+    <span class="next-kicker">— Related —</span>
+    <span class="next-title">新しい靴を買いました <span class="next-arrow">→</span></span>
+    <span class="next-sub">10/29：會話裡第一次用到 し，きついし、痛いし</span>
+  </a>
+
+  <a href="2026-08-14-ne-no-tango.html" class="next-link">
+    <span class="next-kicker">— Related —</span>
+    <span class="next-title">ね・の 開頭的單字 <span class="next-arrow">→</span></span>
+    <span class="next-sub">8/14：熱があります（發燒）、喉，身體不舒服的說法</span>
+  </a>
+
+<site-footer></site-footer>
+</div>
+
+<script src="../js/tts.js"></script>
+<script>
+  const rateSlider = document.getElementById('rate');
+  const rateValue = document.getElementById('rateValue');
+  rateSlider.addEventListener('input', () => {
+    rateValue.textContent = rateSlider.value + 'x';
+  });
+
+  function speak(text, button) {
+    return JTalk.speak(text, button, { rate: parseFloat(rateSlider.value) });
+  }
+
+  document.querySelectorAll('.word-item[data-text]').forEach(item => {
+    const button = item.querySelector('.play-btn');
+    const text = item.dataset.text;
+    const handler = (e) => { e.stopPropagation(); speak(text, button); };
+    button.addEventListener('click', handler);
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aので、B — 因為 A，所以 B</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+<style>
+/* 文法課 — 青碧／松葉綠色票 */
+:root{--paper:#f2f7f0;--paper-deep:#e2ecdf;--ink:#16261c;--ink-soft:#33513e;--ink-mute:#6a8a76;--accent:#3f7a52;--accent-soft:#a8cbb4;--accent-pale:#e0efe4;--line:#cfe1d4;--bg-spot-1:#eaf4e8;--bg-spot-2:#d8ecdc;}
+
+.j-mark{display:inline-block;background:var(--accent-pale);color:var(--accent);font-weight:600;padding:0 4px;border-radius:2px;font-family:'Klee One','Shippori Mincho',serif;}
+
+.lead{margin-bottom:14px;color:var(--ink-soft);font-size:14px;line-height:1.8;}
+
+/* 接法表 */
+.joshi-table{width:100%;border-collapse:collapse;margin:18px 0;background:rgba(255,255,255,.5);font-size:14px;}
+.joshi-table th,.joshi-table td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top;}
+.joshi-table th{background:var(--accent-pale);color:var(--accent);font-family:'Shippori Mincho',serif;font-weight:600;}
+.joshi-table td b{color:var(--accent);}
+.tj{font-family:'Klee One','Shippori Mincho',serif;font-size:15px;}
+.tj .ro{display:block;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:13px;color:var(--ink-mute);}
+
+/* 句型公式 */
+.formula{border:1px solid var(--line);background:rgba(255,255,255,.6);border-radius:8px;padding:18px 20px;margin:16px 0;}
+.formula h4{margin:0 0 10px;font-family:'Shippori Mincho',serif;font-size:16px;color:var(--accent);}
+.fx{font-family:'Klee One','Shippori Mincho',serif;font-size:17px;line-height:2.2;color:var(--ink);}
+.fx b{color:var(--accent);}
+.fx .arw{color:var(--ink-mute);margin:0 8px;}
+
+/* 兩欄對照 */
+.vs-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0;}
+.vs-col{border:1px solid var(--line);background:rgba(255,255,255,.55);padding:16px 18px;border-radius:8px;}
+.vs-col h4{font-family:'Shippori Mincho',serif;font-size:15px;color:var(--accent);margin:0 0 4px;}
+.vs-col .vs-sub{font-size:13px;color:var(--ink-mute);margin-bottom:10px;line-height:1.6;}
+.vs-col ul{margin:0;padding-left:18px;font-size:14px;line-height:2;color:var(--ink-soft);}
+.vs-col .ro{display:block;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:13px;color:var(--ink-mute);line-height:1.5;}
+@media(max-width:560px){.vs-grid{grid-template-columns:1fr;}}
+
+/* Self-Quiz */
+.quiz-box{background:rgba(255,255,255,.7);border:1px solid var(--line);border-left:4px solid var(--accent);padding:16px 20px;margin-top:20px;border-radius:4px;}
+.quiz-title{font-family:'Shippori Mincho',serif;font-size:18px;font-weight:700;color:var(--ink);margin-bottom:10px;}
+.quiz-ol{margin:0;padding-left:20px;color:var(--ink-soft);line-height:1.8;font-size:15px;}
+.quiz-ol li{margin-bottom:14px;}
+.quiz-ans{margin-top:6px;background:var(--paper-deep);padding:8px 14px;border-radius:4px;font-size:14px;color:var(--ink-soft);}
+.quiz-ans summary{cursor:pointer;font-weight:600;color:var(--accent);}
+.quiz-ans p{margin:8px 0 0 0;line-height:1.9;}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@300;400;500;600&family=Klee+One:wght@400;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../shared.css" />
+<script src="../js/site-chrome.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+<site-header></site-header>
+
+  <h1 class="page-title">A<span class="accent">ので</span>、B</h1>
+  <div class="page-meta">文法 · Grammar · 2026 / 12 / 09</div>
+  <p class="page-subtitle">因為 A，所以 B：天気がよいので、公園を散歩します；新字 悪い</p>
+
+  <div class="speed-control">
+    <label for="rate">速度</label>
+    <input type="range" id="rate" min="0.5" max="1.2" step="0.1" value="1">
+    <span class="speed-value" id="rateValue">1.0x</span>
+  </div>
+
+  <div class="tip">
+    <span class="ui-ic ui-tip" aria-hidden="true"></span><strong>讀完這篇可以這樣用</strong><br>
+    想說「天氣好，所以去公園散步」「天氣不好，所以待在家」，把原因和結果連成一句話，日文用 〜ので、〜。讀完這篇可以：
+    <ul class="tip-list">
+      <li>用 Aので、B 說「因為 A，所以 B」，原因放前面，結果放後面</li>
+      <li>知道 ので 前面放普通形：い形容詞和動詞直接加 ので，な形容詞和名詞要加 なので</li>
+      <li>分清楚 ので 和 から：意思一樣，ので 口氣比較柔和、客氣</li>
+      <li>知道回答「為什麼」時要說 〜からです，不能說 〜のでです</li>
+    </ul>
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="kihon">一、ので 是把原因和結果連成一句的</div>
+
+  <p class="lead">
+    ので 的意思是「因為…所以…」。它接在原因後面，逗號之後接結果，順序跟中文一樣：先講原因，再講結果。
+    下面四句都是用天氣當原因，決定要去哪裡、做什麼。
+  </p>
+
+  <div class="formula">
+    <h4>〜ので、〜 的骨架</h4>
+    <div class="fx">
+      原因（普通形）＋<b>ので</b>、結果 <span class="arw">→</span> 因為 A，所以 B
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><span class="ui-ic ui-book" aria-hidden="true"></span>例句</div>
+
+    <div class="word-item" data-text="天気がよいので、海に行きます。">
+      <div class="word-content">
+        <div class="word-ja"><ruby>天<rt>てん</rt>気<rt>き</rt></ruby>が　よい<span class="j-mark">ので</span>、<ruby>海<rt>うみ</rt></ruby>に　<ruby>行<rt>い</rt></ruby>きます。</div>
+        <div class="word-romaji">tenki ga yoi node, umi ni ikimasu.</div>
+        <div class="word-meaning">天氣很好，所以要去海邊。</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="天気が悪いので、図書館に行きます。">
+      <div class="word-content">
+        <div class="word-ja"><ruby>天<rt>てん</rt>気<rt>き</rt></ruby>が　<ruby>悪<rt>わる</rt></ruby>い<span class="j-mark">ので</span>、<ruby>図<rt>と</rt>書<rt>しょ</rt>館<rt>かん</rt></ruby>に　<ruby>行<rt>い</rt></ruby>きます。</div>
+        <div class="word-romaji">tenki ga warui node, toshokan ni ikimasu.</div>
+        <div class="word-meaning">天氣不好，所以要去圖書館。</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="今日は天気が悪いので、家にいます。">
+      <div class="word-content">
+        <div class="word-ja"><ruby>今日<rt>きょう</rt></ruby>は　<ruby>天<rt>てん</rt>気<rt>き</rt></ruby>が　<ruby>悪<rt>わる</rt></ruby>い<span class="j-mark">ので</span>、<ruby>家<rt>いえ</rt></ruby>に　います。</div>
+        <div class="word-romaji">kyou wa tenki ga warui node, ie ni imasu.</div>
+        <div class="word-meaning">今天天氣不好，所以待在家。</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="今日は天気がよいので、公園を散歩します。">
+      <div class="word-content">
+        <div class="word-ja"><ruby>今日<rt>きょう</rt></ruby>は　<ruby>天<rt>てん</rt>気<rt>き</rt></ruby>が　よい<span class="j-mark">ので</span>、<ruby>公<rt>こう</rt>園<rt>えん</rt></ruby>を　<ruby>散<rt>さん</rt>歩<rt>ぽ</rt></ruby>します。</div>
+        <div class="word-romaji">kyou wa tenki ga yoi node, kouen o sanpo shimasu.</div>
+        <div class="word-meaning">今天天氣很好，所以去公園散步。</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+  </div>
+
+  <p class="lead">
+    天気 在 <a href="2026-08-25-naru.html" style="color:var(--accent);">8/25〈〜くなる／〜になる〉</a>學過（天気がよくなりました）。
+    最後一句的 <span class="compare">公園を散歩します</span> 用的是 を，不是 で：散步是在公園裡走來走去，經過的地方用 を，
+    這在 <a href="2026-08-11-joshi-o.html" style="color:var(--accent);">8/11〈助詞「を」〉</a>學過。
+    待在家的 <span class="compare">家にいます</span> 用 に，因為 いる 是「人在那裡」。
+  </p>
+
+  <div class="section">
+    <div class="section-title"><span class="ui-ic ui-book" aria-hidden="true"></span>本課的新字</div>
+
+    <div class="word-item" data-text="悪い">
+      <div class="word-content">
+        <div class="word-ja"><ruby>悪<rt>わる</rt></ruby>い</div>
+        <div class="word-romaji">warui</div>
+        <div class="word-pos">い形容詞</div>
+        <div class="word-meaning">不好、壞 — 天気が悪い（天氣不好）。反義詞是 よい：天気がよい（天氣好）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="よい">
+      <div class="word-content">
+        <div class="word-ja">よい</div>
+        <div class="word-romaji">yoi</div>
+        <div class="word-pos">い形容詞</div>
+        <div class="word-meaning">好 — 本課照教材用 よい：天気がよいので。說話時多半講成 いい，意思一樣</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+  </div>
+
+  <div class="note">
+    <span class="ui-ic ui-note" aria-hidden="true"></span><strong>本課照教材用 よい，說話時常講成 いい</strong><br>
+    よい 和 いい 是同一個字，意思一樣。よい 是本來的形，比較正式，課本和文章常用；いい 是從 よい 變來的口語說法，日常說話幾乎都講 いい，
+    所以 てんきが よいので 和 てんきが いいので 都對。
+    先用 よい 記有個好處：這個字變化的時候一定要從 よ 開始變：過去是 <span class="compare">よかった</span>（yokatta），變成「變好」是 <span class="compare">よくなる</span>（yoku naru），
+    不能說 <s>いかった</s>、<s>いくなる</s>。
+  </div>
+
+  <div class="mnemonic taigi">
+    <span class="mi mi-taigi" aria-hidden="true"></span><strong>台語線索 — 天気・散歩・図書館，唸起來都跟台語很像</strong><br>
+    天 台語唸 thian、気 唸 khi，<span class="compare">天気（てんき）</span>整串跟台語的「天氣」很接近，跟 電気（でんき）只差第一個音。<br>
+    散步 台語唸 san-poo，日文是 <span class="compare">さんぽ</span>。<br>
+    圖書館 台語唸 too-su-kuan，日文是 <span class="compare">としょかん</span>，三個字都對得上。
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="setsuzoku">二、ので 前面要放普通形，な形容詞和名詞要加 な</div>
+
+  <p class="lead">
+    ので 前面放普通形，也就是不帶 です・ます 的形。四種詞分成兩組：
+    い形容詞和動詞直接加 ので；な形容詞和名詞要先補一個 <b>な</b>，變成 なので。
+  </p>
+
+  <div class="tbl-scroll">
+  <table class="joshi-table">
+    <thead>
+      <tr><th>前面的詞</th><th>接法</th><th>例</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>い形容詞</td><td>直接加 ので</td><td class="tj">よい<b>ので</b>、<ruby>悪<rt>わる</rt></ruby>い<b>ので</b><span class="ro">yoi node, warui node</span></td></tr>
+      <tr><td>動詞</td><td>普通形加 ので</td><td class="tj"><ruby>降<rt>ふ</rt></ruby>る<b>ので</b>、<ruby>疲<rt>つか</rt></ruby>れた<b>ので</b><span class="ro">furu node, tsukareta node</span></td></tr>
+      <tr><td>な形容詞</td><td>加 <b>な</b>ので</td><td class="tj"><ruby>静<rt>しず</rt></ruby>か<b>なので</b><span class="ro">shizuka na node</span></td></tr>
+      <tr><td>名詞</td><td>加 <b>な</b>ので</td><td class="tj"><ruby>雨<rt>あめ</rt></ruby><b>なので</b><span class="ro">ame na node</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p class="lead">
+    名詞接 なので 的例子，<a href="2026-08-29-naritai-biyouin.html" style="color:var(--accent);">8/29〈美容師になりたい〉</a>學過一句：
+    <span class="compare">日本語を勉強中なので、ゆっくり話していただけますか</span>（因為我正在學日文，可以請你說慢一點嗎？）。
+    勉強中 是名詞，所以接 なので。
+  </p>
+
+  <div class="section">
+    <div class="section-title"><span class="ui-ic ui-book" aria-hidden="true"></span>な形容詞和名詞的例句</div>
+
+    <div class="word-item" data-text="図書館は静かなので、よく行きます。">
+      <div class="word-content">
+        <div class="word-ja"><ruby>図<rt>と</rt>書<rt>しょ</rt>館<rt>かん</rt></ruby>は　<ruby>静<rt>しず</rt></ruby>か<span class="j-mark">なので</span>、よく　<ruby>行<rt>い</rt></ruby>きます。</div>
+        <div class="word-romaji">toshokan wa shizuka na node, yoku ikimasu.</div>
+        <div class="word-meaning">圖書館很安靜，所以我常去。（な形容詞）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="明日は雨なので、家にいます。">
+      <div class="word-content">
+        <div class="word-ja"><ruby>明日<rt>あした</rt></ruby>は　<ruby>雨<rt>あめ</rt></ruby><span class="j-mark">なので</span>、<ruby>家<rt>いえ</rt></ruby>に　います。</div>
+        <div class="word-romaji">ashita wa ame na node, ie ni imasu.</div>
+        <div class="word-meaning">明天會下雨，所以待在家。（名詞）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+  </div>
+
+  <p class="lead">
+    說已經發生的事，先把原因換成普通形的過去，再加 ので。這時候名詞和な形容詞用 だった，不用 な：
+  </p>
+
+  <div class="section">
+    <div class="section-title"><span class="ui-ic ui-book" aria-hidden="true"></span>過去的原因</div>
+
+    <div class="word-item" data-text="昨日は天気がよかったので、公園を散歩しました。">
+      <div class="word-content">
+        <div class="word-ja"><ruby>昨日<rt>きのう</rt></ruby>は　<ruby>天<rt>てん</rt>気<rt>き</rt></ruby>が　よかった<span class="j-mark">ので</span>、<ruby>公<rt>こう</rt>園<rt>えん</rt></ruby>を　<ruby>散<rt>さん</rt>歩<rt>ぽ</rt></ruby>しました。</div>
+        <div class="word-romaji">kinou wa tenki ga yokatta node, kouen o sanpo shimashita.</div>
+        <div class="word-meaning">昨天天氣很好，所以去公園散步了。（よい 的過去是 よかった）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="雨だったので、走って帰りました。">
+      <div class="word-content">
+        <div class="word-ja"><ruby>雨<rt>あめ</rt></ruby>だった<span class="j-mark">ので</span>、<ruby>走<rt>はし</rt></ruby>って　<ruby>帰<rt>かえ</rt></ruby>りました。</div>
+        <div class="word-romaji">ame datta node, hashitte kaerimashita.</div>
+        <div class="word-meaning">因為下雨，所以跑回家了。（<a href="2026-10-21-aruite-ikimasu.html" style="color:var(--accent);">10/21〈歩いて行きます〉</a>的例句）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+  </div>
+
+  <p class="lead">
+    跟店員、老師說話，或是寫信的時候，也會看到 ので 前面放 です・ます：<span class="compare">雨が降っていますので、中止します</span>（因為下雨，所以停辦）。
+    這樣說更客氣，平常說話用普通形加 ので 就已經很有禮貌了。
+  </p>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="kara">三、ので 和 から 都能講原因，差別在哪裡</div>
+
+  <p class="lead">
+    <a href="2026-10-21-jimu-kafe-kaiwa.html#riyuu" style="color:var(--accent);">10/21〈ジムとカフェに行きました〉</a>的會話課碰過這兩個字。
+    它們都是「因為…所以…」，意思一樣，差別在口氣。ので 像是在說明情況，聽起來比較柔和、客氣；
+    から 比較直接，帶著自己的主張，跟朋友聊天很常用。
+  </p>
+
+  <div class="vs-grid">
+    <div class="vs-col">
+      <h4>〜ので</h4>
+      <div class="vs-sub">說明情況，口氣柔和</div>
+      <ul>
+        <li><ruby>天<rt>てん</rt>気<rt>き</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>いので、<ruby>家<rt>いえ</rt></ruby>にいます。<span class="ro">tenki ga warui node, ie ni imasu.</span></li>
+        <li>天氣不好，所以待在家。</li>
+      </ul>
+    </div>
+    <div class="vs-col">
+      <h4>〜から</h4>
+      <div class="vs-sub">講自己的理由，口氣直接</div>
+      <ul>
+        <li><ruby>天<rt>てん</rt>気<rt>き</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>いから、<ruby>家<rt>いえ</rt></ruby>にいます。<span class="ro">tenki ga warui kara, ie ni imasu.</span></li>
+        <li>天氣不好啊，所以我待在家。</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="lead">
+    要疊好幾個理由的時候，用 <a href="2026-12-08-shi-shi.html" style="color:var(--accent);">12/8〈Aし、Bし〉</a>：
+    <span class="compare">雨だし、寒いし、家にいます</span>（又下雨又冷，所以待在家）。ので 和 から 一次講一個原因。
+  </p>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="machigai">四、有兩個地方容易講錯</div>
+
+  <div class="alert">
+    <span class="ui-ic ui-alert" aria-hidden="true"></span><strong>① 名詞和な形容詞後面是 な，不是 だ</strong><br>
+    <s>雨だので</s>、<s>静かだので</s> 都不對，要說 <span class="compare">雨なので</span>、<span class="compare">静かなので</span>。
+    12/8 的 し 是加 だ（雨だし），ので 是加 な，兩個容易搞混。
+    同樣要小心 <span class="compare">きれい</span>：它是な形容詞，所以是 きれいなので。
+  </div>
+
+  <div class="alert">
+    <span class="ui-ic ui-alert" aria-hidden="true"></span><strong>② 回答「為什麼」時不能說 〜のでです</strong><br>
+    被問「どうして家にいますか」，只回答原因的時候要說 <span class="compare">天気が悪いからです</span>（tenki ga warui kara desu），
+    不能說 <s>天気が悪いのでです</s>。ので 後面一定要接結果，不能直接接 です 結束。
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="matome">五、最後把字分成兩邊：い形容詞和動詞直接加 ので，其他加 なので</div>
+
+  <p class="lead">
+    一邊是本身就能結束句子的詞，直接接 ので；另一邊是 な形容詞和名詞，中間補一個 な。
+    過去的事，兩邊都先換成普通形的過去再加 ので。
+  </p>
+
+  <div class="sum-bins">
+    <div class="sum-bin">
+      <h4>直接加 <b>ので</b></h4>
+      <div class="who">い形容詞、動詞</div>
+      <table>
+        <tr><td class="jp"><ruby>寒<rt>さむ</rt></ruby>い</td><td class="arw">→</td><td class="jp"><ruby>寒<rt>さむ</rt></ruby>い<b>ので</b></td><td class="ro">samui node</td></tr>
+        <tr><td class="jp"><ruby>忙<rt>いそが</rt></ruby>しい</td><td class="arw">→</td><td class="jp"><ruby>忙<rt>いそが</rt></ruby>しい<b>ので</b></td><td class="ro">isogashii node</td></tr>
+        <tr><td class="jp">ある</td><td class="arw">→</td><td class="jp">ある<b>ので</b></td><td class="ro">aru node</td></tr>
+        <tr><td class="jp"><ruby>疲<rt>つか</rt></ruby>れた</td><td class="arw">→</td><td class="jp"><ruby>疲<rt>つか</rt></ruby>れた<b>ので</b></td><td class="ro">tsukareta node</td></tr>
+      </table>
+    </div>
+    <div class="sum-bin">
+      <h4>加 <b>なので</b></h4>
+      <div class="who">な形容詞、名詞</div>
+      <table>
+        <tr><td class="jp">きれい</td><td class="arw">→</td><td class="jp">きれい<b>なので</b></td><td class="ro">kirei na node</td></tr>
+        <tr><td class="jp"><ruby>便<rt>べん</rt>利<rt>り</rt></ruby></td><td class="arw">→</td><td class="jp"><ruby>便<rt>べん</rt>利<rt>り</rt></ruby><b>なので</b></td><td class="ro">benri na node</td></tr>
+        <tr><td class="jp"><ruby>日<rt>にち</rt>曜<rt>よう</rt>日<rt>び</rt></ruby></td><td class="arw">→</td><td class="jp"><ruby>日<rt>にち</rt>曜<rt>よう</rt>日<rt>び</rt></ruby><b>なので</b></td><td class="ro">nichiyoubi na node</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="sum-exc">
+    <span class="exc-tag">過去</span>
+    <div>
+      <div class="jp"><ruby>寒<rt>さむ</rt></ruby>かった<b>ので</b>、<ruby>雨<rt>あめ</rt></ruby>だった<b>ので</b> <span class="ro">samukatta node, ame datta node</span></div>
+      <div class="exc-note">說已經發生的事，先換成普通形的過去（かった、だった、た形），再加 ので。過去的時候名詞和な形容詞用 だった，不用 な。</div>
+    </div>
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="quiz">六、換你自己做做看 · Self-Quiz</div>
+
+  <div class="quiz-box">
+    <div class="quiz-title"><span class="ui-ic ui-quiz" aria-hidden="true"></span>依提示寫出日文</div>
+    <ol class="quiz-ol">
+      <li>「今天天氣很好，所以去公園散步。」
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>今日は天気がよいので、公園を散歩します。<br>kyou wa tenki ga yoi node, kouen o sanpo shimasu.<br>散步經過的地方用 を。</p>
+        </details>
+      </li>
+      <li>「今天天氣不好，所以待在家。」
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>今日は天気が悪いので、家にいます。<br>kyou wa tenki ga warui node, ie ni imasu.</p>
+        </details>
+      </li>
+      <li>把 静か（な形容詞）和 日曜日（名詞）接上 ので。
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>静かなので（shizuka na node）、日曜日なので（nichiyoubi na node）<br>な形容詞和名詞都要補 な。</p>
+        </details>
+      </li>
+      <li>這句哪裡錯？ 明日は雨だので、図書館に行きます。
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>雨 是名詞，要說 雨なので：明日は雨なので、図書館に行きます。<br>ashita wa ame na node, toshokan ni ikimasu.</p>
+        </details>
+      </li>
+      <li>「昨天天氣很好，所以去了海邊。」
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>昨日は天気がよかったので、海に行きました。<br>kinou wa tenki ga yokatta node, umi ni ikimashita.<br>よい 的過去是 よかった。</p>
+        </details>
+      </li>
+    </ol>
+  </div>
+
+  <a href="2026-10-21-jimu-kafe-kaiwa.html#riyuu" class="next-link">
+    <span class="next-kicker">— Related —</span>
+    <span class="next-title">ジムとカフェに行きました <span class="next-arrow">→</span></span>
+    <span class="next-sub">10/21：會話課第一次用 ので 和 から 講原因，還有 からです 的用法</span>
+  </a>
+
+  <a href="2026-12-08-shi-shi.html" class="next-link">
+    <span class="next-kicker">— Related —</span>
+    <span class="next-title">Aし、Bし <span class="next-arrow">→</span></span>
+    <span class="next-sub">12/8：一次疊好幾個理由；し 前面加 だ，ので 前面加 な</span>
+  </a>
+
+  <a href="2026-08-11-joshi-o.html" class="next-link">
+    <span class="next-kicker">— Related —</span>
+    <span class="next-title">助詞「を」 <span class="next-arrow">→</span></span>
+    <span class="next-sub">8/11：公園を散歩します，在裡面走來走去的地方用 を</span>
+  </a>
+
+<site-footer></site-footer>
+</div>
+
+<script src="../js/tts.js"></script>
+<script>
+  const rateSlider = document.getElementById('rate');
+  const rateValue = document.getElementById('rateValue');
+  rateSlider.addEventListener('input', () => {
+    rateValue.textContent = rateSlider.value + 'x';
+  });
+
+  function speak(text, button) {
+    return JTalk.speak(text, button, { rate: parseFloat(rateSlider.value) });
+  }
+
+  document.querySelectorAll('.word-item[data-text]').forEach(item => {
+    const button = item.querySelector('.play-btn');
+    const text = item.dataset.text;
+    const handler = (e) => { e.stopPropagation(); speak(text, button); };
+    button.addEventListener('click', handler);
+  });
+</script>
+</body>
+</html>

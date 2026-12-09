@@ -1,6 +1,175 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "words": [
+  {
+   "text": "天気がよいので、海に行きます。",
+   "ja": "<ruby>天<rt>てん</rt>気<rt>き</rt></ruby>が　よいので、<ruby>海<rt>うみ</rt></ruby>に　<ruby>行<rt>い</rt></ruby>きます。",
+   "kana": "てんきが よいので、うみに いきます。",
+   "romaji": "tenki ga yoi node, umi ni ikimasu.",
+   "meaning": "天氣很好，所以要去海邊。",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-09",
+     "href": "lessons/2026-12-09-node.html",
+     "title": "Aので、B"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "季節・天氣"
+   ]
+  },
+  {
+   "text": "天気が悪いので、図書館に行きます。",
+   "ja": "<ruby>天<rt>てん</rt>気<rt>き</rt></ruby>が　<ruby>悪<rt>わる</rt></ruby>いので、<ruby>図<rt>と</rt>書<rt>しょ</rt>館<rt>かん</rt></ruby>に　<ruby>行<rt>い</rt></ruby>きます。",
+   "kana": "てんきが わるいので、としょかんに いきます。",
+   "romaji": "tenki ga warui node, toshokan ni ikimasu.",
+   "meaning": "天氣不好，所以要去圖書館。",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-09",
+     "href": "lessons/2026-12-09-node.html",
+     "title": "Aので、B"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "季節・天氣"
+   ]
+  },
+  {
+   "text": "今日は天気が悪いので、家にいます。",
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>は　<ruby>天<rt>てん</rt>気<rt>き</rt></ruby>が　<ruby>悪<rt>わる</rt></ruby>いので、<ruby>家<rt>いえ</rt></ruby>に　います。",
+   "kana": "きょうは てんきが わるいので、いえに います。",
+   "romaji": "kyou wa tenki ga warui node, ie ni imasu.",
+   "meaning": "今天天氣不好，所以待在家。",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-09",
+     "href": "lessons/2026-12-09-node.html",
+     "title": "Aので、B"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "季節・天氣"
+   ]
+  },
+  {
+   "text": "今日は天気がよいので、公園を散歩します。",
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>は　<ruby>天<rt>てん</rt>気<rt>き</rt></ruby>が　よいので、<ruby>公<rt>こう</rt>園<rt>えん</rt></ruby>を　<ruby>散<rt>さん</rt>歩<rt>ぽ</rt></ruby>します。",
+   "kana": "きょうは てんきが よいので、こうえんを さんぽします。",
+   "romaji": "kyou wa tenki ga yoi node, kouen o sanpo shimasu.",
+   "meaning": "今天天氣很好，所以去公園散步。",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-09",
+     "href": "lessons/2026-12-09-node.html",
+     "title": "Aので、B"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "季節・天氣"
+   ]
+  },
+  {
+   "text": "悪い",
+   "ja": "<ruby>悪<rt>わる</rt></ruby>い",
+   "kana": "わるい",
+   "romaji": "warui",
+   "meaning": "不好、壞 — 天気が悪い（天氣不好）。反義詞是 よい：天気がよい（天氣好）",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-09",
+     "href": "lessons/2026-12-09-node.html",
+     "title": "Aので、B"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "よい",
+   "ja": "よい",
+   "kana": "よい",
+   "romaji": "yoi",
+   "meaning": "好 — 本課照教材用 よい：天気がよいので。說話時多半講成 いい，意思一樣",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-09",
+     "href": "lessons/2026-12-09-node.html",
+     "title": "Aので、B"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "図書館は静かなので、よく行きます。",
+   "ja": "<ruby>図<rt>と</rt>書<rt>しょ</rt>館<rt>かん</rt></ruby>は　<ruby>静<rt>しず</rt></ruby>かなので、よく　<ruby>行<rt>い</rt></ruby>きます。",
+   "kana": "としょかんは しずかなので、よく いきます。",
+   "romaji": "toshokan wa shizuka na node, yoku ikimasu.",
+   "meaning": "圖書館很安靜，所以我常去。（な形容詞）",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-09",
+     "href": "lessons/2026-12-09-node.html",
+     "title": "Aので、B"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "場所"
+   ]
+  },
+  {
+   "text": "明日は雨なので、家にいます。",
+   "ja": "<ruby>明日<rt>あした</rt></ruby>は　<ruby>雨<rt>あめ</rt></ruby>なので、<ruby>家<rt>いえ</rt></ruby>に　います。",
+   "kana": "あしたは あめなので、いえに います。",
+   "romaji": "ashita wa ame na node, ie ni imasu.",
+   "meaning": "明天會下雨，所以待在家。（名詞）",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-09",
+     "href": "lessons/2026-12-09-node.html",
+     "title": "Aので、B"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "季節・天氣"
+   ]
+  },
+  {
+   "text": "昨日は天気がよかったので、公園を散歩しました。",
+   "ja": "<ruby>昨日<rt>きのう</rt></ruby>は　<ruby>天<rt>てん</rt>気<rt>き</rt></ruby>が　よかったので、<ruby>公<rt>こう</rt>園<rt>えん</rt></ruby>を　<ruby>散<rt>さん</rt>歩<rt>ぽ</rt></ruby>しました。",
+   "kana": "きのうは てんきが よかったので、こうえんを さんぽしました。",
+   "romaji": "kinou wa tenki ga yokatta node, kouen o sanpo shimashita.",
+   "meaning": "昨天天氣很好，所以去公園散步了。（よい 的過去是 よかった）",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-09",
+     "href": "lessons/2026-12-09-node.html",
+     "title": "Aので、B"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "季節・天氣"
+   ]
+  },
   {
    "text": "彼は明るいし、親切だし。",
    "ja": "<ruby>彼<rt>かれ</rt></ruby>は　<ruby>明<rt>あか</rt></ruby>るいし、<ruby>親<rt>しん</rt>切<rt>せつ</rt></ruby>だし。",
@@ -6744,6 +6913,11 @@
      "date": "2026-10-21",
      "href": "lessons/2026-10-21-aruite-ikimasu.html",
      "title": "〜て行きます"
+    },
+    {
+     "date": "2026-12-09",
+     "href": "lessons/2026-12-09-node.html",
+     "title": "Aので、B"
     }
    ],
    "tags": [

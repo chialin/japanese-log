@@ -114,3 +114,18 @@ AskUserQuestion 一張卡只放一題——放兩題會互相洩題。
    音檔放在私人 repo，不要放進公開的 `audio/`。
 6. **commit**：`git -C local add kaiwa && git -C local commit -m "kaiwa: <日期> <話題>" && git -C local push`。
 7. 問她要不要現在練：要的話跑 `session --lesson <上課日期> --only-lesson`，新題會優先出這次的句子。
+
+## 6. Mac app（2026-12-08 起）
+
+同一套複習也有 Mac app：artifact「複習」（https://claude.ai/artifact/7PPdk1JnVvYyfipSHmKfcQ），原始檔在 `local/app/fukushuu.html`。
+裝成 app 後它直接讀 repo 的 `data/vocab.json`，出題和記錄都呼叫 `local/review/review.mjs`（`session`／`answer`），
+跟對話裡的複習共用同一份 `state.json`；開始時 `git pull`，結束時 commit＋push。
+
+- 日期・星期幾、配對暖身是 app 的額外練習，用 `extra <id> ok|ng --deck date|match` 記：
+  算進當天題數和連續天數，但**不進 Leitner 排程**。`state.answers` 裡這種紀錄帶 `extra: true`，
+  `summary` 的「最近兩週最常錯」不算它們。
+- 改錯題（ja 有「→」，例 きれくないです → きれいじゃないです）在 app 裡一律出成「這句哪裡錯？」：顯示錯的那半句，請她寫出正確說法。
+- 寫的答案 app 認不出來但其實是對的（例：課本只有假名，她寫了漢字 綺麗），答錯畫面有「我答對了」按鈕，
+  會呼叫 `fix <id>`：把今天最後一筆答錯改成答對，格子退回答錯前那一格再往上升，當天題數不變。
+  在對話裡她說某題其實答對了，也用 `fix "<id>"` 更正，不要手改 `state.json`。
+- 改 app 之後：編輯 `local/app/fukushuu.html`，再用 artifact 工具重新發佈（`publish_files`，`as: index.html`）。

@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>いろいろ買い物をしました — 會話紀錄：電熱地毯、衣架、窗簾，在ニトリ買的</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+<style>
+/* lessons/* 棕橘色票（不要動） */
+:root{--paper:#fdf6f0;--paper-deep:#f5e8d8;--ink:#2a1810;--ink-soft:#4a3020;--ink-mute:#8a6040;--accent:#c96830;--accent-soft:#f0b48a;--accent-pale:#fce8d8;--line:#f0d0b8;--bg-spot-1:#fdf0e5;--bg-spot-2:#f8e0c8;}
+
+.j-mark{display:inline-block;background:var(--accent-pale);color:var(--accent);font-weight:600;padding:0 4px;border-radius:2px;font-family:'Klee One','Shippori Mincho',serif;}
+.lead{margin-bottom:14px;color:var(--ink-soft);font-size:14px;line-height:1.9;}
+.divider[id]{scroll-margin-top:24px;}
+
+/* 對話 */
+.dialog{background:rgba(255,255,255,.55);border:1px solid var(--line);padding:18px 20px;margin-bottom:16px;border-radius:4px;}
+.dialog-title{font-family:'Shippori Mincho',serif;font-size:16px;font-weight:700;color:var(--accent);margin-bottom:4px;}
+.turn{display:flex;align-items:flex-start;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);}
+.turn:last-child{border-bottom:none;}
+.who{flex-shrink:0;width:52px;font-family:'Shippori Mincho',serif;font-size:14px;font-weight:700;color:var(--accent);padding-top:4px;letter-spacing:.05em;}
+.turn.me .who{color:#a9762a;}
+.turn-body{flex:1;min-width:0;}
+.turn-ja{font-family:'Klee One','Shippori Mincho',serif;font-size:20px;color:var(--ink);line-height:1.5;}
+.turn-romaji{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--ink-mute);font-size:14px;letter-spacing:.05em;margin-top:3px;}
+.turn-meaning{color:var(--ink-soft);font-size:13px;margin-top:3px;}
+.turn .play-btn{flex-shrink:0;}
+
+.quiz-box{background:rgba(255,255,255,.7);border:1px solid var(--line);border-left:4px solid var(--accent);padding:16px 20px;margin-top:20px;border-radius:4px;}
+.quiz-title{font-family:'Shippori Mincho',serif;font-size:18px;font-weight:700;color:var(--ink);margin-bottom:10px;}
+.quiz-ol{margin:0;padding-left:20px;color:var(--ink-soft);line-height:1.8;font-size:15px;}
+.quiz-ol li{margin-bottom:14px;}
+.quiz-ans{margin-top:6px;background:var(--paper-deep);padding:8px 14px;border-radius:4px;font-size:14px;color:var(--ink-soft);}
+.quiz-ans summary{cursor:pointer;font-weight:600;color:var(--accent);}
+.quiz-ans p{margin:8px 0 0 0;line-height:1.9;}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@300;400;500;600&family=Klee+One:wght@400;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../shared.css" />
+<script src="../js/site-chrome.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+<site-header></site-header>
+
+  <h1 class="page-title">いろいろ <span class="accent"><ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby></span>を しました</h1>
+  <div class="page-meta">會話紀錄 · Conversation · 2026 / 12 / 11</div>
+  <p class="page-subtitle">跟老師聊最近買的東西：第一次用電熱地毯、在玄關放了衣架、買了兩片窗簾，都是在ニトリ買的；還有接下來想買的裝飾品</p>
+
+  <div class="speed-control">
+    <label for="rate">速度</label>
+    <input type="range" id="rate" min="0.5" max="1.2" step="0.1" value="1">
+    <span class="speed-value" id="rateValue">1.0x</span>
+  </div>
+
+  <div class="tip">
+    <span class="ui-ic ui-tip" aria-hidden="true"></span><strong>讀完這篇可以這樣說</strong><br>
+    12/11 的口語課，聊的是買給家裡的東西：買了什麼、多大、放在哪裡，還有之後想買什麼。讀完這篇可以：
+    <ul class="tip-list">
+      <li>用 大きさは〜センチです、四角です 說東西的大小和形狀</li>
+      <li>用 〜に〜を置きました 說「把東西放在哪裡」</li>
+      <li>用 〜を二枚買いました 數窗簾、衣服這種薄薄平平的東西</li>
+      <li>用 開ける・閉める 說「打開、關上」窗簾和門窗</li>
+      <li>分清楚 買いたいもの 和 欲しいもの，知道 欲しい 前面用 が</li>
+    </ul>
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="kaiwa">一、以這堂課買的東西為主軸，把對話整理出來</div>
+
+  <p class="lead">
+    下面是照聊天室的筆記重新整理的對話，分成三段。老師在聊天室打的多半是單字，我把它們放回完整的禮貌形句子；
+    老師的問句，還有「机」「いつも」「隣」放進哪一句，是依當時的流程補上的。每一句都可以按 ▶ 跟著唸。
+  </p>
+
+  <div class="dialog">
+    <div class="dialog-title">電熱地毯</div>
+
+    <div class="turn" data-text="週末は何をしましたか。">
+      <div class="who">先生</div>
+      <div class="turn-body">
+        <div class="turn-ja"><ruby>週<rt>しゅう</rt>末<rt>まつ</rt></ruby>は <ruby>何<rt>なに</rt></ruby>を しましたか。</div>
+        <div class="turn-romaji">shuumatsu wa nani o shimashita ka.</div>
+        <div class="turn-meaning">週末做了什麼？</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="turn me" data-text="いろいろ買い物をしました。">
+      <div class="who">わたし</div>
+      <div class="turn-body">
+        <div class="turn-ja">いろいろ <ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>を しました。</div>
+        <div class="turn-romaji">iroiro kaimono o shimashita.</div>
+        <div class="turn-meaning">買了很多東西。</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="turn me" data-text="電気カーペットを買いました。初めて使いました。">
+      <div class="who">わたし</div>
+      <div class="turn-body">
+        <div class="turn-ja"><ruby>電<rt>でん</rt>気<rt>き</rt></ruby>カーペットを <ruby>買<rt>か</rt></ruby>いました。<span class="j-mark"><ruby>初<rt>はじ</rt></ruby>めて</span> <ruby>使<rt>つか</rt></ruby>いました。</div>
+        <div class="turn-romaji">denki kaapetto o kaimashita. hajimete tsukaimashita.</div>
+        <div class="turn-meaning">買了電熱地毯，第一次用。</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="turn" data-text="大きさはどのくらいですか。">
+      <div class="who">先生</div>
+      <div class="turn-body">
+        <div class="turn-ja"><ruby>大<rt>おお</rt></ruby>きさは どのくらいですか。</div>
+        <div class="turn-romaji">ookisa wa dono kurai desu ka.</div>
+        <div class="turn-meaning">大概多大？</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="turn me" data-text="百七十センチです。四角です。">
+      <div class="who">わたし</div>
+      <div class="turn-body">
+        <div class="turn-ja"><ruby>170<rt>ひゃくななじゅう</rt></ruby>センチです。<ruby>四<rt>し</rt>角<rt>かく</rt></ruby>です。</div>
+        <div class="turn-romaji">hyaku nanajuu senchi desu. shikaku desu.</div>
+        <div class="turn-meaning">一百七十公分，四方形的。（聊天室打的是 cm，唸成 センチ）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="turn" data-text="どこに置きましたか。">
+      <div class="who">先生</div>
+      <div class="turn-body">
+        <div class="turn-ja">どこに <ruby>置<rt>お</rt></ruby>きましたか。</div>
+        <div class="turn-romaji">doko ni okimashita ka.</div>
+        <div class="turn-meaning">放在哪裡？</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="turn me" data-text="リビングの床に置きました。机の前です。">
+      <div class="who">わたし</div>
+      <div class="turn-body">
+        <div class="turn-ja">リビングの <ruby>床<rt>ゆか</rt></ruby><span class="j-mark">に <ruby>置<rt>お</rt></ruby>きました</span>。<ruby>机<rt>つくえ</rt></ruby>の <ruby>前<rt>まえ</rt></ruby>です。</div>
+        <div class="turn-romaji">ribingu no yuka ni okimashita. tsukue no mae desu.</div>
+        <div class="turn-meaning">放在客廳的地板上，在桌子前面。（に置きました 見<a href="#oku" style="color:var(--accent);">第三節</a>）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="turn me" data-text="いつもそこで勉強します。">
+      <div class="who">わたし</div>
+      <div class="turn-body">
+        <div class="turn-ja">いつも そこで <ruby>勉<rt>べん</rt>強<rt>きょう</rt></ruby>します。</div>
+        <div class="turn-romaji">itsumo soko de benkyou shimasu.</div>
+        <div class="turn-meaning">我總是在那裡唸書。（在那裡「做事」用 で，跟「放在」那裡的 に 不一樣）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+  </div>
+
+  <div class="dialog">
+    <div class="dialog-title">衣架和窗簾</div>
+
+    <div class="turn" data-text="ほかに何を買いましたか。">
+      <div class="who">先生</div>
+      <div class="turn-body">
+        <div class="turn-ja">ほかに <ruby>何<rt>なに</rt></ruby>を <ruby>買<rt>か</rt></ruby>いましたか。</div>
+        <div class="turn-romaji">hoka ni nani o kaimashita ka.</div>
+        <div class="turn-meaning">還買了什麼？</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="turn me" data-text="ハンガーを買いました。玄関にハンガーを置きました。">
+      <div class="who">わたし</div>
+      <div class="turn-body">
+        <div class="turn-ja">ハンガーを <ruby>買<rt>か</rt></ruby>いました。<span class="j-mark"><ruby>玄<rt>げん</rt>関<rt>かん</rt></ruby>に</span> ハンガーを <ruby>置<rt>お</rt></ruby>きました。</div>
+        <div class="turn-romaji">hangaa o kaimashita. genkan ni hangaa o okimashita.</div>
+        <div class="turn-meaning">買了衣架，放在玄關。（第二句是聊天室裡的原句）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="turn me" data-text="カーテンも二枚買いました。">
+      <div class="who">わたし</div>
+      <div class="turn-body">
+        <div class="turn-ja">カーテンも <span class="j-mark"><ruby>二<rt>に</rt>枚<rt>まい</rt></ruby></span> <ruby>買<rt>か</rt></ruby>いました。</div>
+        <div class="turn-romaji">kaaten mo nimai kaimashita.</div>
+        <div class="turn-meaning">窗簾也買了兩片。（〜枚 見<a href="#mai" style="color:var(--accent);">第四節</a>）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="turn" data-text="カーテンは毎日開けますか。">
+      <div class="who">先生</div>
+      <div class="turn-body">
+        <div class="turn-ja">カーテンは <ruby>毎<rt>まい</rt>日<rt>にち</rt></ruby> <ruby>開<rt>あ</rt></ruby>けますか。</div>
+        <div class="turn-romaji">kaaten wa mainichi akemasu ka.</div>
+        <div class="turn-meaning">窗簾每天都會拉開嗎？</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="turn me" data-text="はい、朝開けて、夜閉めます。">
+      <div class="who">わたし</div>
+      <div class="turn-body">
+        <div class="turn-ja">はい、<ruby>朝<rt>あさ</rt></ruby> <span class="j-mark"><ruby>開<rt>あ</rt></ruby>けて</span>、<ruby>夜<rt>よる</rt></ruby> <span class="j-mark"><ruby>閉<rt>し</rt></ruby>めます</span>。</div>
+        <div class="turn-romaji">hai, asa akete, yoru shimemasu.</div>
+        <div class="turn-meaning">會，早上拉開，晚上拉上。（見<a href="#akeru" style="color:var(--accent);">第五節</a>）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+  </div>
+
+  <div class="dialog">
+    <div class="dialog-title">在ニトリ買的，還有想買的東西</div>
+
+    <div class="turn" data-text="どこで買いましたか。">
+      <div class="who">先生</div>
+      <div class="turn-body">
+        <div class="turn-ja">どこで <ruby>買<rt>か</rt></ruby>いましたか。</div>
+        <div class="turn-romaji">doko de kaimashita ka.</div>
+        <div class="turn-meaning">在哪裡買的？</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="turn me" data-text="ニトリで買いました。">
+      <div class="who">わたし</div>
+      <div class="turn-body">
+        <div class="turn-ja">ニトリで <ruby>買<rt>か</rt></ruby>いました。</div>
+        <div class="turn-romaji">nitori de kaimashita.</div>
+        <div class="turn-meaning">在ニトリ（Nitori，日本的家具、家飾連鎖店）買的。</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="turn" data-text="ニトリにはいろいろなタイプがありますね。">
+      <div class="who">先生</div>
+      <div class="turn-body">
+        <div class="turn-ja">ニトリには いろいろな タイプが ありますね。</div>
+        <div class="turn-romaji">nitori ni wa iroiro na taipu ga arimasu ne.</div>
+        <div class="turn-meaning">ニトリ有各種款式呢。（いろいろ 接名詞要加 な）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="turn" data-text="ほかに欲しいものがありますか。">
+      <div class="who">先生</div>
+      <div class="turn-body">
+        <div class="turn-ja">ほかに <ruby>欲<rt>ほ</rt></ruby>しいものが ありますか。</div>
+        <div class="turn-romaji">hoka ni hoshii mono ga arimasu ka.</div>
+        <div class="turn-meaning">還有其他想要的東西嗎？（老師也打了 買いたいもの，見<a href="#hoshii" style="color:var(--accent);">第六節</a>）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="turn me" data-text="飾りが欲しいです。飾りを買いたいです。">
+      <div class="who">わたし</div>
+      <div class="turn-body">
+        <div class="turn-ja"><ruby>飾<rt>かざ</rt></ruby>りが <span class="j-mark"><ruby>欲<rt>ほ</rt></ruby>しいです</span>。<ruby>飾<rt>かざ</rt></ruby>りを <span class="j-mark"><ruby>買<rt>か</rt></ruby>いたいです</span>。</div>
+        <div class="turn-romaji">kazari ga hoshii desu. kazari o kaitai desu.</div>
+        <div class="turn-meaning">想要裝飾品，想買裝飾品。（注意前面的助詞：欲しい 用 が，買いたい 用 を）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="turn me" data-text="机の隣に置きたいです。">
+      <div class="who">わたし</div>
+      <div class="turn-body">
+        <div class="turn-ja"><ruby>机<rt>つくえ</rt></ruby>の <ruby>隣<rt>となり</rt></ruby>に <ruby>置<rt>お</rt></ruby>きたいです。</div>
+        <div class="turn-romaji">tsukue no tonari ni okitai desu.</div>
+        <div class="turn-meaning">想放在桌子旁邊。</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="tango">二、對話裡的新單字是這些</div>
+
+  <p class="lead">
+    這段對話第一次出現的字有十四個，大部分是家裡的東西和地方，加上三個動詞和一個想要的「欲しい」。其他的字以前都學過，這裡不再列：
+  </p>
+  <ul class="tip-list" style="margin:-4px 0 16px;color:var(--ink-soft);font-size:14px;line-height:1.9;">
+    <li>机（つくえ，tsukue）：<a href="2026-08-15-x-ga-arimasen.html" style="color:var(--accent);">8/15〈X がありません〉</a></li>
+    <li>隣（となり，tonari）：<a href="2026-08-18-x-wa-y-no-mae.html" style="color:var(--accent);">8/18〈XはYの前です〉</a>，跟 横 的差別也在那篇</li>
+    <li>いつも（itsumo）：<a href="2026-08-20-hindo.html" style="color:var(--accent);">8/20〈頻率副詞〉</a></li>
+    <li>大きさ（おおきさ，ookisa）：<a href="2026-10-04-omosa-kyori.html" style="color:var(--accent);">10/4〈重さ・距離〉</a>，大きい 去掉 い 加 さ</li>
+    <li>センチ（senchi）：<a href="2026-10-27-hantaigo.html" style="color:var(--accent);">10/27〈形容詞的反義詞〉</a>的 百六十センチ</li>
+    <li>いろいろな（iroiro na）：<a href="2026-08-21-bouldering-kaiwa.html" style="color:var(--accent);">8/21 抱石會話</a>的 いろいろな種類</li>
+    <li>開ける（あける，akeru）：<a href="2026-08-16-fu-tango.html" style="color:var(--accent);">8/16〈ふ 的單字〉</a>的 蓋を開けます</li>
+    <li>〜たいです：<a href="2026-11-02-shitai-desu.html" style="color:var(--accent);">11/2〈〜たいです〉</a></li>
+    <li>電気（でんき，denki）：<a href="2026-11-22-fuyu-no-heya.html" style="color:var(--accent);">11/22〈部屋は暖かいです〉</a>的 電気毛布（電熱毯），這次換成鋪在地上的 電気カーペット</li>
+  </ul>
+
+  <div class="section">
+    <div class="section-title"><span class="ui-ic ui-book" aria-hidden="true"></span>本課的新字</div>
+
+    <div class="word-item" data-text="電気カーペット">
+      <div class="word-content">
+        <div class="word-ja"><ruby>電<rt>でん</rt>気<rt>き</rt></ruby>カーペット</div>
+        <div class="word-romaji">denki kaapetto</div>
+        <div class="word-pos">名詞</div>
+        <div class="word-meaning">電熱地毯：鋪在地上、插電會熱的地毯。カーペット ← 英語 carpet，日文指鋪滿一大塊的地毯</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="初めて">
+      <div class="word-content">
+        <div class="word-ja"><ruby>初<rt>はじ</rt></ruby>めて</div>
+        <div class="word-romaji">hajimete</div>
+        <div class="word-pos">副詞</div>
+        <div class="word-meaning">第一次：初めて使いました＝第一次用。常寫成平假名 はじめて，<a href="2026-06-19-haishin-kaijo.html" style="color:var(--accent);">6/19 會場告示</a>的「はじめての方」就是這個字</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="四角">
+      <div class="word-content">
+        <div class="word-ja"><ruby>四<rt>し</rt>角<rt>かく</rt></ruby></div>
+        <div class="word-romaji">shikaku</div>
+        <div class="word-pos">名詞</div>
+        <div class="word-meaning">四方形、四角形；說「四方形的」是 四角です，也可以說 四角い（い形容詞）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="リビング">
+      <div class="word-content">
+        <div class="word-ja">リビング</div>
+        <div class="word-romaji">ribingu</div>
+        <div class="word-pos">名詞</div>
+        <div class="word-meaning">客廳 ← 英語 living room，日文把 room 省掉只留 living；英語單說 living 不是客廳的意思</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="床">
+      <div class="word-content">
+        <div class="word-ja"><ruby>床<rt>ゆか</rt></ruby></div>
+        <div class="word-romaji">yuka</div>
+        <div class="word-pos">名詞</div>
+        <div class="word-meaning">地板（不是床！）；床上是 ベッド</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="ハンガー">
+      <div class="word-content">
+        <div class="word-ja">ハンガー</div>
+        <div class="word-romaji">hangaa</div>
+        <div class="word-pos">名詞</div>
+        <div class="word-meaning">衣架 ← 英語 hanger（hang 掛＋-er）；日文多半指掛衣服的衣架，也包括立在地上的掛衣架</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="玄関">
+      <div class="word-content">
+        <div class="word-ja"><ruby>玄<rt>げん</rt>関<rt>かん</rt></ruby></div>
+        <div class="word-romaji">genkan</div>
+        <div class="word-pos">名詞</div>
+        <div class="word-meaning">玄關：進門脫鞋的地方，跟中文說的「玄關」同一個意思</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="置く">
+      <div class="word-content">
+        <div class="word-ja"><ruby>置<rt>お</rt></ruby>く → <ruby>置<rt>お</rt></ruby>いた</div>
+        <div class="word-romaji">oku → oita</div>
+        <div class="word-pos">動詞（五段）</div>
+        <div class="word-meaning">放、擺；ます形 置きます，て形 置いて。放在哪裡用 に</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="カーテン">
+      <div class="word-content">
+        <div class="word-ja">カーテン</div>
+        <div class="word-romaji">kaaten</div>
+        <div class="word-pos">名詞</div>
+        <div class="word-meaning">窗簾 ← 英語 curtain；意思跟英文一樣</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="二枚">
+      <div class="word-content">
+        <div class="word-ja"><ruby>二<rt>に</rt>枚<rt>まい</rt></ruby></div>
+        <div class="word-romaji">nimai</div>
+        <div class="word-pos">量詞</div>
+        <div class="word-meaning">兩片、兩張、兩件：〜枚 數薄薄平平的東西（窗簾、衣服、紙、票）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="閉める">
+      <div class="word-content">
+        <div class="word-ja"><ruby>閉<rt>し</rt></ruby>める → <ruby>閉<rt>し</rt></ruby>めた</div>
+        <div class="word-romaji">shimeru → shimeta</div>
+        <div class="word-pos">動詞（一段）</div>
+        <div class="word-meaning">關上、拉上（窗簾、門、窗）；ます形 閉めます。反義詞是 開ける → 開けた（akeru → aketa）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="タイプ">
+      <div class="word-content">
+        <div class="word-ja">タイプ</div>
+        <div class="word-romaji">taipu</div>
+        <div class="word-pos">名詞</div>
+        <div class="word-meaning">款式、種類 ← 英語 type；也用來說人「是我喜歡的類型」（私のタイプです）</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="欲しい">
+      <div class="word-content">
+        <div class="word-ja"><ruby>欲<rt>ほ</rt></ruby>しい</div>
+        <div class="word-romaji">hoshii</div>
+        <div class="word-pos">い形容詞</div>
+        <div class="word-meaning">想要（某樣東西）：〜が欲しいです。欲しいもの＝想要的東西</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="飾り">
+      <div class="word-content">
+        <div class="word-ja"><ruby>飾<rt>かざ</rt></ruby>り</div>
+        <div class="word-romaji">kazari</div>
+        <div class="word-pos">名詞</div>
+        <div class="word-meaning">裝飾、裝飾品；從動詞 飾る（かざる，裝飾）來的，把字尾 る 換成 り 就變名詞</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="mnemonic taigi">
+      <span class="mi mi-taigi" aria-hidden="true"></span><strong>台語線索 — 四角 和 電気 整串都像台語</strong><br>
+      <span class="compare">四角</span> 台語唸 si-kak，日文 しかく（shikaku），兩個音都對得上。
+      <span class="compare">電気</span> 台語唸 tian-khi，日文 でんき（denki），電 tian → でん、氣 khi → き。
+      電 在 <a href="2026-11-22-fuyu-no-heya.html">11/22 的 電気毛布</a> 已經看過，這次加上 カーペット 就是電熱地毯。
+    </div>
+
+    <div class="mnemonic">
+      <span class="mi mi-memo" aria-hidden="true"></span><strong>我的記憶小撇步 — 床 在日文是地板</strong><br>
+      中文的 床 是睡覺的地方，日文的 <span class="compare">床（ゆか）</span> 是腳踩的地板，睡的床是 ベッド。
+      可以想成日本人在榻榻米地板上鋪棉被睡覺，睡的地方就是地板。
+      ゆか 是訓讀，跟漢字的音沒關係，要直接記。
+    </div>
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="oku">三、把東西放在哪裡，是用 〜に〜を置きました 說的</div>
+
+  <p class="lead">
+    這堂課有好幾句都在講「放在哪裡」：地毯放在客廳地板，衣架放在玄關，裝飾品想放在桌子旁邊。
+    放的地方後面接 に，放的東西後面接 を，最後是 置きました。
+  </p>
+
+  <div class="sum-cards">
+    <div class="sum-card"><div class="want">把衣架放在玄關</div><div class="pat">玄関<b>に</b> ハンガー<b>を</b> 置きました</div><div class="ex jp"><ruby>玄<rt>げん</rt>関<rt>かん</rt></ruby>に ハンガーを <ruby>置<rt>お</rt></ruby>きました<span class="ro">genkan ni hangaa o okimashita</span></div></div>
+    <div class="sum-card"><div class="want">把地毯放在客廳地板上</div><div class="pat">リビングの床<b>に</b> 置きました</div><div class="ex jp">カーペットを リビングの <ruby>床<rt>ゆか</rt></ruby>に <ruby>置<rt>お</rt></ruby>きました<span class="ro">kaapetto o ribingu no yuka ni okimashita</span></div></div>
+    <div class="sum-card"><div class="want">想放在桌子旁邊</div><div class="pat">机の隣<b>に</b> 置きたいです</div><div class="ex jp"><ruby>机<rt>つくえ</rt></ruby>の <ruby>隣<rt>となり</rt></ruby>に <ruby>置<rt>お</rt></ruby>きたいです<span class="ro">tsukue no tonari ni okitai desu</span></div></div>
+  </div>
+
+  <div class="alert">
+    <span class="ui-ic ui-alert" aria-hidden="true"></span><strong>放東西用 に，在那裡做事用 で</strong><br>
+    東西最後停在哪裡用 に：<span class="compare">床に置きました</span>。人在那個地方做一件事用 で：<span class="compare">そこで勉強します</span>。
+    「机の前」「机の隣」這種位置詞是名詞，前面用 の 接，在 <a href="2026-08-18-x-wa-y-no-mae.html" style="color:var(--accent);">8/18〈XはYの前です〉</a>學過。
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="mai">四、薄薄平平的東西是用 〜枚 數的</div>
+
+  <p class="lead">
+    日文數東西要看東西長什麼樣子，換不同的量詞。窗簾、衣服、紙、票這類薄薄一片的東西用 〜枚（まい）。
+    一到十都照數字直接唸，沒有音變，<a href="2026-08-21-kagetsu.html" style="color:var(--accent);">8/21〈〜か月〉</a>有提到 一枚 不會變促音。
+  </p>
+
+  <div class="sum-cards">
+    <div class="sum-card"><div class="want">窗簾兩片</div><div class="pat">カーテンを <b>二枚</b> 買いました</div><div class="ex jp">カーテンを <ruby>二<rt>に</rt>枚<rt>まい</rt></ruby> <ruby>買<rt>か</rt></ruby>いました<span class="ro">kaaten o nimai kaimashita</span></div></div>
+    <div class="sum-card"><div class="want">T 恤一件</div><div class="pat">Tシャツを <b>一枚</b> ください</div><div class="ex jp">Tシャツを <ruby>一<rt>いち</rt>枚<rt>まい</rt></ruby> ください<span class="ro">tiishatsu o ichimai kudasai</span></div></div>
+    <div class="sum-card"><div class="want">票三張</div><div class="pat">チケットが <b>三枚</b> あります</div><div class="ex jp">チケットが <ruby>三<rt>さん</rt>枚<rt>まい</rt></ruby> あります<span class="ro">chiketto ga sanmai arimasu</span></div></div>
+  </div>
+
+  <div class="note">
+    <span class="ui-ic ui-note" aria-hidden="true"></span><strong>數量放在動詞前面</strong><br>
+    中文說「買了兩片窗簾」，數量在名詞前面；日文習慣說 カーテンを二枚買いました，數量放在 を 後面、動詞前面。
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="akeru">五、開ける 和 閉める 是一組意思相反的動詞</div>
+
+  <p class="lead">
+    窗簾、門、窗戶、箱子的蓋子，打開用 開ける，關上用 閉める。兩個都是一段動詞，打開或關上的東西後面接 を。
+    漢字跟中文的「開」「閉」同字同義，只要記讀音。
+  </p>
+
+  <div class="sum-cards">
+    <div class="sum-card"><div class="want">早上拉開窗簾</div><div class="pat">カーテンを <b>開けます</b></div><div class="ex jp"><ruby>朝<rt>あさ</rt></ruby>、カーテンを <ruby>開<rt>あ</rt></ruby>けます<span class="ro">asa, kaaten o akemasu</span></div></div>
+    <div class="sum-card"><div class="want">晚上拉上窗簾</div><div class="pat">カーテンを <b>閉めます</b></div><div class="ex jp"><ruby>夜<rt>よる</rt></ruby>、カーテンを <ruby>閉<rt>し</rt></ruby>めます<span class="ro">yoru, kaaten o shimemasu</span></div></div>
+    <div class="sum-card"><div class="want">把窗戶打開</div><div class="pat">窓を <b>開けました</b></div><div class="ex jp"><ruby>窓<rt>まど</rt></ruby>を <ruby>開<rt>あ</rt></ruby>けました<span class="ro">mado o akemashita</span></div></div>
+  </div>
+
+  <div class="mnemonic">
+    <span class="mi mi-memo" aria-hidden="true"></span><strong>我的記憶小撇步 — 開ける 的 あ 是張開嘴</strong><br>
+    <span class="compare">開ける（あける）</span> 唸 あ 的時候嘴巴張得最大，就是「打開」；
+    <span class="compare">閉める（しめる）</span> 唸 し 的時候牙齒合起來，就是「關上」。
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="hoshii">六、想要東西用 〜が欲しい，想做一件事用 〜たい</div>
+
+  <p class="lead">
+    老師在聊天室打了 買いたいもの 和 欲しいもの，中文都可以翻成「想要的東西」，但日文的結構不一樣。
+    〜たい 接在動詞後面，說「想做一件事」；欲しい 本身是い形容詞，說「想要一樣東西」，前面用 が。
+  </p>
+
+  <div class="sum-cards">
+    <div class="sum-card"><div class="want">想要裝飾品（東西）</div><div class="pat">飾り<b>が</b> 欲しいです</div><div class="ex jp"><ruby>飾<rt>かざ</rt></ruby>りが <ruby>欲<rt>ほ</rt></ruby>しいです<span class="ro">kazari ga hoshii desu</span></div></div>
+    <div class="sum-card"><div class="want">想買裝飾品（動作）</div><div class="pat">飾り<b>を</b> 買いたいです</div><div class="ex jp"><ruby>飾<rt>かざ</rt></ruby>りを <ruby>買<rt>か</rt></ruby>いたいです<span class="ro">kazari o kaitai desu</span></div></div>
+    <div class="sum-card"><div class="want">想要的東西</div><div class="pat"><b>欲しい</b>もの</div><div class="ex jp"><ruby>欲<rt>ほ</rt></ruby>しいものは ありますか<span class="ro">hoshii mono wa arimasu ka</span></div></div>
+    <div class="sum-card"><div class="want">想買的東西</div><div class="pat">買い<b>たい</b>もの</div><div class="ex jp"><ruby>買<rt>か</rt></ruby>いたいものは カーテンです<span class="ro">kaitai mono wa kaaten desu</span></div></div>
+  </div>
+
+  <div class="alert">
+    <span class="ui-ic ui-alert" aria-hidden="true"></span><strong>欲しい 前面不說 を</strong><br>
+    欲しい 是形容詞，跟 好き 一樣前面用 が：飾りが欲しいです，不說 飾りを欲しいです。
+    另外 欲しい 和 〜たい 都只用來說自己（或問對方），說別人想要什麼要換別的說法，之後再學。
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="matome">七、最後把這段對話用得到的句子放在一起看</div>
+
+  <p class="lead">
+    下面這幾個句型都是從這堂課的對話來的，換掉裡面的字，就可以講自己家裡的東西。
+  </p>
+
+  <div class="sum-cards">
+    <div class="sum-card"><div class="want">第一次做某件事</div><div class="pat"><b>初めて</b>〜ました</div><div class="ex jp"><ruby>初<rt>はじ</rt></ruby>めて <ruby>納<rt>なっ</rt>豆<rt>とう</rt></ruby>を <ruby>食<rt>た</rt></ruby>べました<span class="ro">hajimete nattou o tabemashita</span></div></div>
+    <div class="sum-card"><div class="want">說大小和形狀</div><div class="pat">大きさは〜センチです、<b>四角</b>です</div><div class="ex jp"><ruby>大<rt>おお</rt></ruby>きさは <ruby>50<rt>ごじゅっ</rt></ruby>センチです<span class="ro">ookisa wa gojussenchi desu</span></div></div>
+    <div class="sum-card"><div class="want">放在某個地方</div><div class="pat">〜<b>に</b>〜を <b>置きました</b></div><div class="ex jp"><ruby>机<rt>つくえ</rt></ruby>の <ruby>上<rt>うえ</rt></ruby>に <ruby>本<rt>ほん</rt></ruby>を <ruby>置<rt>お</rt></ruby>きました<span class="ro">tsukue no ue ni hon o okimashita</span></div></div>
+    <div class="sum-card"><div class="want">數薄平的東西</div><div class="pat">〜を 數字＋<b>枚</b> 動詞</div><div class="ex jp"><ruby>紙<rt>かみ</rt></ruby>を <ruby>五<rt>ご</rt>枚<rt>まい</rt></ruby> ください<span class="ro">kami o gomai kudasai</span></div></div>
+    <div class="sum-card"><div class="want">打開／關上</div><div class="pat">〜を <b>開けます</b>／<b>閉めます</b></div><div class="ex jp">ドアを <ruby>閉<rt>し</rt></ruby>めてください<span class="ro">doa o shimete kudasai</span></div></div>
+    <div class="sum-card"><div class="want">想要一樣東西</div><div class="pat">〜<b>が 欲しいです</b></div><div class="ex jp"><ruby>新<rt>あたら</rt></ruby>しい <ruby>机<rt>つくえ</rt></ruby>が <ruby>欲<rt>ほ</rt></ruby>しいです<span class="ro">atarashii tsukue ga hoshii desu</span></div></div>
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="quiz">八、換你自己做做看 · Self-Quiz</div>
+
+  <div class="quiz-box">
+    <div class="quiz-title"><span class="ui-ic ui-quiz" aria-hidden="true"></span>依提示寫出日文</div>
+    <ol class="quiz-ol">
+      <li>我第一次用電熱地毯。（提示：初めて）
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>初めて電気カーペットを使いました。<br>hajimete denki kaapetto o tsukaimashita.</p>
+        </details>
+      </li>
+      <li>我把衣架放在玄關。（提示：玄関、ハンガー、置きました）
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>玄関にハンガーを置きました。<br>genkan ni hangaa o okimashita.</p>
+        </details>
+      </li>
+      <li>我買了三片窗簾。（提示：〜枚）
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>カーテンを三枚買いました。<br>kaaten o sanmai kaimashita.</p>
+        </details>
+      </li>
+      <li>晚上把窗簾拉上。（提示：夜、閉めます）
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>夜、カーテンを閉めます。<br>yoru, kaaten o shimemasu.</p>
+        </details>
+      </li>
+      <li>我想要新的地毯。（提示：欲しい，注意助詞）
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>新しいカーペットが欲しいです。<br>atarashii kaapetto ga hoshii desu.</p>
+        </details>
+      </li>
+    </ol>
+  </div>
+
+  <a href="2026-11-02-shitai-desu.html" class="next-link">
+    <span class="next-kicker">— 複習 —</span>
+    <span class="next-title">〜たいです <span class="next-arrow">→</span></span>
+    <span class="next-sub">11/2 買いたいです 的「想做」在那篇</span>
+  </a>
+  <a href="2026-08-18-x-wa-y-no-mae.html" class="next-link">
+    <span class="next-kicker">— 複習 —</span>
+    <span class="next-title">XはYの前です <span class="next-arrow">→</span></span>
+    <span class="next-sub">8/18 前・隣・上 這些位置詞，机の隣に置きたいです 用得到</span>
+  </a>
+  <a href="2026-11-22-fuyu-no-heya.html" class="next-link">
+    <span class="next-kicker">— Related —</span>
+    <span class="next-title">部屋は暖かいです <span class="next-arrow">→</span></span>
+    <span class="next-sub">11/22 冬天的房間：電気毛布、エアコン，這次多了 電気カーペット</span>
+  </a>
+  <a href="2026-11-24-blog-osaka-kaiwa.html" class="next-link">
+    <span class="next-kicker">— Prev —</span>
+    <span class="next-title">ブログの画面を作っています <span class="next-arrow">→</span></span>
+    <span class="next-sub">11/24 的會話課：做部落格、天氣、星期四去大阪</span>
+  </a>
+<site-footer></site-footer>
+</div>
+
+<script src="../js/tts.js"></script>
+<script>
+  const rateSlider = document.getElementById('rate');
+  const rateValue = document.getElementById('rateValue');
+  rateSlider.addEventListener('input', () => {
+    rateValue.textContent = rateSlider.value + 'x';
+  });
+  function speak(text, button) {
+    return JTalk.speak(text, button, { rate: parseFloat(rateSlider.value) });
+  }
+  document.querySelectorAll('.turn[data-text], .word-item[data-text]').forEach(item => {
+    const button = item.querySelector('.play-btn');
+    const text = item.dataset.text;
+    const handler = (e) => { e.stopPropagation(); speak(text, button); };
+    button.addEventListener('click', handler);
+  });
+</script>
+</body>
+</html>

@@ -1,6 +1,390 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-11",
  "words": [
+  {
+   "text": "蛇口",
+   "ja": "<ruby>蛇<rt>じゃ</rt>口<rt>ぐち</rt></ruby>",
+   "kana": "じゃぐち",
+   "romaji": "jaguchi",
+   "meaning": "水龍頭 — 蛇 唸音讀 じゃ，口 接在後面變成 ぐち",
+   "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">→</span>じゃぐち<span class=\"ar\">→</span></span></span>\n          <span class=\"acc-note\">平板型</span>",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-jaguchi-imo.html",
+     "title": "蛇口・じゃがいも・さつまいも"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "text": "蛇口から水が出ません。",
+   "ja": "<ruby>蛇<rt>じゃ</rt>口<rt>ぐち</rt></ruby>から<ruby>水<rt>みず</rt></ruby>が<ruby>出<rt>で</rt></ruby>ません。",
+   "kana": "じゃぐちからみずがでません。",
+   "romaji": "jaguchi kara mizu ga demasen.",
+   "meaning": "水龍頭沒有水出來。水是從水龍頭「出來」的，所以用 から（從）",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-jaguchi-imo.html",
+     "title": "蛇口・じゃがいも・さつまいも"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "text": "蛇口はどこにありますか。",
+   "ja": "<ruby>蛇<rt>じゃ</rt>口<rt>ぐち</rt></ruby>はどこにありますか。",
+   "kana": "じゃぐちはどこにありますか。",
+   "romaji": "jaguchi wa doko ni arimasu ka.",
+   "meaning": "水龍頭在哪裡？東西用 あります",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-jaguchi-imo.html",
+     "title": "蛇口・じゃがいも・さつまいも"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "text": "じゃがいも",
+   "ja": "じゃがいも",
+   "kana": "じゃがいも",
+   "romaji": "jagaimo",
+   "meaning": "馬鈴薯、洋芋 — 平常寫平假名，也常看到片假名 ジャガイモ",
+   "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">→</span>じゃがいも<span class=\"ar\">→</span></span></span>\n          <span class=\"acc-note\">平板型</span>",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-jaguchi-imo.html",
+     "title": "蛇口・じゃがいも・さつまいも"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "text": "さつまいも",
+   "ja": "さつまいも",
+   "kana": "さつまいも",
+   "romaji": "satsumaimo",
+   "meaning": "地瓜、番薯 — 漢字寫 薩摩芋，平常寫假名",
+   "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">→</span>さつまいも<span class=\"ar\">→</span></span></span>\n          <span class=\"acc-note\">平板型</span>",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-jaguchi-imo.html",
+     "title": "蛇口・じゃがいも・さつまいも"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "text": "焼き芋",
+   "ja": "<ruby>焼<rt>や</rt></ruby>き<ruby>芋<rt>いも</rt></ruby>",
+   "kana": "やきいも",
+   "romaji": "yakiimo",
+   "meaning": "烤地瓜 — 日本冬天的街頭小吃，說 焼き芋 一定是烤地瓜，不是烤馬鈴薯",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-jaguchi-imo.html",
+     "title": "蛇口・じゃがいも・さつまいも"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "text": "カレーにじゃがいもとにんじんを入れます。",
+   "ja": "カレーにじゃがいもとにんじんを<ruby>入<rt>い</rt></ruby>れます。",
+   "kana": "カレーにじゃがいもとにんじんをいれます。",
+   "romaji": "karee ni jagaimo to ninjin o iremasu.",
+   "meaning": "咖哩裡放馬鈴薯和紅蘿蔔。にんじん 在 11/23 韓國料理學過",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-jaguchi-imo.html",
+     "title": "蛇口・じゃがいも・さつまいも"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "text": "冬は焼き芋をよく食べます。",
+   "ja": "<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>焼<rt>や</rt></ruby>き<ruby>芋<rt>いも</rt></ruby>をよく<ruby>食<rt>た</rt></ruby>べます。",
+   "kana": "ふゆはやきいもをよくたべます。",
+   "romaji": "fuyu wa yakiimo o yoku tabemasu.",
+   "meaning": "冬天常吃烤地瓜。よく＝常常，見 頻率副詞",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-jaguchi-imo.html",
+     "title": "蛇口・じゃがいも・さつまいも"
+    }
+   ],
+   "tags": []
+  },
+  {
+   "text": "電気カーペット",
+   "ja": "<ruby>電<rt>でん</rt>気<rt>き</rt></ruby>カーペット",
+   "kana": "でんきカーペット",
+   "romaji": "denki kaapetto",
+   "meaning": "電熱地毯：鋪在地上、插電會熱的地毯。カーペット ← 英語 carpet，日文指鋪滿一大塊的地毯",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-nitori-kaimono-kaiwa.html",
+     "title": "いろいろ買い物をしました"
+    }
+   ],
+   "tags": [
+    "生活雜貨"
+   ]
+  },
+  {
+   "text": "初めて",
+   "ja": "<ruby>初<rt>はじ</rt></ruby>めて",
+   "kana": "はじめて",
+   "romaji": "hajimete",
+   "meaning": "第一次：初めて使いました＝第一次用。常寫成平假名 はじめて，6/19 會場告示的「はじめての方」就是這個字",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-nitori-kaimono-kaiwa.html",
+     "title": "いろいろ買い物をしました"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "四角",
+   "ja": "<ruby>四<rt>し</rt>角<rt>かく</rt></ruby>",
+   "kana": "しかく",
+   "romaji": "shikaku",
+   "meaning": "四方形、四角形；說「四方形的」是 四角です，也可以說 四角い（い形容詞）",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-nitori-kaimono-kaiwa.html",
+     "title": "いろいろ買い物をしました"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "リビング",
+   "ja": "リビング",
+   "kana": "リビング",
+   "romaji": "ribingu",
+   "meaning": "客廳 ← 英語 living room，日文把 room 省掉只留 living；英語單說 living 不是客廳的意思",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-nitori-kaimono-kaiwa.html",
+     "title": "いろいろ買い物をしました"
+    }
+   ],
+   "tags": [
+    "場所"
+   ]
+  },
+  {
+   "text": "床",
+   "ja": "<ruby>床<rt>ゆか</rt></ruby>",
+   "kana": "ゆか",
+   "romaji": "yuka",
+   "meaning": "地板（不是床！）；床上是 ベッド",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-nitori-kaimono-kaiwa.html",
+     "title": "いろいろ買い物をしました"
+    }
+   ],
+   "tags": [
+    "場所"
+   ]
+  },
+  {
+   "text": "ハンガー",
+   "ja": "ハンガー",
+   "kana": "ハンガー",
+   "romaji": "hangaa",
+   "meaning": "衣架 ← 英語 hanger（hang 掛＋-er）；日文多半指掛衣服的衣架，也包括立在地上的掛衣架",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-nitori-kaimono-kaiwa.html",
+     "title": "いろいろ買い物をしました"
+    }
+   ],
+   "tags": [
+    "生活雜貨"
+   ]
+  },
+  {
+   "text": "玄関",
+   "ja": "<ruby>玄<rt>げん</rt>関<rt>かん</rt></ruby>",
+   "kana": "げんかん",
+   "romaji": "genkan",
+   "meaning": "玄關：進門脫鞋的地方，跟中文說的「玄關」同一個意思",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-nitori-kaimono-kaiwa.html",
+     "title": "いろいろ買い物をしました"
+    }
+   ],
+   "tags": [
+    "場所"
+   ]
+  },
+  {
+   "text": "置く",
+   "ja": "<ruby>置<rt>お</rt></ruby>く → <ruby>置<rt>お</rt></ruby>いた",
+   "kana": "おく → おいた",
+   "romaji": "oku → oita",
+   "meaning": "放、擺；ます形 置きます，て形 置いて。放在哪裡用 に",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-nitori-kaimono-kaiwa.html",
+     "title": "いろいろ買い物をしました"
+    }
+   ],
+   "tags": [
+    "動詞"
+   ]
+  },
+  {
+   "text": "カーテン",
+   "ja": "カーテン",
+   "kana": "カーテン",
+   "romaji": "kaaten",
+   "meaning": "窗簾 ← 英語 curtain；意思跟英文一樣",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-nitori-kaimono-kaiwa.html",
+     "title": "いろいろ買い物をしました"
+    }
+   ],
+   "tags": [
+    "生活雜貨"
+   ]
+  },
+  {
+   "text": "二枚",
+   "ja": "<ruby>二<rt>に</rt>枚<rt>まい</rt></ruby>",
+   "kana": "にまい",
+   "romaji": "nimai",
+   "meaning": "兩片、兩張、兩件：〜枚 數薄薄平平的東西（窗簾、衣服、紙、票）",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-nitori-kaimono-kaiwa.html",
+     "title": "いろいろ買い物をしました"
+    }
+   ],
+   "tags": [
+    "數字"
+   ]
+  },
+  {
+   "text": "閉める",
+   "ja": "<ruby>閉<rt>し</rt></ruby>める → <ruby>閉<rt>し</rt></ruby>めた",
+   "kana": "しめる → しめた",
+   "romaji": "shimeru → shimeta",
+   "meaning": "關上、拉上（窗簾、門、窗）；ます形 閉めます。反義詞是 開ける → 開けた（akeru → aketa）",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-nitori-kaimono-kaiwa.html",
+     "title": "いろいろ買い物をしました"
+    }
+   ],
+   "tags": [
+    "動詞"
+   ]
+  },
+  {
+   "text": "タイプ",
+   "ja": "タイプ",
+   "kana": "タイプ",
+   "romaji": "taipu",
+   "meaning": "款式、種類 ← 英語 type；也用來說人「是我喜歡的類型」（私のタイプです）",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-nitori-kaimono-kaiwa.html",
+     "title": "いろいろ買い物をしました"
+    }
+   ],
+   "tags": [
+    "購物"
+   ]
+  },
+  {
+   "text": "欲しい",
+   "ja": "<ruby>欲<rt>ほ</rt></ruby>しい",
+   "kana": "ほしい",
+   "romaji": "hoshii",
+   "meaning": "想要（某樣東西）：〜が欲しいです。欲しいもの＝想要的東西",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-nitori-kaimono-kaiwa.html",
+     "title": "いろいろ買い物をしました"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "購物"
+   ]
+  },
+  {
+   "text": "飾り",
+   "ja": "<ruby>飾<rt>かざ</rt></ruby>り",
+   "kana": "かざり",
+   "romaji": "kazari",
+   "meaning": "裝飾、裝飾品；從動詞 飾る（かざる，裝飾）來的，把字尾 る 換成 り 就變名詞",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-11",
+     "href": "lessons/2026-12-11-nitori-kaimono-kaiwa.html",
+     "title": "いろいろ買い物をしました"
+    }
+   ],
+   "tags": [
+    "生活雜貨"
+   ]
+  },
   {
    "text": "天気がよいので、海に行きます。",
    "ja": "<ruby>天<rt>てん</rt>気<rt>き</rt></ruby>が　よいので、<ruby>海<rt>うみ</rt></ruby>に　<ruby>行<rt>い</rt></ruby>きます。",

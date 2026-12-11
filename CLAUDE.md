@@ -175,7 +175,9 @@ Calendar 會自動重算——`data-date` 提供即可，新月份不必動 cale
 > 更新 `data/kanji-readings.json`（會連網下載 KANJIDIC2）。腳本會列出查無讀音的字。
 
 **Step 7 — 主動問要不要複習**：課程頁做完、`build-all.sh` 跑完、截完圖之後，
-**主動問 Scarlett「要不要現在複習？」**（不用等她開口）。她答應就照 `fukushuu` skill
+**主動問 Scarlett「要不要現在複習？」**（不用等她開口）。她答應就直接打開 Mac app（2026-12-11 起）：
+`open ~/Applications/"Claude Apps"/複習.app`，不在對話裡出題。
+沒有 app 的環境（iPhone 雲端 session）或她說要在對話裡練，才照 `fukushuu` skill
 （[.claude/skills/fukushuu/SKILL.md](.claude/skills/fukushuu/SKILL.md)）跑 `session --lesson <這一課的日期>`，
 新題會優先從剛做的課出。
 

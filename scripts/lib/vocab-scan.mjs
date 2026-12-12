@@ -47,7 +47,9 @@ export function extractFromHtml(html) {
     const m = /data-grammar="([^"]*)"/.exec(tag);
     return m ? m[1].split(/[\s,，、]+/).filter(Boolean) : undefined;
   };
-  const push = (text, jaHtml, romaji, meaning, kind, accent, grammar, hasPos) => {
+  // data-kind="sentence|phrase|word"：完整句子／片語／單字（2026-12-12 起，見 docs/adr/0002）
+  const formOf = (tag) => { const m = /data-kind="(sentence|phrase|word)"/.exec(tag); return m ? m[1] : undefined; };
+  const push = (text, jaHtml, romaji, meaning, kind, accent, grammar, hasPos, form) => {
     if (!text) return;
     out.push({
       text,
@@ -58,6 +60,7 @@ export function extractFromHtml(html) {
       ...(accent ? { accent } : {}),
       ...(grammar ? { grammar } : {}),
       ...(hasPos ? { hasPos: true } : {}),
+      ...(form ? { form } : {}),
       kind,
     });
   };
@@ -79,7 +82,7 @@ export function extractFromHtml(html) {
     if (!dtMatch) continue;  // 無 data-text 則跳過（如參照卡）
     push(dtMatch[1], field(chunk, 'word-ja'), field(chunk, 'word-romaji'),
       field(chunk, 'word-meaning'), 'word', accentOf(chunk), grammarOf(openTag),
-      /class="word-pos"/.test(chunk));  // 有詞性＝本課的新字；沒有＝例句或變化練習
+      /class="word-pos"/.test(chunk), formOf(openTag));  // 有詞性＝本課的新字；沒有＝例句或變化練習
   }
 
   for (const m of html.matchAll(
@@ -88,7 +91,7 @@ export function extractFromHtml(html) {
     const chunk = m[2];
     push(m[1], field(chunk, 'phrase-ja', 'japanese'),
       field(chunk, 'phrase-romaji', 'romaji'),
-      field(chunk, 'phrase-meaning', 'meaning'), 'phrase', undefined, grammarOf(m[0].slice(0, m[0].indexOf('>') + 1)));
+      field(chunk, 'phrase-meaning', 'meaning'), 'phrase', undefined, grammarOf(m[0].slice(0, m[0].indexOf('>') + 1)), undefined, formOf(m[0].slice(0, m[0].indexOf('>') + 1)));
   }
 
   for (const m of html.matchAll(
@@ -96,15 +99,15 @@ export function extractFromHtml(html) {
   )) {
     const chunk = m[2];
     push(m[1], field(chunk, 'japanese'), field(chunk, 'romaji'),
-      field(chunk, 'chinese'), 'word');
+      field(chunk, 'chinese'), 'word', undefined, undefined, undefined, formOf(m[0].slice(0, m[0].indexOf('>') + 1)));
   }
 
-  for (const m of html.matchAll(/<div class="extra-item">([\s\S]*?)<\/button>/g)) {
-    const chunk = m[1];
+  for (const m of html.matchAll(/<div class="extra-item"([^>]*)>([\s\S]*?)<\/button>/g)) {
+    const chunk = m[2];
     const dt = /<button[^>]*data-text="([^"]*)"/.exec(chunk);
     if (!dt) continue;
     push(dt[1], field(chunk, 'extra-ja'), field(chunk, 'extra-romaji'),
-      field(chunk, 'extra-meaning'), 'word');
+      field(chunk, 'extra-meaning'), 'word', undefined, undefined, undefined, formOf(m[1]));
   }
 
   return out;

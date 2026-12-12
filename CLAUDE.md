@@ -184,7 +184,7 @@ Calendar 會自動重算——`data-date` 提供即可，新月份不必動 cale
 ### 複習系統（2026-11-09 起）
 
 補充 Duolingo 的每日複習，在 Claude Code 對話裡進行，規則都寫在 `fukushuu` skill 裡。
-- 題庫直接讀 `data/vocab.json`：句子（`。？！` 結尾）進「瞬間作文」，其他進「単語」。新課跑完 `build-vocab` 就自動進題庫。
+- 題庫直接讀 `data/vocab.json`：卡片標 `data-kind="sentence"` 的句子進「瞬間作文」，片語和單字進「単語」（[ADR 0002](docs/adr/0002-card-kind-sentence-phrase-word.md)）；`review.mjs mastery` 照文法書的章算每個文法練到哪了。新課跑完 `build-vocab` 就自動進題庫。
 - Native Camp 自由會話（2026-11-14 起）：課前用 [kaiwa-junbi.html](kaiwa-junbi.html) 的工作表準備，下課後她貼聊天室紀錄，
   照 `fukushuu` skill 第 5 節整理成 `local/kaiwa/*.json`，音檔用 `generate-audio.mjs --from-json local/kaiwa --out local/kaiwa/audio`
   放在私人 repo，題庫自動併進來。做法的研究見 [docs/research/2026-11-14-native-camp-free-talk.md](docs/research/2026-11-14-native-camp-free-talk.md)。
@@ -366,7 +366,12 @@ CSS 在 [shared.css](shared.css)（`.acc` / `.acc-k` / `.ar` / `.ar-legend` / `.
 標籤用這幾種寫法：`名詞`、`名詞（＋する）`（可以加 をします 當動作用的，例：登山・読書・昼寝）、
 `動詞（五段）`／`動詞（一段）`／`動詞（不規則）`、`い形容詞`、`な形容詞`、`副詞`、`代名詞`、`連體詞`、`助詞`、`疑問詞`、`接續詞`、
 `量詞`（年・月・キロ 這種接在數字後面的）、`接頭語`、`感嘆詞`（はい・いいえ）、`招呼語`（いただきます・すみません 這類固定說法）。
-它是獨立的 div，不會寫進単語帳的 meaning 欄。例句卡片不用標。
+它是獨立的 div，不會寫進単語帳的 meaning 欄。例句卡片不用標詞性，**改標 `data-kind`**（見下）。
+⚠️ **沒有詞性的卡一律在開頭標籤加 `data-kind`**（2026-12-12 起，見 [ADR 0002](docs/adr/0002-card-kind-sentence-phrase-word.md)）：
+`sentence`（完整句子，有述語、可以單獨說出口：寒かったです、見てください、わかりました，**有沒有句號都算**）、
+`phrase`（片語：走っている電車、一日に三回、店内で、反義詞對）、`word`（單獨一個動詞變化 待って、打招呼的固定說法 さようなら）。
+複習 app 照這個出題：句子出作文題（組句、打整句），其他出單字題。沒標的卡 `build-vocab.mjs` 會列警告。
+例：`<div class="word-item" data-kind="sentence" data-text="昨日、寿司を食べた">`。
 ⚠️ 詞性也是**文法標籤**的依據（2026-12-12 起）：文法書收錄的課裡，沒有 `.word-pos` 的卡會被 `build-vocab.mjs` 當成例句或變化練習，
 自動標上那一課的文法，給複習 app 算文法熟練度（見 [ADR 0001](docs/adr/0001-review-strategy-leitner-grammar-tags.md)）。
 所以文法課的新字一定要標詞性，否則會被算進文法；別的課裡練到某個文法的句子，可以在卡上加 `data-grammar="2026-12-08-shi-shi"`（文法課檔名去掉 .html，多個用空白隔開）手動補標。

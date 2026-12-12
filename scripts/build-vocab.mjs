@@ -6,6 +6,8 @@
 // 文法標籤 grammar：文法書 grammar.html 收錄的課裡，沒有詞性（.word-pos）的卡＝例句或變化練習，
 // 自動標上那一課的檔名（去掉 .html）；有詞性的是那一課順便教的新字，不貼。
 // 卡片上有 data-grammar 就改用它（補標其他課的句子、或修正自動標錯的）。規則見 docs/adr/0001。
+// form：sentence（完整句子，複習出成作文題）／phrase（片語）／word（單字）。有詞性的卡是 word，
+// 其他卡看 data-kind；兩個都沒有的列警告（新課要補，見 docs/adr/0002）。
 // 用法：寫完新課程後 `node scripts/build-vocab.mjs`，產物一起 commit。
 
 import { readFile, writeFile } from 'node:fs/promises';
@@ -29,11 +31,17 @@ export function grammarLessonSlugs(html) {
   return out;
 }
 
+export function formFor(rec) {
+  if (rec.form) return rec.form;
+  if (rec.hasPos) return 'word';
+  return /[。？！?!]$/.test(rec.text) ? 'sentence' : 'word';
+}
+
 export function mergeWords(records, grammarSlugs = new Set()) {
   const map = new Map();
-  for (const { lesson, grammar: _g, hasPos, ...e } of records) {
+  for (const { lesson, grammar: _g, hasPos, form, ...e } of records) {
     const key = e.text + '|' + e.kana;
-    if (!map.has(key)) map.set(key, { ...e, lessons: [], grammar: [] });
+    if (!map.has(key)) map.set(key, { ...e, form: formFor({ text: e.text, hasPos, form }), lessons: [], grammar: [] });
     const w = map.get(key);
     w.lessons.push(lesson);
     for (const g of grammarFor({ ...e, grammar: _g, hasPos, lesson }, grammarSlugs)) if (!w.grammar.includes(g)) w.grammar.push(g);
@@ -65,6 +73,7 @@ if (process.argv[1] && process.argv[1].endsWith('build-vocab.mjs')) {
   const extra = await readJson('data/vocab-extra.json', []);
   const grammarSlugs = grammarLessonSlugs(await readFile('grammar.html', 'utf8'));
   const words = mergeWords([...records, ...extra], grammarSlugs);
+  const noForm = [...new Set(records.filter((r) => r.lesson && !r.hasPos && !r.form).map((r) => `${r.text}（${r.lesson.href.replace('lessons/', '')}）`))];
   const badGrammar = [...new Set(records.flatMap((r) => r.grammar || []).filter((g) => !grammarSlugs.has(g)))];
 
   const tagMap = await readJson('data/vocab-tags.json', {});
@@ -90,6 +99,12 @@ if (process.argv[1] && process.argv[1].endsWith('build-vocab.mjs')) {
     ` / phrase ${words.filter((w) => w.kind === 'phrase').length}），跨 ${months.size} 個月`);
   const tagged = words.filter((w) => w.grammar);
   console.log(`📚 ${tagged.length} 題有文法標籤，涵蓋 ${new Set(tagged.flatMap((w) => w.grammar)).size} 篇文法課`);
+  const fc = {}; for (const w of words) fc[w.form] = (fc[w.form] || 0) + 1;
+  console.log(`📝 句子 ${fc.sentence || 0}／片語 ${fc.phrase || 0}／單字 ${fc.word || 0}`);
+  if (noForm.length) {
+    console.log(`⚠️  ${noForm.length} 張卡沒有詞性也沒有 data-kind（句子加 data-kind="sentence"、片語 "phrase"、單字補 .word-pos）：`);
+    console.log('   ' + noForm.join('、'));
+  }
   if (badGrammar.length) {
     console.log(`⚠️  data-grammar 寫了文法書裡沒有的課（檔名去掉 .html，要先收進 grammar.html）：${badGrammar.join('、')}`);
   }

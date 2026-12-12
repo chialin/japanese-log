@@ -100,8 +100,9 @@
   <div class="section">
     <div class="section-title"><span class="ui-ic ui-book" aria-hidden="true"></span>例句／單字</div>
 
-    <!-- 單字／例句卡片：data-text 是 TTS 朗讀的內容（純假名） -->
-    <div class="word-item" data-text="ここに 例文を 書く">
+    <!-- 單字／例句卡片：data-text 是 TTS 朗讀的內容（純假名）
+         例句不標詞性，改標 data-kind：sentence（完整句子）／phrase（片語）／word（單字）；新字卡標 .word-pos 就好 -->
+    <div class="word-item" data-kind="sentence" data-text="ここに 例文を 書く">
       <div class="word-content">
         <div class="word-ja">ここに 例文を かく</div>
         <div class="word-romaji">koko ni reibun o kaku</div>

@@ -66,3 +66,19 @@ test('grammarLessonSlugs：只收 book-part 裡的 lessons 連結', async () => 
   const html = '<a href="lessons/2026-01-01-out.html"></a><section class="book-part" id="ch1"><a href="lessons/2026-12-08-shi-shi.html"></a></section>';
   assert.deepEqual([...grammarLessonSlugs(html)], ['2026-12-08-shi-shi']);
 });
+
+import { formFor } from '../build-vocab.mjs';
+import { extractFromHtml as _ex } from '../lib/vocab-scan.mjs';
+
+test('formFor：data-kind 優先，有詞性算單字，都沒有才看句號', () => {
+  assert.equal(formFor({ text: '昨日、寿司を食べた', form: 'sentence' }), 'sentence');
+  assert.equal(formFor({ text: '走っている電車', form: 'phrase' }), 'phrase');
+  assert.equal(formFor({ text: '電車', hasPos: true }), 'word');
+  assert.equal(formFor({ text: '寒いです。' }), 'sentence');
+  assert.equal(formFor({ text: '待って' }), 'word');
+});
+
+test('vocab-scan 讀得到 word-item 的 data-kind', () => {
+  const html = '<div class="word-item" data-kind="phrase" data-text="次の駅"><div class="word-content"><div class="word-ja">次の駅</div><div class="word-romaji">tsugi no eki</div><div class="word-meaning">下一站</div></div></div>';
+  assert.equal(_ex(html)[0].form, 'phrase');
+});

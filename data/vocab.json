@@ -2,6 +2,164 @@
  "generated": "2026-12-12",
  "words": [
   {
+   "text": "刺身が好きです。",
+   "ja": "<ruby>刺身<rt>さしみ</rt></ruby>が　<ruby>好<rt>す</rt></ruby>きです。",
+   "kana": "さしみが すきです。",
+   "romaji": "sashimi ga suki desu.",
+   "meaning": "我喜歡生魚片 — 名詞直接接 が好きです",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-12",
+     "href": "lessons/2026-12-12-noga-suki.html",
+     "title": "〜のが好きです"
+    }
+   ],
+   "grammar": [
+    "2026-12-12-noga-suki"
+   ],
+   "tags": [
+    "食物",
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "刺身を食べるのが好きです。",
+   "ja": "<ruby>刺身<rt>さしみ</rt></ruby>を　<ruby>食<rt>た</rt></ruby>べるのが　<ruby>好<rt>す</rt></ruby>きです。",
+   "kana": "さしみを たべるのが すきです。",
+   "romaji": "sashimi o taberu no ga suki desu.",
+   "meaning": "我喜歡吃生魚片 — 喜歡的是「吃生魚片」這件事",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-12",
+     "href": "lessons/2026-12-12-noga-suki.html",
+     "title": "〜のが好きです"
+    }
+   ],
+   "grammar": [
+    "2026-12-12-noga-suki"
+   ],
+   "tags": [
+    "食物",
+    "動詞"
+   ]
+  },
+  {
+   "text": "デザートを食べるのが好きです。",
+   "ja": "デザートを　<ruby>食<rt>た</rt></ruby>べるのが　<ruby>好<rt>す</rt></ruby>きです。",
+   "kana": "デザートを たべるのが すきです。",
+   "romaji": "dezaato o taberu no ga suki desu.",
+   "meaning": "我喜歡吃甜點",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-12",
+     "href": "lessons/2026-12-12-noga-suki.html",
+     "title": "〜のが好きです"
+    }
+   ],
+   "grammar": [
+    "2026-12-12-noga-suki"
+   ],
+   "tags": [
+    "食物",
+    "動詞"
+   ]
+  },
+  {
+   "text": "ワインを飲むのが好きです。",
+   "ja": "ワインを　<ruby>飲<rt>の</rt></ruby>むのが　<ruby>好<rt>す</rt></ruby>きです。",
+   "kana": "ワインを のむのが すきです。",
+   "romaji": "wain o nomu no ga suki desu.",
+   "meaning": "我喜歡喝葡萄酒 — 飲みます 的辭書形是 飲む",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-12",
+     "href": "lessons/2026-12-12-noga-suki.html",
+     "title": "〜のが好きです"
+    }
+   ],
+   "grammar": [
+    "2026-12-12-noga-suki"
+   ],
+   "tags": [
+    "食物",
+    "動詞"
+   ]
+  },
+  {
+   "text": "歩くのが好きです。",
+   "ja": "<ruby>歩<rt>ある</rt></ruby>くのが　<ruby>好<rt>す</rt></ruby>きです。",
+   "kana": "あるくのが すきです。",
+   "romaji": "aruku no ga suki desu.",
+   "meaning": "我喜歡走路 — 歩きます → 歩く",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-12",
+     "href": "lessons/2026-12-12-noga-suki.html",
+     "title": "〜のが好きです"
+    }
+   ],
+   "grammar": [
+    "2026-12-12-noga-suki"
+   ],
+   "tags": [
+    "動詞"
+   ]
+  },
+  {
+   "text": "音楽を聞くのが好きです。",
+   "ja": "<ruby>音<rt>おん</rt>楽<rt>がく</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>くのが　<ruby>好<rt>す</rt></ruby>きです。",
+   "kana": "おんがくを きくのが すきです。",
+   "romaji": "ongaku o kiku no ga suki desu.",
+   "meaning": "我喜歡聽音樂 — 聞きます → 聞く",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-12",
+     "href": "lessons/2026-12-12-noga-suki.html",
+     "title": "〜のが好きです"
+    }
+   ],
+   "grammar": [
+    "2026-12-12-noga-suki"
+   ],
+   "tags": [
+    "動詞"
+   ]
+  },
+  {
+   "text": "寝るのが好きです。",
+   "ja": "<ruby>寝<rt>ね</rt></ruby>るのが　<ruby>好<rt>す</rt></ruby>きです。",
+   "kana": "ねるのが すきです。",
+   "romaji": "neru no ga suki desu.",
+   "meaning": "我喜歡睡覺 — 一段動詞：寝ます → 寝る",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-12",
+     "href": "lessons/2026-12-12-noga-suki.html",
+     "title": "〜のが好きです"
+    }
+   ],
+   "grammar": [
+    "2026-12-12-noga-suki"
+   ],
+   "tags": [
+    "動詞"
+   ]
+  },
+  {
    "text": "蛇口",
    "ja": "<ruby>蛇<rt>じゃ</rt>口<rt>ぐち</rt></ruby>",
    "kana": "じゃぐち",

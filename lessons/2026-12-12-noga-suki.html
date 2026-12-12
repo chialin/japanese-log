@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>〜のが好きです — 喜歡做某件事的說法</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+<style>
+/* 文法課 — 青碧／松葉綠色票 */
+:root{--paper:#f2f7f0;--paper-deep:#e2ecdf;--ink:#16261c;--ink-soft:#33513e;--ink-mute:#6a8a76;--accent:#3f7a52;--accent-soft:#a8cbb4;--accent-pale:#e0efe4;--line:#cfe1d4;--bg-spot-1:#eaf4e8;--bg-spot-2:#d8ecdc;}
+
+.j-mark{display:inline-block;background:var(--accent-pale);color:var(--accent);font-weight:600;padding:0 4px;border-radius:2px;font-family:'Klee One','Shippori Mincho',serif;}
+
+.lead{margin-bottom:14px;color:var(--ink-soft);font-size:14px;line-height:1.8;}
+
+/* 句型公式 */
+.formula{border:1px solid var(--line);background:rgba(255,255,255,.6);border-radius:8px;padding:18px 20px;margin:16px 0;}
+.formula h4{margin:0 0 10px;font-family:'Shippori Mincho',serif;font-size:16px;color:var(--accent);}
+.fx{font-family:'Klee One','Shippori Mincho',serif;font-size:17px;line-height:2.2;color:var(--ink);}
+.fx s{color:var(--ink-mute);text-decoration-thickness:2px;}
+.fx b{color:var(--accent);}
+.fx .arw{color:var(--ink-mute);margin:0 8px;}
+
+/* 兩欄對照 */
+.vs-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0;}
+.vs-col{border:1px solid var(--line);background:rgba(255,255,255,.55);padding:16px 18px;border-radius:8px;}
+.vs-col h4{font-family:'Shippori Mincho',serif;font-size:15px;color:var(--accent);margin:0 0 4px;}
+.vs-col .vs-sub{font-size:13px;color:var(--ink-mute);margin-bottom:10px;line-height:1.6;}
+.vs-col ul{margin:0;padding-left:18px;font-size:14px;line-height:2;color:var(--ink-soft);}
+@media(max-width:560px){.vs-grid{grid-template-columns:1fr;}}
+
+/* Self-Quiz */
+.quiz-box{background:rgba(255,255,255,.7);border:1px solid var(--line);border-left:4px solid var(--accent);padding:16px 20px;margin-top:20px;border-radius:4px;}
+.quiz-title{font-family:'Shippori Mincho',serif;font-size:18px;font-weight:700;color:var(--ink);margin-bottom:10px;}
+.quiz-ol{margin:0;padding-left:20px;color:var(--ink-soft);line-height:1.8;font-size:15px;}
+.quiz-ol li{margin-bottom:14px;}
+.quiz-ans{margin-top:6px;background:var(--paper-deep);padding:8px 14px;border-radius:4px;font-size:14px;color:var(--ink-soft);}
+.quiz-ans summary{cursor:pointer;font-weight:600;color:var(--accent);}
+.quiz-ans p{margin:8px 0 0 0;line-height:1.9;}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@300;400;500;600&family=Klee+One:wght@400;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../shared.css" />
+<script src="../js/site-chrome.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+<site-header></site-header>
+
+  <h1 class="page-title">動詞<span class="accent">のが好きです</span></h1>
+  <div class="page-meta">文法 · Grammar · 2026 / 12 / 12</div>
+  <p class="page-subtitle">動詞辭書形 ＋ のが好きです，說自己喜歡「做」某件事</p>
+
+  <div class="speed-control">
+    <label for="rate">速度</label>
+    <input type="range" id="rate" min="0.5" max="1.2" step="0.1" value="1">
+    <span class="speed-value" id="rateValue">1.0x</span>
+  </div>
+
+  <div class="tip">
+    <span class="ui-ic ui-tip" aria-hidden="true"></span><strong>讀完這篇可以這樣用</strong><br>
+    想說「我喜歡吃生魚片」「我喜歡喝葡萄酒」，喜歡的是一個動作，日文要在動詞後面加 の 再接 が好きです。讀完這篇可以：
+    <ul class="tip-list">
+      <li>用 名詞＋が好きです 說喜歡某個東西</li>
+      <li>用 動詞辭書形＋のが好きです 說喜歡做某件事</li>
+      <li>知道 の 在做什麼，以及為什麼動詞要用辭書形</li>
+      <li>分清楚 ワインが好きです 和 ワインを飲むのが好きです 的語感差在哪裡</li>
+    </ul>
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider">一、以課堂例句為主軸，把兩種「好き」並排看</div>
+
+  <p class="lead">
+    2026/12/12 的會話課，老師先寫了 名詞＋好きです，再寫 動詞＋のが好きです。
+    先聽一次這四句，注意後三句的 好き 前面都多了一個 の。
+  </p>
+
+  <div class="section">
+    <div class="section-title"><span class="ui-ic ui-book" aria-hidden="true"></span>課堂例句</div>
+
+    <div class="word-item" data-kind="sentence" data-text="刺身が好きです。">
+      <div class="word-content">
+        <div class="word-ja"><ruby>刺身<rt>さしみ</rt></ruby>が　<ruby>好<rt>す</rt></ruby>きです。</div>
+        <div class="word-romaji">sashimi ga suki desu.</div>
+        <div class="word-meaning">我喜歡生魚片 — 名詞直接接 が好きです</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-kind="sentence" data-text="刺身を食べるのが好きです。">
+      <div class="word-content">
+        <div class="word-ja"><ruby>刺身<rt>さしみ</rt></ruby>を　<ruby>食<rt>た</rt></ruby>べる<span class="j-mark">の</span>が　<ruby>好<rt>す</rt></ruby>きです。</div>
+        <div class="word-romaji">sashimi o taberu no ga suki desu.</div>
+        <div class="word-meaning">我喜歡吃生魚片 — 喜歡的是「吃生魚片」這件事</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-kind="sentence" data-text="デザートを食べるのが好きです。">
+      <div class="word-content">
+        <div class="word-ja">デザートを　<ruby>食<rt>た</rt></ruby>べる<span class="j-mark">の</span>が　<ruby>好<rt>す</rt></ruby>きです。</div>
+        <div class="word-romaji">dezaato o taberu no ga suki desu.</div>
+        <div class="word-meaning">我喜歡吃甜點</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-kind="sentence" data-text="ワインを飲むのが好きです。">
+      <div class="word-content">
+        <div class="word-ja">ワインを　<ruby>飲<rt>の</rt></ruby>む<span class="j-mark">の</span>が　<ruby>好<rt>す</rt></ruby>きです。</div>
+        <div class="word-romaji">wain o nomu no ga suki desu.</div>
+        <div class="word-meaning">我喜歡喝葡萄酒 — 飲みます 的辭書形是 飲む</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+  </div>
+
+  <div class="note">
+    <span class="ui-ic ui-note" aria-hidden="true"></span><strong>這幾個字之前都學過</strong><br>
+    <span class="compare"><ruby>刺身<rt>さしみ</rt></ruby></span>（sashimi，生魚片）在 <a href="2026-08-24-yotei-washoku.html" style="color:var(--accent);">8/24 和食那篇</a>出現過，是日文本來就有的字，跟漢字音沒有關係。<br>
+    <span class="compare">デザート</span>（dezaato，甜點）在 <a href="2026-07-08-lunch-menu.html" style="color:var(--accent);">7/8 午餐菜單</a>學過，來自英語 dessert，英語又是從法語 dessert 借來的；日文指飯後吃的甜點，蛋糕、布丁、冰淇淋都算。<br>
+    <span class="compare">ワイン</span>（wain）在 <a href="2026-05-28-katakana-wa-row.html" style="color:var(--accent);">5/28 片假名ワ行</a>學過，來自英語 wine；日文單說 ワイン 通常就是葡萄酒，紅酒是 赤ワイン（akawain），白酒是 白ワイン（shirowain）。
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider">二、喜歡某個東西，名詞直接接 が好きです</div>
+
+  <p class="lead">
+    好き 是な形容詞，前面放的是「喜歡的對象」，助詞用 が。
+    這個說法在 <a href="2026-07-29-hirugohan-chazuke.html" style="color:var(--accent);">7/29 茶泡飯那篇</a>學過：お茶漬けが好きです（我喜歡茶泡飯）。
+    要說「我」的話放在最前面，用 は：私は刺身が好きです。
+  </p>
+
+  <div class="formula">
+    <h4>名詞的說法</h4>
+    <div class="fx">
+      名詞 ＋ <span class="j-mark">が</span> ＋ 好きです<br>
+      <ruby>刺身<rt>さしみ</rt></ruby><b>が</b><ruby>好<rt>す</rt></ruby>きです <span class="arw">→</span> 喜歡生魚片
+    </div>
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider">三、喜歡做某件事，動詞要先加 の 變成名詞</div>
+
+  <p class="lead">
+    が好きです 前面只能放名詞。「吃生魚片」是一個動作，不是名詞，所以不能直接說 食べるが好きです。
+    日文的做法是在動詞後面加一個 の，把「吃生魚片」包成「吃生魚片這件事」，它就變成名詞，可以放進 が好きです 前面的位置了。
+  </p>
+
+  <div class="formula">
+    <h4>〜のが好きです 的骨架</h4>
+    <div class="fx">
+      〔 <ruby>刺身<rt>さしみ</rt></ruby>を <ruby>食<rt>た</rt></ruby>べる 〕＋ <b>の</b> ＋ <span class="j-mark">が</span> ＋ 好きです<br>
+      吃生魚片 <span class="arw">→</span> 吃生魚片這件事 <span class="arw">→</span> 喜歡吃生魚片
+    </div>
+  </div>
+
+  <p class="lead">
+    這跟 <a href="2026-10-06-koto-ga-dekimasu.html" style="color:var(--accent);">10/6〈〜ことができます〉</a>是同一個想法：
+    那篇用 こと 把「說日文」變成名詞，再接 ができます；本篇用 の 把「吃生魚片」變成名詞，再接 が好きです。
+  </p>
+
+  <div class="note">
+    <span class="ui-ic ui-note" aria-hidden="true"></span><strong>用 こと 也可以</strong><br>
+    <span class="compare"><ruby>食<rt>た</rt></ruby>べることが<ruby>好<rt>す</rt></ruby>きです</span>（taberu koto ga suki desu）也是對的，意思一樣。
+    平常說話比較常用 の，こと 聽起來比較正式，自我介紹寫「興趣」時常看到。
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider">四、の 前面的動詞要用辭書形</div>
+
+  <p class="lead">
+    の 前面接動詞時，動詞用辭書形（字典上查到的那個形），不能用 ます形。
+    把 ます形 換回辭書形的方法跟 <a href="2026-08-09-godan-doushi.html" style="color:var(--accent);">8/9 五段動詞</a>那篇一樣：
+    五段動詞把 い段 換回 う段（飲み → 飲む），一段動詞去掉 ます 加 る（食べ → 食べる）。
+  </p>
+
+  <div class="formula">
+    <h4>ます形換回辭書形</h4>
+    <div class="fx">
+      <ruby>飲<rt>の</rt></ruby>み<s>ます</s> <span class="arw">→</span> <ruby>飲<rt>の</rt></ruby><b>む</b>のが好きです<br>
+      <ruby>食<rt>た</rt></ruby>べ<s>ます</s> <span class="arw">→</span> <ruby>食<rt>た</rt></ruby>べ<b>る</b>のが好きです
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><span class="ui-ic ui-book" aria-hidden="true"></span>換成別的動詞</div>
+
+    <div class="word-item" data-kind="sentence" data-text="歩くのが好きです。">
+      <div class="word-content">
+        <div class="word-ja"><ruby>歩<rt>ある</rt></ruby>くのが　<ruby>好<rt>す</rt></ruby>きです。</div>
+        <div class="word-romaji">aruku no ga suki desu.</div>
+        <div class="word-meaning">我喜歡走路 — 歩きます → 歩く</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-kind="sentence" data-text="音楽を聞くのが好きです。">
+      <div class="word-content">
+        <div class="word-ja"><ruby>音<rt>おん</rt>楽<rt>がく</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>くのが　<ruby>好<rt>す</rt></ruby>きです。</div>
+        <div class="word-romaji">ongaku o kiku no ga suki desu.</div>
+        <div class="word-meaning">我喜歡聽音樂 — 聞きます → 聞く</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-kind="sentence" data-text="寝るのが好きです。">
+      <div class="word-content">
+        <div class="word-ja"><ruby>寝<rt>ね</rt></ruby>るのが　<ruby>好<rt>す</rt></ruby>きです。</div>
+        <div class="word-romaji">neru no ga suki desu.</div>
+        <div class="word-meaning">我喜歡睡覺 — 一段動詞：寝ます → 寝る</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider">五、ワインが好き 和 ワインを飲むのが好き，差別在哪裡</div>
+
+  <p class="lead">
+    同樣是葡萄酒，兩句講的重點不一樣。名詞的說法是喜歡「那個東西」本身，動詞的說法是喜歡「做那件事」。
+    很多時候兩句都可以用，差別就像中文的「我喜歡葡萄酒」和「我喜歡喝葡萄酒」。
+  </p>
+
+  <div class="vs-grid">
+    <div class="vs-col">
+      <h4>ワインが<ruby>好<rt>す</rt></ruby>きです</h4>
+      <div class="vs-sub">名詞 ＋ が好きです</div>
+      <ul>
+        <li>wain ga suki desu</li>
+        <li>我喜歡葡萄酒</li>
+        <li>喜歡的是葡萄酒本身：味道、種類</li>
+      </ul>
+    </div>
+    <div class="vs-col">
+      <h4>ワインを<ruby>飲<rt>の</rt></ruby>むのが<ruby>好<rt>す</rt></ruby>きです</h4>
+      <div class="vs-sub">動詞辭書形 ＋ のが好きです</div>
+      <ul>
+        <li>wain o nomu no ga suki desu</li>
+        <li>我喜歡喝葡萄酒</li>
+        <li>喜歡的是喝的這件事、喝的時光</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="lead">
+    有些喜好本來就是一個動作，沒有對應的名詞可以放，這時候只能用 のが好きです，像上一節的 歩くのが好きです、寝るのが好きです。
+  </p>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider">六、有三個地方容易講錯</div>
+
+  <div class="alert">
+    <span class="ui-ic ui-alert" aria-hidden="true"></span><strong>① 動詞後面不能少了 の</strong><br>
+    <s>食べるが好きです</s> 是錯的。が好きです 前面要是名詞，動詞要先加 の：食べる<b>の</b>が好きです。
+  </div>
+
+  <div class="alert">
+    <span class="ui-ic ui-alert" aria-hidden="true"></span><strong>② の 前面不能放 ます形</strong><br>
+    <s>食べますのが好きです</s> 是錯的。の 前面用辭書形：<b>食べる</b>のが好きです。禮貌的部分交給最後的 です 就好。
+  </div>
+
+  <div class="alert">
+    <span class="ui-ic ui-alert" aria-hidden="true"></span><strong>③ を 和 が 各管各的，不要混在一起</strong><br>
+    刺身<b>を</b> 屬於 食べる（吃什麼？吃生魚片），の<b>が</b> 屬於 好きです（喜歡什麼？吃生魚片這件事）。
+    所以 <s>刺身を好きです</s> 是錯的，名詞的說法要用 が：刺身<b>が</b>好きです。
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider">七、最後把兩種說法放在一起看：東西直接接 が好き，動作先加 の</div>
+
+  <p class="lead">
+    喜歡的是東西就用名詞，喜歡的是動作就用 動詞辭書形＋の，後面都接 が好きです。
+  </p>
+
+  <div class="sum-cards">
+    <div class="sum-card"><div class="want">喜歡某個東西</div><div class="pat">名詞 ＋ <b>が</b>好きです</div><div class="ex jp">コーヒーが<ruby>好<rt>す</rt></ruby>きです<span class="ro">koohii ga suki desu</span></div></div>
+    <div class="sum-card"><div class="want">喜歡做某件事</div><div class="pat">辭書形 ＋ <b>の</b>が好きです</div><div class="ex jp"><ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>むのが<ruby>好<rt>す</rt></ruby>きです<span class="ro">hon o yomu no ga suki desu</span></div></div>
+    <div class="sum-card"><div class="want">比較正式的說法</div><div class="pat">辭書形 ＋ <b>こと</b>が好きです</div><div class="ex jp"><ruby>旅<rt>りょ</rt>行<rt>こう</rt></ruby>することが<ruby>好<rt>す</rt></ruby>きです<span class="ro">ryokou suru koto ga suki desu</span></div></div>
+    <div class="sum-card"><div class="want">要說是誰喜歡</div><div class="pat">私<b>は</b> ＋ 〜が好きです</div><div class="ex jp"><ruby>私<rt>わたし</rt></ruby>は<ruby>泳<rt>およ</rt></ruby>ぐのが<ruby>好<rt>す</rt></ruby>きです<span class="ro">watashi wa oyogu no ga suki desu</span></div></div>
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="quiz">八、換你自己做做看 · Self-Quiz</div>
+
+  <div class="quiz-box">
+    <div class="quiz-title"><span class="ui-ic ui-quiz" aria-hidden="true"></span>依提示寫出日文</div>
+    <ol class="quiz-ol">
+      <li>我喜歡拉麵。（ラーメン）
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>ラーメンが好きです。<br>raamen ga suki desu.<br>拉麵是東西，名詞直接接 が好きです。</p>
+        </details>
+      </li>
+      <li>我喜歡做菜。（料理を作る）
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>料理を作るのが好きです。<br>ryouri o tsukuru no ga suki desu.<br>做菜是動作，作る 後面加 の。</p>
+        </details>
+      </li>
+      <li>我喜歡看電影。（映画を見ます → 先換成辭書形）
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>映画を見るのが好きです。<br>eiga o miru no ga suki desu.<br>見ます 是一段動詞，辭書形是 見る。</p>
+        </details>
+      </li>
+      <li>這句哪裡錯？ ワインを飲みますのが好きです。
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>の 前面要用辭書形：ワインを飲むのが好きです。<br>wain o nomu no ga suki desu.</p>
+        </details>
+      </li>
+      <li>這句哪裡錯？ 歩くが好きです。
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>動詞後面少了 の：歩くのが好きです。<br>aruku no ga suki desu.</p>
+        </details>
+      </li>
+    </ol>
+  </div>
+
+  <a href="2026-07-29-hirugohan-chazuke.html" class="next-link">
+    <span class="next-kicker">— Related —</span>
+    <span class="next-title">お茶漬けが好きです <span class="next-arrow">→</span></span>
+    <span class="next-sub">7/29：第一次學 名詞＋が好きです</span>
+  </a>
+
+  <a href="2026-10-06-koto-ga-dekimasu.html" class="next-link">
+    <span class="next-kicker">— Related —</span>
+    <span class="next-title">動詞原形 ＋ ことができます <span class="next-arrow">→</span></span>
+    <span class="next-sub">10/6：同樣把動作變成名詞再接後面，那篇用 こと，本篇用 の</span>
+  </a>
+
+  <a href="2026-08-09-godan-doushi.html" class="next-link">
+    <span class="next-kicker">— Related —</span>
+    <span class="next-title">什麼是五段動詞 <span class="next-arrow">→</span></span>
+    <span class="next-sub">ます形換回辭書形的方法：飲みます → 飲む</span>
+  </a>
+
+<site-footer></site-footer>
+</div>
+
+<script src="../js/tts.js"></script>
+<script>
+  const rateSlider = document.getElementById('rate');
+  const rateValue = document.getElementById('rateValue');
+  rateSlider.addEventListener('input', () => {
+    rateValue.textContent = rateSlider.value + 'x';
+  });
+
+  function speak(text, button) {
+    return JTalk.speak(text, button, { rate: parseFloat(rateSlider.value) });
+  }
+
+  document.querySelectorAll('.word-item[data-text]').forEach(item => {
+    const button = item.querySelector('.play-btn');
+    const text = item.dataset.text;
+    const handler = (e) => { e.stopPropagation(); speak(text, button); };
+    button.addEventListener('click', handler);
+  });
+</script>
+</body>
+</html>

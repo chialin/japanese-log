@@ -29,3 +29,40 @@ test('mergeWords：同課同字兩筆 → lessons 去重', () => {
   assert.equal(words[0].lessons.length, 1); // 去重後只有一筆
   assert.equal(words[0].lessons[0].date, '2026-05-04');
 });
+
+test('mergeWords：文法課裡沒有詞性的卡（例句、變化）自動貼標籤，有詞性的新字和別的課不貼', () => {
+  const slugs = new Set(['2026-12-08-shi-shi']);
+  const rec = (text, href, extra = {}) => ({
+    text, ja: text, kana: text, romaji: 'x', meaning: 'x', kind: 'word',
+    lesson: { date: href.slice(8, 18), href, title: 'x' }, ...extra,
+  });
+  const words = mergeWords([
+    rec('安いし、近いです', 'lessons/2026-12-08-shi-shi.html'),
+    rec('安い', 'lessons/2026-12-08-shi-shi.html', { hasPos: true }),
+    rec('会話の句。', 'lessons/2026-11-24-kaiwa.html'),
+  ], slugs);
+  const by = Object.fromEntries(words.map((w) => [w.text, w]));
+  assert.deepEqual(by['安いし、近いです'].grammar, ['2026-12-08-shi-shi']);
+  assert.equal(by['安い'].grammar, undefined);
+  assert.equal(by['安い'].hasPos, undefined);   // 只拿來判斷，不寫進產物
+  assert.equal(by['会話の句。'].grammar, undefined);
+});
+
+test('mergeWords：data-grammar 取代自動標籤，同句多課的標籤合併', () => {
+  const slugs = new Set(['2026-12-08-shi-shi', '2026-12-09-node']);
+  const rec = (href, grammar) => ({
+    text: '雨だし、行きません。', ja: 'x', kana: 'x', romaji: 'x', meaning: 'x', kind: 'word',
+    lesson: { date: href.slice(8, 18), href, title: 'x' }, ...(grammar ? { grammar } : {}),
+  });
+  const words = mergeWords([
+    rec('lessons/2026-12-08-shi-shi.html'),
+    rec('lessons/2026-11-24-kaiwa.html', ['2026-12-09-node']),
+  ], slugs);
+  assert.deepEqual(words[0].grammar, ['2026-12-08-shi-shi', '2026-12-09-node']);
+});
+
+test('grammarLessonSlugs：只收 book-part 裡的 lessons 連結', async () => {
+  const { grammarLessonSlugs } = await import('../build-vocab.mjs');
+  const html = '<a href="lessons/2026-01-01-out.html"></a><section class="book-part" id="ch1"><a href="lessons/2026-12-08-shi-shi.html"></a></section>';
+  assert.deepEqual([...grammarLessonSlugs(html)], ['2026-12-08-shi-shi']);
+});

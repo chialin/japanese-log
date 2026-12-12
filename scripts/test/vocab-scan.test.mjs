@@ -155,3 +155,17 @@ test('extractFromHtml：無 button 的參照卡不該吞掉下一張合法卡（
   assert.equal(result[0].meaning, '你好嗎？');
   assert.equal(result[0].kind, 'word');
 });
+
+test('extractFromHtml：word-item 上的 data-grammar 讀成陣列', () => {
+  const html = '<div class="word-item" data-text="雨だし。" data-grammar="2026-12-08-shi-shi 2026-12-09-node"><div class="word-ja">雨だし。</div><div class="word-romaji">ame da shi</div><div class="word-meaning">x</div></div>';
+  const [w] = extractFromHtml(html);
+  assert.deepEqual(w.grammar, ['2026-12-08-shi-shi', '2026-12-09-node']);
+});
+
+test('extractFromHtml：有 .word-pos 的卡標成 hasPos', () => {
+  const html = '<div class="word-item" data-text="写真"><div class="word-ja">写真</div><div class="word-romaji">shashin</div><div class="word-pos">名詞</div><div class="word-meaning">照片</div></div>'
+    + '<div class="word-item" data-text="食べた"><div class="word-ja">食べた</div><div class="word-romaji">tabeta</div><div class="word-meaning">吃了</div></div>';
+  const [a, b] = extractFromHtml(html);
+  assert.equal(a.hasPos, true);
+  assert.equal(b.hasPos, undefined);
+});

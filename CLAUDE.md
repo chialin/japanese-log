@@ -21,7 +21,7 @@ There is no build, lint, or test step. Development workflow:
 ```
 index.html                       ← 首頁：calendar + log（棕色主題）
 shared.css                       ← 全站共用元件樣式（masthead/word-item/play-btn/...）
-grammar.html                     ← 文法書：64 篇文法課照學習順序排成十一章＋附錄（青碧，手寫）
+grammar.html                     ← 文法書：66 篇文法課照學習順序排成十一章＋附錄，最後一段「還沒學的文法」是手寫清單（青碧，手寫）
 kamoku.html                      ← 課程：文法課以外的課分成五部（棕橘，手寫）
 kioku.html                       ← 記憶小撇步：全站記憶貼紙＋我的筆記（產物，build-kioku.mjs 產生，從 kamoku.html 的入口卡進去）
 data/my-notes.html               ← 「我的筆記」：不屬於任何一課的記憶筆記（手寫 HTML 片段）
@@ -366,7 +366,10 @@ CSS 在 [shared.css](shared.css)（`.acc` / `.acc-k` / `.ar` / `.ar-legend` / `.
 標籤用這幾種寫法：`名詞`、`名詞（＋する）`（可以加 をします 當動作用的，例：登山・読書・昼寝）、
 `動詞（五段）`／`動詞（一段）`／`動詞（不規則）`、`い形容詞`、`な形容詞`、`副詞`、`代名詞`、`連體詞`、`助詞`、`疑問詞`、`接續詞`、
 `量詞`（年・月・キロ 這種接在數字後面的）、`接頭語`、`感嘆詞`（はい・いいえ）、`招呼語`（いただきます・すみません 這類固定說法）。
-它是獨立的 div，`build-vocab.mjs` 不會讀進単語帳，不影響 meaning 欄。例句卡片不用標。
+它是獨立的 div，不會寫進単語帳的 meaning 欄。例句卡片不用標。
+⚠️ 詞性也是**文法標籤**的依據（2026-12-12 起）：文法書收錄的課裡，沒有 `.word-pos` 的卡會被 `build-vocab.mjs` 當成例句或變化練習，
+自動標上那一課的文法，給複習 app 算文法熟練度（見 [ADR 0001](docs/adr/0001-review-strategy-leitner-grammar-tags.md)）。
+所以文法課的新字一定要標詞性，否則會被算進文法；別的課裡練到某個文法的句子，可以在卡上加 `data-grammar="2026-12-08-shi-shi"`（文法課檔名去掉 .html，多個用空白隔開）手動補標。
 2026-11-22 已用 Sudachi 斷詞＋人工校對，把全站舊頁的單字卡一次補齊（句子、片語、「名詞＋です」的卡片沒有標）。
 範例見 [tari-tari](lessons/2026-11-19-tari-tari.html)。
 

@@ -42,7 +42,12 @@ function accentOf(chunk) {
 
 export function extractFromHtml(html) {
   const out = [];
-  const push = (text, jaHtml, romaji, meaning, kind, accent) => {
+  // data-grammar="2026-12-08-shi-shi 2026-11-19-tari-tari"：手動指定這張卡用到哪幾篇文法課（取代自動標籤）
+  const grammarOf = (tag) => {
+    const m = /data-grammar="([^"]*)"/.exec(tag);
+    return m ? m[1].split(/[\s,，、]+/).filter(Boolean) : undefined;
+  };
+  const push = (text, jaHtml, romaji, meaning, kind, accent, grammar, hasPos) => {
     if (!text) return;
     out.push({
       text,
@@ -51,6 +56,8 @@ export function extractFromHtml(html) {
       romaji: plainText(romaji),
       meaning: plainText(meaning),
       ...(accent ? { accent } : {}),
+      ...(grammar ? { grammar } : {}),
+      ...(hasPos ? { hasPos: true } : {}),
       kind,
     });
   };
@@ -71,7 +78,8 @@ export function extractFromHtml(html) {
     }
     if (!dtMatch) continue;  // 無 data-text 則跳過（如參照卡）
     push(dtMatch[1], field(chunk, 'word-ja'), field(chunk, 'word-romaji'),
-      field(chunk, 'word-meaning'), 'word', accentOf(chunk));
+      field(chunk, 'word-meaning'), 'word', accentOf(chunk), grammarOf(openTag),
+      /class="word-pos"/.test(chunk));  // 有詞性＝本課的新字；沒有＝例句或變化練習
   }
 
   for (const m of html.matchAll(
@@ -80,7 +88,7 @@ export function extractFromHtml(html) {
     const chunk = m[2];
     push(m[1], field(chunk, 'phrase-ja', 'japanese'),
       field(chunk, 'phrase-romaji', 'romaji'),
-      field(chunk, 'phrase-meaning', 'meaning'), 'phrase');
+      field(chunk, 'phrase-meaning', 'meaning'), 'phrase', undefined, grammarOf(m[0].slice(0, m[0].indexOf('>') + 1)));
   }
 
   for (const m of html.matchAll(

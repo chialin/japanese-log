@@ -16,7 +16,9 @@
      "title": "蛇口・じゃがいも・さつまいも"
     }
    ],
-   "tags": []
+   "tags": [
+    "生活雜貨"
+   ]
   },
   {
    "text": "蛇口から水が出ません。",
@@ -32,7 +34,9 @@
      "title": "蛇口・じゃがいも・さつまいも"
     }
    ],
-   "tags": []
+   "tags": [
+    "生活雜貨"
+   ]
   },
   {
    "text": "蛇口はどこにありますか。",
@@ -48,7 +52,10 @@
      "title": "蛇口・じゃがいも・さつまいも"
     }
    ],
-   "tags": []
+   "tags": [
+    "生活雜貨",
+    "場所"
+   ]
   },
   {
    "text": "じゃがいも",
@@ -65,7 +72,9 @@
      "title": "蛇口・じゃがいも・さつまいも"
     }
    ],
-   "tags": []
+   "tags": [
+    "食物"
+   ]
   },
   {
    "text": "さつまいも",
@@ -82,7 +91,9 @@
      "title": "蛇口・じゃがいも・さつまいも"
     }
    ],
-   "tags": []
+   "tags": [
+    "食物"
+   ]
   },
   {
    "text": "焼き芋",
@@ -98,7 +109,9 @@
      "title": "蛇口・じゃがいも・さつまいも"
     }
    ],
-   "tags": []
+   "tags": [
+    "食物"
+   ]
   },
   {
    "text": "カレーにじゃがいもとにんじんを入れます。",
@@ -114,7 +127,9 @@
      "title": "蛇口・じゃがいも・さつまいも"
     }
    ],
-   "tags": []
+   "tags": [
+    "食物"
+   ]
   },
   {
    "text": "冬は焼き芋をよく食べます。",
@@ -130,7 +145,10 @@
      "title": "蛇口・じゃがいも・さつまいも"
     }
    ],
-   "tags": []
+   "tags": [
+    "食物",
+    "季節・天氣"
+   ]
   },
   {
    "text": "電気カーペット",
@@ -383,6 +401,171 @@
    ],
    "tags": [
     "生活雜貨"
+   ]
+  },
+  {
+   "text": "割る",
+   "ja": "<ruby>割<rt>わ</rt></ruby>る → <ruby>割<rt>わ</rt></ruby>った",
+   "kana": "わる → わった",
+   "romaji": "waru → watta",
+   "meaning": "切開、打破；兌（飲料）— 原型 割る，た形 割った，ます形 割ります",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-10",
+     "href": "lessons/2026-12-10-wari.html",
+     "title": "〜割り"
+    }
+   ],
+   "tags": [
+    "動詞",
+    "食物"
+   ]
+  },
+  {
+   "text": "割り",
+   "ja": "<ruby>割<rt>わ</rt></ruby>り",
+   "kana": "わり",
+   "romaji": "wari",
+   "meaning": "兌、稀釋 — 接在加進去的東西後面：水割り＝加水兌",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-10",
+     "href": "lessons/2026-12-10-wari.html",
+     "title": "〜割り"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "つけ麺",
+   "ja": "つけ<ruby>麺<rt>めん</rt></ruby>",
+   "kana": "つけめん",
+   "romaji": "tsukemen",
+   "meaning": "沾麵 — つける（沾）＋ 麺（麵），麵和湯分開上",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-10",
+     "href": "lessons/2026-12-10-wari.html",
+     "title": "〜割り"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "スープ割り",
+   "ja": "スープ<ruby>割<rt>わ</rt></ruby>り",
+   "kana": "スープわり",
+   "romaji": "suupu-wari",
+   "meaning": "用高湯把沾汁沖淡 — 吃完沾麵以後喝的湯",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-10",
+     "href": "lessons/2026-12-10-wari.html",
+     "title": "〜割り"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "スープ割り、お願いします。",
+   "ja": "スープ<ruby>割<rt>わ</rt></ruby>り、お<ruby>願<rt>ねが</rt></ruby>いします。",
+   "kana": "スープわり、おねがいします。",
+   "romaji": "suupu-wari, onegai shimasu.",
+   "meaning": "麻煩幫我加湯。— 把碗遞給店員的時候說",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-10",
+     "href": "lessons/2026-12-10-wari.html",
+     "title": "〜割り"
+    }
+   ],
+   "tags": [
+    "食物",
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "水割り",
+   "ja": "<ruby>水<rt>みず</rt></ruby><ruby>割<rt>わ</rt></ruby>り",
+   "kana": "みずわり",
+   "romaji": "mizuwari",
+   "meaning": "酒加水 — 最常見的是威士忌兌水",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-10",
+     "href": "lessons/2026-12-10-wari.html",
+     "title": "〜割り"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "お湯割り",
+   "ja": "お<ruby>湯<rt>ゆ</rt></ruby><ruby>割<rt>わ</rt></ruby>り",
+   "kana": "おゆわり",
+   "romaji": "oyuwari",
+   "meaning": "酒加熱水 — 常見於燒酎，冬天喝",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-10",
+     "href": "lessons/2026-12-10-wari.html",
+     "title": "〜割り"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "ソーダ割り",
+   "ja": "ソーダ<ruby>割<rt>わ</rt></ruby>り",
+   "kana": "ソーダわり",
+   "romaji": "sooda-wari",
+   "meaning": "酒加蘇打水 — 威士忌的 ソーダ割り 就是 ハイボール",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-10",
+     "href": "lessons/2026-12-10-wari.html",
+     "title": "〜割り"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "焼酎のお湯割りをください。",
+   "ja": "<ruby>焼<rt>しょう</rt>酎<rt>ちゅう</rt></ruby>のお<ruby>湯<rt>ゆ</rt></ruby><ruby>割<rt>わ</rt></ruby>りをください。",
+   "kana": "しょうちゅうのおゆわりをください。",
+   "romaji": "shouchuu no oyuwari o kudasai.",
+   "meaning": "請給我一杯燒酎兌熱水。— 「酒的名字＋の＋兌法」",
+   "kind": "word",
+   "lessons": [
+    {
+     "date": "2026-12-10",
+     "href": "lessons/2026-12-10-wari.html",
+     "title": "〜割り"
+    }
+   ],
+   "tags": [
+    "食物",
+    "購物"
    ]
   },
   {

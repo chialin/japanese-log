@@ -204,7 +204,10 @@ Calendar 會自動重算——`data-date` 提供即可，新月份不必動 cale
 
 `scripts/build-seo.mjs`（`build-all.sh` 最後一步，冪等）做兩件事：
 - 每一頁 `<head>` 的 favicon 那行後面插一段 `<!-- seo:start --> … <!-- seo:end -->`：description、canonical、
-  Open Graph（LINE／Facebook／Threads 的預覽卡）、Twitter card。**這段是產物，不要手改**，改來源再重跑。
+  Open Graph（LINE／Facebook／Threads 的預覽卡）、Twitter card，以及結構化資料 JSON-LD（2026-12-15 起）：
+  首頁是 `WebSite`；`lessons/*` 和 `kioku/*` 是 `Article`（`datePublished` 取檔名日期）＋麵包屑
+  （網站 › 文法書／課程（照 `js/book-data.js`）或 日語單字記憶法 › 這一頁）。**這段是產物，不要手改**，改來源再重跑。
+  JSON-LD 刻意不放 git 時間這類每次 commit 都會變的值，否則每次 build 都會改到全站。
 - 產生 `sitemap.xml`（lastmod＝該檔最後一次 commit 日期）。`robots.txt` 是手寫的，只補 Sitemap 位置；
   線上看到的版本前面會多一大段 Cloudflare 自動加的 AI 爬蟲規則，那是正常的。
 

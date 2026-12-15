@@ -52,6 +52,45 @@ for (const m of indexHtml.matchAll(/<a class="lesson-link[^"]*" href="([^"]+)"[\
   summaries.set(m[1], toText(m[2]));
 }
 
+// 結構化資料（JSON-LD）：首頁宣告網站名稱；課程頁和單字記憶法頁標成文章，附麵包屑（網站 › 哪本書 › 這一頁）。
+// 只放不會每次 build 都變的資料（日期取檔名，不取 git 時間），免得每次 commit 後頁面又跟著改。
+const bookData = (() => {
+  try {
+    const js = readFileSync(join(ROOT, 'js/book-data.js'), 'utf8');
+    return JSON.parse(js.slice(js.indexOf('{'), js.lastIndexOf('}') + 1));
+  } catch { return {}; }
+})();
+const crumb = (items) => ({
+  '@type': 'BreadcrumbList',
+  itemListElement: items.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, ...(item ? { item } : {}) })),
+});
+const jsonLd = (p, { title, desc, url }) => {
+  const site = { '@type': 'WebSite', name: SITE_NAME, alternateName: '日本語学習日誌', url: `${SITE}/`, inLanguage: 'zh-Hant' };
+  if (p === 'index.html') return { '@context': 'https://schema.org', ...site };
+  const book = bookData[p];
+  const isKioku = p.startsWith('kioku/');
+  if (!p.startsWith('lessons/') && !isKioku) return null;
+  const date = p.match(/(\d{4}-\d{2}-\d{2})/)?.[1];
+  const article = {
+    '@type': 'Article',
+    headline: [...title].length > 110 ? [...title].slice(0, 109).join('') + '…' : title,
+    description: desc,
+    image: ogImageOf(p),
+    url,
+    inLanguage: 'zh-Hant',
+    ...(date ? { datePublished: date } : {}),
+    isPartOf: { '@type': 'WebSite', name: SITE_NAME, url: `${SITE}/` },
+  };
+  const trail = [[SITE_NAME, `${SITE}/`]];
+  if (isKioku) trail.push(['日語單字記憶法', `${SITE}/kioku`]);
+  else if (book) trail.push([book.book, urlOf(book.bookHref)]);
+  trail.push([title.split(/\s*[—｜：]\s*/)[0] || title]);
+  return { '@context': 'https://schema.org', '@graph': [article, crumb(trail)] };
+};
+const ldScript = (obj) => obj
+  ? [`<script type="application/ld+json">${JSON.stringify(obj).replace(/</g, '\\u003c')}</script>`]
+  : [];
+
 const BLOCK_RE = /[ \t]*<!-- seo:start[\s\S]*?<!-- seo:end -->\n?/;
 const warnings = [];
 let changed = 0;
@@ -85,6 +124,7 @@ for (const p of pages) {
     '<meta property="og:image:width" content="1200">',
     '<meta property="og:image:height" content="630">',
     '<meta name="twitter:card" content="summary_large_image">',
+    ...ldScript(main ? null : jsonLd(p, { title, desc, url })),
     '<!-- seo:end -->',
   ];
   const block = lines.join('\n') + '\n';

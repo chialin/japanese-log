@@ -10,6 +10,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadShare, renderWordPage, renderHubSection, HUB_TITLE, HUB_SUBTITLE } from './lib/kioku-share.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
@@ -77,6 +78,25 @@ let notes = '';
 try { notes = read('data/my-notes.html').replace(/<!--[\s\S]*?-->/g, '').trim(); } catch {}
 const nNotes = stickersIn(notes).length;
 
+// ── 單字記憶法：data/kioku-share.json → kioku/<slug>.html ＋ 本頁上半部 ──
+const share = loadShare(JSON.parse(read('data/kioku-share.json')));
+const shareDir = path.join(ROOT, 'kioku');
+fs.mkdirSync(shareDir, { recursive: true });
+const wanted = new Set(share.items.map((it) => `${it.slug}.html`));
+for (const f of fs.readdirSync(shareDir)) {
+  if (f.endsWith('.html') && !wanted.has(f)) fs.unlinkSync(path.join(shareDir, f));
+}
+for (const it of share.items) {
+  const group = share.groups.find((g) => g.id === it.group);
+  const siblings = share.items.filter((x) => x.group === it.group);
+  const out = path.join(shareDir, `${it.slug}.html`);
+  const html = renderWordPage(it, group, siblings, share.items.length);
+  // build-seo 會在 <head> 插 seo 區塊；內容沒變就不覆寫，保留它插好的那段
+  const prev = fs.existsSync(out) ? fs.readFileSync(out, 'utf8').replace(/[ \t]*<!-- seo:start[\s\S]*?<!-- seo:end -->\n?/, '') : null;
+  if (prev !== html) fs.writeFileSync(out, html);
+}
+const hubHtml = renderHubSection(share);
+
 const groupHtml = groups.map((g) => {
   const [y, mo, d] = g.date ? g.date.split('-') : [];
   return `  <section class="kioku-group">
@@ -91,7 +111,7 @@ const page = `<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- 由 scripts/build-kioku.mjs 產生，不要手改：貼紙改課程頁，筆記改 data/my-notes.html -->
-<title>記憶小撇步 — 全站的記憶貼紙與我的筆記</title>
+<title>${HUB_TITLE}</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <style>
 /* 記憶小撇步頁 — 棕橘底色，貼紙本身維持紅（台語線索）／藍（其他記法） */
@@ -126,9 +146,12 @@ const page = `<!DOCTYPE html>
 <div class="wrap">
 <site-header></site-header>
 
-  <h1 class="page-title">記憶 <span class="accent">小撇步</span></h1>
+  <h1 class="page-title">${HUB_TITLE}</h1>
   <div class="page-meta">記憶 · Memory Notes</div>
-  <p class="page-subtitle">全站的記憶貼紙集中在這一頁，加上我自己的筆記</p>
+  <p class="page-subtitle">${HUB_SUBTITLE}</p>
+
+${hubHtml}
+  <div class="divider" style="margin-top:44px;">全站的記憶貼紙（照上課日期排）</div>
 
   <p style="color:var(--ink-soft);font-size:14px;line-height:1.8;margin-bottom:6px;">
     每一課裡的記憶貼紙都收在這裡：<strong style="color:#d92818;">紅色</strong>是用台語讀音連到日文的線索，
@@ -194,4 +217,5 @@ ${groupHtml}
 `;
 
 fs.writeFileSync(path.join(ROOT, 'kioku.html'), page);
+console.log(`✅ kioku/：單字頁 ${share.items.length} 頁`);
 console.log(`✅ kioku.html：${groups.length} 頁、${total} 張貼紙（台語線索 ${nTaigi}／其他記法 ${total - nTaigi}），我的筆記 ${nNotes} 則`);

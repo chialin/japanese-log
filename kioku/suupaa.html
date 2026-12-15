@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- 由 scripts/build-kioku.mjs 從 data/kioku-share.json 產生，產物，不要手改 -->
+<title>スーパー怎麼記：スーパー 單獨說就是超市｜日語單字記憶法</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+<style>
+/* 單字記憶法 — 棕橘色票 */
+:root{--paper:#fdf6f0;--paper-deep:#f5e8d8;--ink:#2a1810;--ink-soft:#4a3020;--ink-mute:#8a6040;--accent:#c96830;--accent-soft:#f0b48a;--accent-pale:#fce8d8;--line:#f0d0b8;--bg-spot-1:#fdf0e5;--bg-spot-2:#f8e0c8;}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@300;400;500;600&family=Klee+One:wght@400;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../shared.css" />
+<script src="../js/site-chrome.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+<site-header></site-header>
+
+  <div class="ks-crumb"><a href="../kioku.html">日語單字記憶法</a> › 外來語跟原本的字不一樣</div>
+  <h1 class="page-title">スーパー怎麼記</h1>
+  <p class="page-subtitle">スーパー 單獨說就是超市</p>
+
+  <div class="ks-hero" data-text="スーパー">
+    <div>
+      <div class="ks-big">スーパー</div>
+      <div class="ks-ro">suupaa</div>
+      <div class="ks-mean">超市</div>
+    </div>
+    <button class="play-btn" aria-label="播放">▶</button>
+  </div>
+
+  <div class="mnemonic">
+    <span class="mi mi-memo" aria-hidden="true"></span><strong>記法 — スーパー 單獨說就是超市</strong><br>
+    スーパー（suupaa）是英語 supermarket 的縮寫。英語的 super 是形容詞，單獨說沒有意思；日文把後面的 market 省掉，スーパー 就直接指超市。スーパーに行きます（suupaa ni ikimasu）是去超市。
+    
+  </div>
+
+  <div class="ks-share" data-url="https://nihongo.chialin.me/kioku/suupaa">
+    <button type="button" class="ks-share-btn">分享這一頁</button>
+    <button type="button" class="ks-copy-btn">複製連結</button>
+    <span class="ks-ok" aria-live="polite"></span>
+  </div>
+
+  <div class="section-title"><span class="ui-ic ui-book" aria-hidden="true"></span>同一種記法的其他字</div>
+  <div class="ks-more">
+    <a href="pan.html">パン<span class="r">pan</span></a>
+    <a href="botan.html">ボタン<span class="r">botan</span></a>
+    <a href="eakon.html">エアコン<span class="r">eakon</span></a>
+    <a href="terebi.html">テレビ<span class="r">terebi</span></a>
+    <a href="ribingu.html">リビング<span class="r">ribingu</span></a>
+    <a href="mausu.html">マウス<span class="r">mausu</span></a>
+    <a href="biru.html">ビル<span class="r">biru</span></a>
+    <a href="shiriaru.html">シリアル<span class="r">shiriaru</span></a>
+  </div>
+
+  <a href="../lessons/2026-10-21-jimu-kafe-kaiwa.html" class="next-link">
+    <span class="next-kicker">— 出自哪一課 —</span>
+    <span class="next-title">ジムとカフェに行きました <span class="next-arrow">→</span></span>
+    <span class="next-sub">看這個字在句子裡怎麼用</span>
+  </a>
+  <a href="../kioku.html" class="next-link">
+    <span class="next-kicker">— 更多記法 —</span>
+    <span class="next-title">日語單字記憶法：全部 45 個字 <span class="next-arrow">→</span></span>
+    <span class="next-sub">台語、諧音、漢字、外來語，一個字一頁</span>
+  </a>
+
+<site-footer></site-footer>
+</div>
+<script src="../js/tts.js"></script>
+<script>
+(function () {
+  const hero = document.querySelector('.ks-hero');
+  hero.querySelector('.play-btn').addEventListener('click', (e) => JTalk.speak(hero.dataset.text, e.currentTarget, { rate: 1 }));
+  const box = document.querySelector('.ks-share');
+  const ok = box.querySelector('.ks-ok');
+  const url = box.dataset.url;
+  const copy = async () => { await navigator.clipboard.writeText(url); ok.textContent = '已複製連結'; };
+  box.querySelector('.ks-copy-btn').addEventListener('click', copy);
+  box.querySelector('.ks-share-btn').addEventListener('click', () =>
+    navigator.share ? navigator.share({ title: document.title, url }).catch(() => {}) : copy());
+})();
+</script>
+</body>
+</html>

@@ -3,7 +3,7 @@
 // Web Component，模板字串內嵌在這支檔案裡（不用 fetch，file:// 開檔也沒有 CORS 問題）
 
 function siteChromePrefix() {
-  return /\/(lessons|readings)\//.test(location.pathname) ? '../' : '';
+  return /\/(lessons|readings|kioku)\//.test(location.pathname) ? '../' : '';
 }
 
 function isHomePage() {

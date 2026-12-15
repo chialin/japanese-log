@@ -23,7 +23,9 @@ index.html                       ← 首頁：calendar + log（棕色主題）
 shared.css                       ← 全站共用元件樣式（masthead/word-item/play-btn/...）
 grammar.html                     ← 文法書：66 篇文法課照學習順序排成十一章＋附錄，最後一段「還沒學的文法」是手寫清單（青碧，手寫）
 kamoku.html                      ← 課程：文法課以外的課分成五部（棕橘，手寫）
-kioku.html                       ← 記憶小撇步：全站記憶貼紙＋我的筆記（產物，build-kioku.mjs 產生，從 kamoku.html 的入口卡進去）
+kioku.html                       ← 日語單字記憶法：精選單字入口＋全站記憶貼紙＋我的筆記（產物，build-kioku.mjs 產生，從 kamoku.html 的入口卡進去）
+kioku/<slug>.html                ← 一個字一頁的單字記憶法頁（產物，資料在 data/kioku-share.json），給分享和搜尋用
+data/kioku-share.json            ← 單字記憶法頁的資料（手寫）
 data/my-notes.html               ← 「我的筆記」：不屬於任何一課的記憶筆記（手寫 HTML 片段）
 js/book-data.js                  ← 兩本書的閱讀順序，build-book.mjs 從上面兩頁產生（產物）
 vocab.html                       ← 単語帳：全站單字索引（檢索），小豆色票，自動產生資料靠 build-vocab
@@ -75,6 +77,23 @@ Scarlett 在對話裡講自己的記法時（例如「借りる 我都想成…�
 - **不屬於任何一課**（整體的心得、跨很多課的規律）→ 寫進 `data/my-notes.html`，會出現在 kioku.html 最上面的「我的筆記」。
   標題寫「我的筆記 — …（日期）」。
 - 兩種都公開在網站上；提到真實的人等私人內容才放 `local/`。寫完跑 `build-all.sh`。
+
+#### 單字記憶法頁 kioku/<slug>.html（2026-12-15 起）
+
+為了讓人搜「日語 單字 記憶 諧音」找得到、也方便分享，精選的字各有一頁 `kioku/<slug>.html`，
+網址是 `https://nihongo.chialin.me/kioku/<slug>`，kioku.html 上半部是這些字的入口（分組列出）。
+設計見 [docs/superpowers/specs/2026-12-15-kioku-share-design.md](docs/superpowers/specs/2026-12-15-kioku-share-design.md)。
+
+- **資料在 `data/kioku-share.json`**，頁面是 `build-kioku.mjs` 用 `scripts/lib/kioku-share.mjs` 產生的，**不要手改 `kioku/*.html`**。
+  `groups` 是分組（`taigi: true` 的那組貼紙是紅色台語線索），`items` 每個字一筆：
+  `slug`（網址，小寫英數＋連字號）、`group`、`word`、`reading`（假名，片假名字可留空）、`romaji`、`meaning`、
+  `headline`（一句話的記法，也是頁面副標和搜尋描述）、`body`（貼紙內文）、`source`／`sourceTitle`（出處那一課）、
+  `speak`（給 VOICEVOX 唸的文字）、`ref`（台語詞，會變成萌典連結，選填）、`noSticker`（出處那課沒有貼紙，只有單字卡，選填）。
+- **課程頁的貼紙要掛 `data-share="<slug>"`**，貼紙右下角就會出現「分享這個字」連到那一頁（`js/kioku-share-link.js` 插的）。
+  一張貼紙講好幾個字就寫多個 slug，用空白隔開，連結指到第一個。`build-kioku.mjs` 會列出不存在的 slug、和出處那課還沒標的字。
+- **新增一個字**：在 json 加一筆 → 原課貼紙加 `data-share` → 跑 `generate-audio.mjs`（會掃 `kioku/`）→ 跑 `build-all.sh`。
+  `build-seo.mjs` 會自動幫新頁加描述、放進 sitemap。台語讀音照下面〈音讀連結〉的規則先查萌典。
+- 刪掉一筆，對應的 `kioku/<slug>.html` 會在下次 build 時自動刪除；記得把課程頁的 `data-share` 一起拿掉。
 
 每個 HTML 都長同一個樣子：
 1. 自己的 `<style>` 裡只放 `:root` 色票（其餘版面交給 `shared.css`）
@@ -163,7 +182,7 @@ Calendar 會自動重算——`data-date` 提供即可，新月份不必動 cale
 
 **Step 6 — 跑 `scripts/build-all.sh`**：一次跑完 `build-kanji.mjs`（重新產生 `kanji.html`、
 `js/kanji-data.js`、`js/kanji-index.js`，掃全站 `<ruby>` 標音）＋ `build-vocab.mjs`（重新產生
-`js/vocab-data.js`、`data/vocab.json`，掃全站單字卡）＋ `build-book.mjs`（重新產生 `js/book-data.js`）＋ `build-kioku.mjs`（重新產生 `kioku.html`）＋ `build-seo.mjs`（見下方〈SEO〉），任一步失敗就中止。
+`js/vocab-data.js`、`data/vocab.json`，掃全站單字卡）＋ `build-book.mjs`（重新產生 `js/book-data.js`）＋ `build-kioku.mjs`（重新產生 `kioku.html`、`kioku/*.html`、`js/kioku-share-index.js`）＋ `build-seo.mjs`（見下方〈SEO〉），任一步失敗就中止。
 跟 `generate-audio.mjs` 同性質——內容改了就要重跑，產物 kanji／vocab／book／kioku **一起跟這次的課程 commit**。
 （Anki 牌組功能已於 2026-11-23 移除，複習改用 `fukushuu`；要撈舊版看 `git log -- anki/`。）
 

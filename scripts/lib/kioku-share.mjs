@@ -42,6 +42,21 @@ const moedictLinks = (it) =>
         .join('、')}</div>`
     : '';
 
+/**
+ * 搜尋結果和社群預覽用的描述：「字（讀音，romaji）是『意思』。記法。」再接貼紙內文，最多 120 字。
+ * 截斷時盡量停在句號，停不到才加「…」。
+ */
+export function wordDescription(it, max = 120) {
+  const reading = it.reading ? `${it.reading}，${it.romaji}` : it.romaji;
+  const head = `${it.word}（${reading}）是「${it.meaning}」。${it.headline.replace(/[。.]$/, '')}。`;
+  const body = String(it.body).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+  const full = [...(head + body)];
+  if (full.length <= max) return full.join('');
+  const cut = full.slice(0, max - 1).join('');
+  const stop = cut.lastIndexOf('。');
+  return stop >= [...head].length + 20 ? cut.slice(0, stop + 1) : cut + '…';
+}
+
 /** 單字頁 kioku/<slug>.html 的完整 HTML（相對路徑以 kioku/ 為準）。 */
 export function renderWordPage(it, group, siblings, total) {
   const title = `${wordWithReading(it)}怎麼記：${it.headline}｜日語單字記憶法`;
@@ -56,6 +71,7 @@ export function renderWordPage(it, group, siblings, total) {
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- 由 scripts/build-kioku.mjs 從 data/kioku-share.json 產生，產物，不要手改 -->
 <title>${escapeHtml(title)}</title>
+<meta name="description" content="${escapeAttr(wordDescription(it))}">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
 <style>
 /* 單字記憶法 — 棕橘色票 */

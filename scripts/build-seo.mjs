@@ -17,6 +17,11 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://nihongo.chialin.me';
 const SITE_NAME = '日本語學習日誌';
 const OG_IMAGE = `${SITE}/images/og.png`;
+// 單字記憶法頁有自己的預覽圖（scripts/build-og.mjs 產生），其他頁共用 images/og.png
+const ogImageOf = (p) => {
+  const own = p.match(/^kioku\/(.+)\.html$/) && `images/og/kioku/${p.slice(6, -5)}.jpg`;
+  return own && existsSync(join(ROOT, own)) ? `${SITE}/${own}` : OG_IMAGE;
+};
 const SKIP = new Set(['404.html', 'lessons/_skeleton.html']);
 
 const list = (dir) =>
@@ -76,7 +81,7 @@ for (const p of pages) {
     `<meta property="og:title" content="${attr(title)}">`,
     `<meta property="og:description" content="${attr(desc)}">`,
     `<meta property="og:url" content="${url}">`,
-    `<meta property="og:image" content="${OG_IMAGE}">`,
+    `<meta property="og:image" content="${ogImageOf(p)}">`,
     '<meta property="og:image:width" content="1200">',
     '<meta property="og:image:height" content="630">',
     '<meta name="twitter:card" content="summary_large_image">',

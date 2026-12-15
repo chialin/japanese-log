@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { loadShare, renderWordPage, renderHubSection, shareLinkHtml } from '../lib/kioku-share.mjs';
+import { loadShare, renderWordPage, renderHubSection, shareLinkHtml, wordDescription } from '../lib/kioku-share.mjs';
 
 const REAL = JSON.parse(readFileSync(new URL('../../data/kioku-share.json', import.meta.url), 'utf8'));
 const clone = () => JSON.parse(JSON.stringify(REAL));
@@ -54,6 +54,15 @@ test('renderWordPage：郵便局（紅色、萌典、來源、標題）', () => 
   assert.ok(!h.includes('word-item'));
 });
 
+test('wordDescription：讀音＋意思＋記法，再接內文，不超過 120 字', () => {
+  const d = wordDescription(bySlug('yuubinkyoku'));
+  assert.ok(d.startsWith('郵便局（ゆうびんきょく，yuubinkyoku）是「郵局」。郵便局 的「局」就是台語的 kiok。前半的'));
+  assert.ok([...d].length <= 120);
+  for (const it of data.items) assert.ok([...wordDescription(it)].length >= 50, `${it.slug} 描述太短`);
+  assert.ok(wordDescription(bySlug('pan')).startsWith('パン（pan）是「'));
+  assert.ok(page('yuubinkyoku').includes(`<meta name="description" content="${d}">`));
+});
+
 test('renderWordPage：パン 片假名不加括號、藍色、沒有萌典', () => {
   const h = page('pan');
   assert.ok(h.includes('<h1 class="page-title">パン怎麼記</h1>'));
@@ -90,4 +99,15 @@ test('shareLinkHtml：一個字、兩個字、略過不存在的', () => {
   assert.equal(shareLinkHtml(['nope', 'shinkansen'], idx, '../'),
     '<span class="mn-share"><a href="../kioku/shinkansen.html">分享這個字：新幹線 →</a></span>');
   assert.equal(shareLinkHtml(['nope'], idx, '../'), '');
+});
+
+test('og-word：長字縮小、假名和英文字不斷行、台語用紅色', async () => {
+  const { renderOgWord, wordFontSize, keepWords } = await import('../lib/og-word.mjs');
+  assert.equal(wordFontSize('局'), 128);
+  assert.equal(wordFontSize('じゃがいも'), 86);
+  assert.equal(keepWords('じゃがいも 的 じゃが'), '<span class="nb">じゃがいも</span> 的 <span class="nb">じゃが</span>');
+  const it = bySlug('yuubinkyoku');
+  const h = renderOgWord(it, groupOf(it));
+  assert.ok(h.includes('--c:#d92818'));
+  assert.ok(h.includes('<ruby>郵便局<rt>ゆうびんきょく</rt></ruby>'));
 });

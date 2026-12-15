@@ -216,6 +216,13 @@ canonical 會指回 `xxx.html` 且不進 sitemap。
 
 社群預覽圖全站共用 `images/og.png`（1200×630），原稿是 `scripts/og-image.html`，重出的指令寫在該檔開頭。
 
+**單字記憶法頁例外，每個字有自己的預覽圖** `images/og/kioku/<slug>.jpg`（2026-12-15 起），
+由 `scripts/build-og.mjs`（`build-all.sh` 裡排在 build-seo 前面）從 `data/kioku-share.json` 產生：
+樣板在 `scripts/lib/og-word.mjs`（左邊大字＋讀音，右邊分類標籤＋那句記法，紅＝台語線索、藍＝其他；她從三種比較稿挑的 A 樣式）。
+用無頭 Google Chrome 截圖、`sips` 轉 JPEG；字型從 Google Fonts 載，**要連網**。只重出內容有變的字
+（比對 `.cache/og/<slug>.html`），整批重出加 `--force`。產物要一起 commit。
+這些頁的描述也不是取副標，是 `wordDescription()` 組的「字（讀音，romaji）是『意思』。記法。」＋貼紙內文，約 120 字。
+
 ### 複習系統（2026-11-09 起）
 
 補充 Duolingo 的每日複習，在 Claude Code 對話裡進行，規則都寫在 `fukushuu` skill 裡。

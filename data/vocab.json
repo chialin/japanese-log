@@ -2,6 +2,394 @@
  "generated": "2026-12-15",
  "words": [
   {
+   "text": "日本へ行きたいです。",
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>へ　<ruby>行<rt>い</rt></ruby>きたいです。",
+   "kana": "にほんへ いきたいです。",
+   "romaji": "nihon e ikitai desu.",
+   "meaning": "我想去日本 — 行きます → 行きたいです",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-15",
+     "href": "lessons/2026-12-15-tai-hoshii.html",
+     "title": "〜たいです 和 〜が欲しいです"
+    }
+   ],
+   "grammar": [
+    "2026-12-15-tai-hoshii"
+   ],
+   "tags": [
+    "動詞",
+    "場所"
+   ]
+  },
+  {
+   "text": "映画を見たいです。",
+   "ja": "<ruby>映<rt>えい</rt>画<rt>が</rt></ruby>を　<ruby>見<rt>み</rt></ruby>たいです。",
+   "kana": "えいがを みたいです。",
+   "romaji": "eiga o mitai desu.",
+   "meaning": "我想看電影 — 一段動詞：見ます → 見たいです",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-15",
+     "href": "lessons/2026-12-15-tai-hoshii.html",
+     "title": "〜たいです 和 〜が欲しいです"
+    }
+   ],
+   "grammar": [
+    "2026-12-15-tai-hoshii"
+   ],
+   "tags": [
+    "動詞"
+   ]
+  },
+  {
+   "text": "週末はゆっくり休みたいです。",
+   "ja": "<ruby>週<rt>しゅう</rt>末<rt>まつ</rt></ruby>は　ゆっくり　<ruby>休<rt>やす</rt></ruby>みたいです。",
+   "kana": "しゅうまつは ゆっくり やすみたいです。",
+   "romaji": "shuumatsu wa yukkuri yasumitai desu.",
+   "meaning": "週末想好好休息",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-15",
+     "href": "lessons/2026-12-15-tai-hoshii.html",
+     "title": "〜たいです 和 〜が欲しいです"
+    }
+   ],
+   "grammar": [
+    "2026-12-15-tai-hoshii"
+   ],
+   "tags": [
+    "動詞",
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "日本語をもっと勉強したいです。",
+   "ja": "<ruby>日本<rt>にほん</rt>語<rt>ご</rt></ruby>を　もっと　<ruby>勉<rt>べん</rt>強<rt>きょう</rt></ruby>したいです。",
+   "kana": "にほんごを もっと べんきょうしたいです。",
+   "romaji": "nihongo o motto benkyou shitai desu.",
+   "meaning": "想多學一點日文 — 勉強します → 勉強したいです",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-15",
+     "href": "lessons/2026-12-15-tai-hoshii.html",
+     "title": "〜たいです 和 〜が欲しいです"
+    }
+   ],
+   "grammar": [
+    "2026-12-15-tai-hoshii"
+   ],
+   "tags": [
+    "動詞",
+    "學校・工作"
+   ]
+  },
+  {
+   "text": "新しい靴が欲しいです。",
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい　<ruby>靴<rt>くつ</rt></ruby>が　<ruby>欲<rt>ほ</rt></ruby>しいです。",
+   "kana": "あたらしい くつが ほしいです。",
+   "romaji": "atarashii kutsu ga hoshii desu.",
+   "meaning": "我想要新的鞋子",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-15",
+     "href": "lessons/2026-12-15-tai-hoshii.html",
+     "title": "〜たいです 和 〜が欲しいです"
+    }
+   ],
+   "grammar": [
+    "2026-12-15-tai-hoshii"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "購物"
+   ]
+  },
+  {
+   "text": "カメラが欲しいです。",
+   "ja": "カメラが　<ruby>欲<rt>ほ</rt></ruby>しいです。",
+   "kana": "カメラが ほしいです。",
+   "romaji": "kamera ga hoshii desu.",
+   "meaning": "我想要相機",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-15",
+     "href": "lessons/2026-12-15-tai-hoshii.html",
+     "title": "〜たいです 和 〜が欲しいです"
+    }
+   ],
+   "grammar": [
+    "2026-12-15-tai-hoshii"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "生活雜貨"
+   ]
+  },
+  {
+   "text": "もっと時間が欲しいです。",
+   "ja": "もっと　<ruby>時<rt>じ</rt>間<rt>かん</rt></ruby>が　<ruby>欲<rt>ほ</rt></ruby>しいです。",
+   "kana": "もっと じかんが ほしいです。",
+   "romaji": "motto jikan ga hoshii desu.",
+   "meaning": "想要更多時間 — 摸不到的東西也可以用 欲しい",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-15",
+     "href": "lessons/2026-12-15-tai-hoshii.html",
+     "title": "〜たいです 和 〜が欲しいです"
+    }
+   ],
+   "grammar": [
+    "2026-12-15-tai-hoshii"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "何が欲しいですか。",
+   "ja": "<ruby>何<rt>なに</rt></ruby>が　<ruby>欲<rt>ほ</rt></ruby>しいですか。",
+   "kana": "なにが ほしいですか。",
+   "romaji": "nani ga hoshii desu ka.",
+   "meaning": "你想要什麼？ — 問對方時加 か",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-15",
+     "href": "lessons/2026-12-15-tai-hoshii.html",
+     "title": "〜たいです 和 〜が欲しいです"
+    }
+   ],
+   "grammar": [
+    "2026-12-15-tai-hoshii"
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "新しい靴が欲しいです。週末、デパートに買いに行きたいです。",
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい　<ruby>靴<rt>くつ</rt></ruby>が　<ruby>欲<rt>ほ</rt></ruby>しいです。<ruby>週<rt>しゅう</rt>末<rt>まつ</rt></ruby>、デパートに　<ruby>買<rt>か</rt></ruby>いに　<ruby>行<rt>い</rt></ruby>きたいです。",
+   "kana": "あたらしい くつが ほしいです。しゅうまつ、デパートに かいに いきたいです。",
+   "romaji": "atarashii kutsu ga hoshii desu. shuumatsu, depaato ni kai ni ikitai desu.",
+   "meaning": "我想要新鞋子，週末想去百貨公司買",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-15",
+     "href": "lessons/2026-12-15-tai-hoshii.html",
+     "title": "〜たいです 和 〜が欲しいです"
+    }
+   ],
+   "grammar": [
+    "2026-12-15-tai-hoshii"
+   ],
+   "tags": [
+    "購物",
+    "動詞"
+   ]
+  },
+  {
+   "text": "カメラが欲しいので、アルバイトをしたいです。",
+   "ja": "カメラが　<ruby>欲<rt>ほ</rt></ruby>しいので、アルバイトを　したいです。",
+   "kana": "カメラが ほしいので、アルバイトを したいです。",
+   "romaji": "kamera ga hoshii node, arubaito o shitai desu.",
+   "meaning": "因為想要相機，所以想打工 — ので 前面用 欲しい，不加 です",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-15",
+     "href": "lessons/2026-12-15-tai-hoshii.html",
+     "title": "〜たいです 和 〜が欲しいです"
+    }
+   ],
+   "grammar": [
+    "2026-12-15-tai-hoshii"
+   ],
+   "tags": [
+    "學校・工作",
+    "動詞"
+   ]
+  },
+  {
+   "text": "休みが欲しいです。温泉に行きたいです。",
+   "ja": "<ruby>休<rt>やす</rt></ruby>みが　<ruby>欲<rt>ほ</rt></ruby>しいです。<ruby>温<rt>おん</rt>泉<rt>せん</rt></ruby>に　<ruby>行<rt>い</rt></ruby>きたいです。",
+   "kana": "やすみが ほしいです。おんせんに いきたいです。",
+   "romaji": "yasumi ga hoshii desu. onsen ni ikitai desu.",
+   "meaning": "我想要休假，想去泡溫泉",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-15",
+     "href": "lessons/2026-12-15-tai-hoshii.html",
+     "title": "〜たいです 和 〜が欲しいです"
+    }
+   ],
+   "grammar": [
+    "2026-12-15-tai-hoshii"
+   ],
+   "tags": [
+    "場所",
+    "動詞"
+   ]
+  },
+  {
+   "text": "何が欲しいですか。何をしたいですか。",
+   "ja": "<ruby>何<rt>なに</rt></ruby>が　<ruby>欲<rt>ほ</rt></ruby>しいですか。<ruby>何<rt>なに</rt></ruby>を　したいですか。",
+   "kana": "なにが ほしいですか。なにを したいですか。",
+   "romaji": "nani ga hoshii desu ka. nani o shitai desu ka.",
+   "meaning": "你想要什麼？想做什麼？ — 問東西用 が，問動作用 を",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-15",
+     "href": "lessons/2026-12-15-tai-hoshii.html",
+     "title": "〜たいです 和 〜が欲しいです"
+    }
+   ],
+   "grammar": [
+    "2026-12-15-tai-hoshii"
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "今日は出かけたくないです。",
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>は　<ruby>出<rt>で</rt></ruby>かけたくないです。",
+   "kana": "きょうは でかけたくないです。",
+   "romaji": "kyou wa dekaketaku nai desu.",
+   "meaning": "今天不想出門 — 出かけます → 出かけたい → 出かけたくない",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-15",
+     "href": "lessons/2026-12-15-takunai-hoshikunai.html",
+     "title": "〜たくないです 和 〜は欲しくないです"
+    }
+   ],
+   "grammar": [
+    "2026-12-15-takunai-hoshikunai"
+   ],
+   "tags": [
+    "動詞",
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "雨の日は行きたくないです。",
+   "ja": "<ruby>雨<rt>あめ</rt></ruby>の　<ruby>日<rt>ひ</rt></ruby>は　<ruby>行<rt>い</rt></ruby>きたくないです。",
+   "kana": "あめの ひは いきたくないです。",
+   "romaji": "ame no hi wa ikitaku nai desu.",
+   "meaning": "下雨天不想去",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-15",
+     "href": "lessons/2026-12-15-takunai-hoshikunai.html",
+     "title": "〜たくないです 和 〜は欲しくないです"
+    }
+   ],
+   "grammar": [
+    "2026-12-15-takunai-hoshikunai"
+   ],
+   "tags": [
+    "動詞",
+    "季節・天氣"
+   ]
+  },
+  {
+   "text": "朝は早く起きたくないです。",
+   "ja": "<ruby>朝<rt>あさ</rt></ruby>は　<ruby>早<rt>はや</rt></ruby>く　<ruby>起<rt>お</rt></ruby>きたくないです。",
+   "kana": "あさは はやく おきたくないです。",
+   "romaji": "asa wa hayaku okitaku nai desu.",
+   "meaning": "早上不想早起",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-15",
+     "href": "lessons/2026-12-15-takunai-hoshikunai.html",
+     "title": "〜たくないです 和 〜は欲しくないです"
+    }
+   ],
+   "grammar": [
+    "2026-12-15-takunai-hoshikunai"
+   ],
+   "tags": [
+    "動詞",
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "車は欲しくないです。",
+   "ja": "<ruby>車<rt>くるま</rt></ruby>は　<ruby>欲<rt>ほ</rt></ruby>しくないです。",
+   "kana": "くるまは ほしくないです。",
+   "romaji": "kuruma wa hoshiku nai desu.",
+   "meaning": "我不想要車子",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-15",
+     "href": "lessons/2026-12-15-takunai-hoshikunai.html",
+     "title": "〜たくないです 和 〜は欲しくないです"
+    }
+   ],
+   "grammar": [
+    "2026-12-15-takunai-hoshikunai"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "交通"
+   ]
+  },
+  {
+   "text": "大きいテレビは欲しくないです。",
+   "ja": "<ruby>大<rt>おお</rt></ruby>きい　テレビは　<ruby>欲<rt>ほ</rt></ruby>しくないです。",
+   "kana": "おおきい テレビは ほしくないです。",
+   "romaji": "ookii terebi wa hoshiku nai desu.",
+   "meaning": "我不想要大電視",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-15",
+     "href": "lessons/2026-12-15-takunai-hoshikunai.html",
+     "title": "〜たくないです 和 〜は欲しくないです"
+    }
+   ],
+   "grammar": [
+    "2026-12-15-takunai-hoshikunai"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "生活雜貨"
+   ]
+  },
+  {
    "text": "刺身が好きです。",
    "ja": "<ruby>刺身<rt>さしみ</rt></ruby>が　<ruby>好<rt>す</rt></ruby>きです。",
    "kana": "さしみが すきです。",

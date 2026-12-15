@@ -97,6 +97,26 @@ for (const it of share.items) {
 }
 const hubHtml = renderHubSection(share);
 
+// 課程頁貼紙用的對照表＋檢查 data-share 標記
+fs.writeFileSync(
+  path.join(ROOT, 'js', 'kioku-share-index.js'),
+  '// 由 scripts/build-kioku.mjs 從 data/kioku-share.json 產生，產物，不要手改\n' +
+    `window.KIOKU_SHARE = ${JSON.stringify(Object.fromEntries(share.items.map((it) => [it.slug, it.word])))};\n`,
+);
+const shareWarnings = [];
+const tagged = new Set();
+for (const file of pages.filter((p) => p.startsWith('lessons/'))) {
+  for (const m of read(file).matchAll(/<div class="mnemonic[^"]*"[^>]*\bdata-share="([^"]*)"/g)) {
+    for (const slug of m[1].split(/\s+/).filter(Boolean)) {
+      if (!share.items.some((it) => it.slug === slug)) shareWarnings.push(`${file}：data-share「${slug}」不在 data/kioku-share.json`);
+      tagged.add(slug);
+    }
+  }
+}
+for (const it of share.items) {
+  if (it.source.startsWith('lessons/') && !it.noSticker && !tagged.has(it.slug)) shareWarnings.push(`${it.word}（${it.slug}）：${it.source} 還沒有貼紙標 data-share`);
+}
+
 const groupHtml = groups.map((g) => {
   const [y, mo, d] = g.date ? g.date.split('-') : [];
   return `  <section class="kioku-group">
@@ -218,4 +238,5 @@ ${groupHtml}
 
 fs.writeFileSync(path.join(ROOT, 'kioku.html'), page);
 console.log(`✅ kioku/：單字頁 ${share.items.length} 頁`);
+for (const w of shareWarnings) console.warn(`  ⚠️ ${w}`);
 console.log(`✅ kioku.html：${groups.length} 頁、${total} 張貼紙（台語線索 ${nTaigi}／其他記法 ${total - nTaigi}），我的筆記 ${nNotes} 則`);

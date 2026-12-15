@@ -171,6 +171,19 @@ document.querySelectorAll('.speed-control').forEach(upgradeSpeedControl);
   load('js/kanji-index.js').then(() => load('js/kanji-link.js'));
 })();
 
+// ── 單字記憶法：課程頁貼紙有 data-share 時，右下角插「分享這個字」──
+(function () {
+  if (!/\/lessons\//.test(location.pathname) || !document.querySelector('.mnemonic[data-share]')) return;
+  const s = document.createElement('script');
+  s.src = '../js/kioku-share-index.js';
+  s.onload = () => {
+    const t = document.createElement('script');
+    t.src = '../js/kioku-share-link.js';
+    document.head.appendChild(t);
+  };
+  document.head.appendChild(s);
+})();
+
 // ── 書的位置列與翻頁：課程頁開頭寫「在第幾章」，底部放上一篇／下一篇 ──
 // 資料由 scripts/build-book.mjs 從 grammar.html／kamoku.html 的順序產生（js/book-data.js）
 (function () {

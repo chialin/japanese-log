@@ -157,3 +157,10 @@ ${list
   .join('\n')}
 `;
 }
+
+/** 課程頁貼紙右下角的「分享這個字」連結。js/kioku-share-link.js 在瀏覽器裡用同一套邏輯。 */
+export function shareLinkHtml(slugs, index, prefix) {
+  const ok = slugs.filter((s) => index[s]);
+  if (!ok.length) return '';
+  return `<span class="mn-share"><a href="${prefix}kioku/${ok[0]}.html">分享這個字：${ok.map((s) => index[s]).join('・')} →</a></span>`;
+}

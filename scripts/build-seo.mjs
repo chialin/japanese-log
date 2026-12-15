@@ -23,7 +23,7 @@ const list = (dir) =>
   existsSync(join(ROOT, dir))
     ? readdirSync(join(ROOT, dir)).filter((f) => f.endsWith('.html')).map((f) => (dir === '.' ? f : `${dir}/${f}`))
     : [];
-const pages = [...list('.'), ...list('lessons'), ...list('readings')].filter((p) => !SKIP.has(p)).sort();
+const pages = [...list('.'), ...list('lessons'), ...list('readings'), ...list('kioku')].filter((p) => !SKIP.has(p)).sort();
 
 const decode = (s) =>
   s.replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
@@ -70,7 +70,7 @@ for (const p of pages) {
     '<!-- seo:start（scripts/build-seo.mjs 產生，不要手改） -->',
     ...(handDesc ? [] : [`<meta name="description" content="${attr(desc)}">`]),
     `<link rel="canonical" href="${url}">`,
-    `<meta property="og:type" content="${p.startsWith('lessons/') || p.startsWith('readings/') ? 'article' : 'website'}">`,
+    `<meta property="og:type" content="${p.startsWith('lessons/') || p.startsWith('readings/') || p.startsWith('kioku/') ? 'article' : 'website'}">`,
     `<meta property="og:site_name" content="${SITE_NAME}">`,
     '<meta property="og:locale" content="zh_TW">',
     `<meta property="og:title" content="${attr(title)}">`,

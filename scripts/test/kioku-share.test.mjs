@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { loadShare, renderWordPage, renderHubSection } from '../lib/kioku-share.mjs';
+import { loadShare, renderWordPage, renderHubSection, shareLinkHtml } from '../lib/kioku-share.mjs';
 
 const REAL = JSON.parse(readFileSync(new URL('../../data/kioku-share.json', import.meta.url), 'utf8'));
 const clone = () => JSON.parse(JSON.stringify(REAL));
@@ -79,4 +79,15 @@ test('renderHubSection：45 個連結、五組標題', () => {
   const h = renderHubSection(data);
   assert.equal((h.match(/href="kioku\//g) || []).length, 45);
   for (const g of data.groups) assert.ok(h.includes(g.title));
+});
+
+test('shareLinkHtml：一個字、兩個字、略過不存在的', () => {
+  const idx = { yuubinkyoku: '郵便局', shinkansen: '新幹線', ichi: '一' };
+  assert.equal(shareLinkHtml(['yuubinkyoku'], idx, '../'),
+    '<span class="mn-share"><a href="../kioku/yuubinkyoku.html">分享這個字：郵便局 →</a></span>');
+  assert.equal(shareLinkHtml(['ichi', 'shinkansen'], idx, '../'),
+    '<span class="mn-share"><a href="../kioku/ichi.html">分享這個字：一・新幹線 →</a></span>');
+  assert.equal(shareLinkHtml(['nope', 'shinkansen'], idx, '../'),
+    '<span class="mn-share"><a href="../kioku/shinkansen.html">分享這個字：新幹線 →</a></span>');
+  assert.equal(shareLinkHtml(['nope'], idx, '../'), '');
 });

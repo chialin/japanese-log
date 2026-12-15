@@ -163,7 +163,7 @@ Calendar 會自動重算——`data-date` 提供即可，新月份不必動 cale
 
 **Step 6 — 跑 `scripts/build-all.sh`**：一次跑完 `build-kanji.mjs`（重新產生 `kanji.html`、
 `js/kanji-data.js`、`js/kanji-index.js`，掃全站 `<ruby>` 標音）＋ `build-vocab.mjs`（重新產生
-`js/vocab-data.js`、`data/vocab.json`，掃全站單字卡）＋ `build-book.mjs`（重新產生 `js/book-data.js`）＋ `build-kioku.mjs`（重新產生 `kioku.html`），任一步失敗就中止。
+`js/vocab-data.js`、`data/vocab.json`，掃全站單字卡）＋ `build-book.mjs`（重新產生 `js/book-data.js`）＋ `build-kioku.mjs`（重新產生 `kioku.html`）＋ `build-seo.mjs`（見下方〈SEO〉），任一步失敗就中止。
 跟 `generate-audio.mjs` 同性質——內容改了就要重跑，產物 kanji／vocab／book／kioku **一起跟這次的課程 commit**。
 （Anki 牌組功能已於 2026-11-23 移除，複習改用 `fukushuu`；要撈舊版看 `git log -- anki/`。）
 
@@ -180,6 +180,22 @@ Calendar 會自動重算——`data-date` 提供即可，新月份不必動 cale
 沒有 app 的環境（iPhone 雲端 session）或她說要在對話裡練，才照 `fukushuu` skill
 （[.claude/skills/fukushuu/SKILL.md](.claude/skills/fukushuu/SKILL.md)）跑 `session --lesson <這一課的日期>`，
 新題會優先從剛做的課出。
+
+### SEO（2026-12-15 起）
+
+`scripts/build-seo.mjs`（`build-all.sh` 最後一步，冪等）做兩件事：
+- 每一頁 `<head>` 的 favicon 那行後面插一段 `<!-- seo:start --> … <!-- seo:end -->`：description、canonical、
+  Open Graph（LINE／Facebook／Threads 的預覽卡）、Twitter card。**這段是產物，不要手改**，改來源再重跑。
+- 產生 `sitemap.xml`（lastmod＝該檔最後一次 commit 日期）。`robots.txt` 是手寫的，只補 Sitemap 位置；
+  線上看到的版本前面會多一大段 Cloudflare 自動加的 AI 爬蟲規則，那是正常的。
+
+描述的來源依序是：頁面自己手寫的 `<meta name="description">`（放在 seo 區塊外面，腳本不會動）→ `.page-subtitle`
+→ 首頁 log 卡片的 `.lesson-summary` → `<title>`。所以**新課只要有 `page-subtitle` 就有描述**，
+沒有副標的頁腳本會列警告，補一行手寫 description 即可。
+網址用 Cloudflare Pages 的正式格式（去掉 `.html`，首頁是 `/`）。`xxx-a5.html` 這種同一課的印刷版，
+canonical 會指回 `xxx.html` 且不進 sitemap。
+
+社群預覽圖全站共用 `images/og.png`（1200×630），原稿是 `scripts/og-image.html`，重出的指令寫在該檔開頭。
 
 ### 複習系統（2026-11-09 起）
 

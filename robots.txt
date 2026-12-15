@@ -1,0 +1,6 @@
+# Cloudflare 會在這份前面自動加上它管理的規則（擋 AI 訓練爬蟲、允許搜尋）
+User-agent: *
+Allow: /
+Disallow: /print/
+
+Sitemap: https://nihongo.chialin.me/sitemap.xml

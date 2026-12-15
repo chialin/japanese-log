@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<!-- 社群預覽圖 images/og.png 的原稿（1200×630）。改了之後重出：
+     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --hide-scrollbars \
+       --window-size=1200,630 --virtual-time-budget=5000 \
+       --screenshot=images/og.png scripts/og-image.html -->
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;800&family=Noto+Serif+TC:wght@500&family=Cormorant+Garamond:ital@1&display=block" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+html,body{width:1200px;height:630px;overflow:hidden;}
+body{background:#fdf6f0;color:#2a1810;position:relative;
+  background-image:radial-gradient(circle at 12% 18%,#fdf0e5 0,transparent 42%),radial-gradient(circle at 88% 85%,#f8e0c8 0,transparent 45%);}
+.frame{position:absolute;inset:36px;border:2px solid #f0d0b8;border-radius:6px;}
+.wrap{position:absolute;inset:0;display:flex;align-items:center;gap:64px;padding:0 110px;}
+.mark{width:200px;height:200px;flex-shrink:0;}
+.kicker{font-family:'Cormorant Garamond',serif;font-style:italic;color:#c96830;font-size:30px;letter-spacing:.14em;margin-bottom:14px;}
+h1{font-family:'Shippori Mincho',serif;font-weight:800;font-size:96px;line-height:1.05;letter-spacing:.04em;}
+h1 .a{color:#c96830;}
+.sub{font-family:'Noto Serif TC',serif;font-weight:500;font-size:32px;color:#4a3020;margin-top:26px;letter-spacing:.06em;}
+.url{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:26px;color:#8a6040;margin-top:30px;letter-spacing:.08em;}
+</style>
+</head>
+<body>
+<div class="frame"></div>
+<div class="wrap">
+  <img class="mark" src="../favicon.svg" alt="">
+  <div>
+    <div class="kicker">— Japanese Learning Log —</div>
+    <h1>日本語<span class="a">学習</span>日誌</h1>
+    <div class="sub">從零開始的日文課程筆記</div>
+    <div class="url">nihongo.chialin.me</div>
+  </div>
+</div>
+</body>
+</html>

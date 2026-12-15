@@ -604,7 +604,8 @@
       "body": "ボタン（botan）來自葡萄牙語 botão（鈕扣），跟 パン（pan）、タバコ（tabako，菸）、カステラ（kasutera，長崎蛋糕）都是十六世紀葡萄牙人帶進來的字。本來指衣服的鈕扣，現在機器上的按鈕也叫 ボタン。英文 button 長得很像，但日文是先從葡萄牙語借來的。",
       "source": "lessons/2026-08-18-pan.html",
       "sourceTitle": "パン屋のことば",
-      "speak": "ボタン"
+      "speak": "ボタン",
+      "noSticker": true
     },
     {
       "slug": "eakon",
@@ -617,7 +618,8 @@
       "body": "英語 air conditioner 借進日文，只留下前面的 エア（ea，air）和 コン（kon，con-），變成 エアコン（eakon）。日本的 エアコン 冷氣暖氣都能開，冬天說 エアコンをつける（eakon o tsukeru）開的是暖氣。",
       "source": "lessons/2026-11-22-fuyu-no-heya.html",
       "sourceTitle": "部屋は暖かいです",
-      "speak": "エアコン"
+      "speak": "エアコン",
+      "noSticker": true
     },
     {
       "slug": "terebi",
@@ -630,7 +632,8 @@
       "body": "テレビ（terebi）是英語 television 的前半段 tele-vi。英語本身不會這樣縮，只會說 TV，所以跟講英語的人說 terebi 對方聽不懂。日文把長的外來語砍掉後半是很常見的做法。",
       "source": "lessons/2026-11-19-tari-tari.html",
       "sourceTitle": "〜たり〜たりします",
-      "speak": "テレビ"
+      "speak": "テレビ",
+      "noSticker": true
     },
     {
       "slug": "suupaa",
@@ -643,7 +646,8 @@
       "body": "スーパー（suupaa）是英語 supermarket 的縮寫。英語的 super 是形容詞，單獨說沒有意思；日文把後面的 market 省掉，スーパー 就直接指超市。スーパーに行きます（suupaa ni ikimasu）是去超市。",
       "source": "lessons/2026-10-21-jimu-kafe-kaiwa.html",
       "sourceTitle": "ジムとカフェに行きました",
-      "speak": "スーパー"
+      "speak": "スーパー",
+      "noSticker": true
     },
     {
       "slug": "ribingu",
@@ -656,7 +660,8 @@
       "body": "英語的 living room 借進日文，把 room 省掉，只留下 リビング（ribingu）。英語單說 living 是「生活、生計」，不是客廳，所以這個用法只在日文裡通。",
       "source": "lessons/2026-12-11-nitori-kaimono-kaiwa.html",
       "sourceTitle": "いろいろ買い物をしました",
-      "speak": "リビング"
+      "speak": "リビング",
+      "noSticker": true
     },
     {
       "slug": "mausu",
@@ -669,7 +674,8 @@
       "body": "英語的 mouse 是老鼠也是滑鼠，借進日文的 マウス（mausu）幾乎只指電腦的滑鼠。動物的老鼠要說 ネズミ（nezumi）。",
       "source": "lessons/2026-11-09-sagasu-mitsukeru.html",
       "sourceTitle": "探す vs 見つける",
-      "speak": "マウス"
+      "speak": "マウス",
+      "noSticker": true
     },
     {
       "slug": "biru",
@@ -682,7 +688,8 @@
       "body": "ビル（biru）是英語 building 砍掉後半剩下的。英語的 building 什麼建築都算，日文的 ビル 專指水泥蓋的大樓，木造的房子不叫 ビル。このビルは高いです（kono biru wa takai desu）是「這棟大樓很高」。",
       "source": "lessons/2026-10-27-hantaigo.html",
       "sourceTitle": "形容詞的反義詞",
-      "speak": "ビル"
+      "speak": "ビル",
+      "noSticker": true
     },
     {
       "slug": "shiriaru",

@@ -827,3 +827,37 @@ a.rs-old:hover { background: #f6ead2; }
 .book-pager .bp-btn:hover { filter: brightness(.9); }
 .book-pager .bp-toc { width: 4.5em; background: transparent; color: var(--accent); }
 .book-pager .bp-toc:hover { filter: none; background: var(--accent-pale); }
+
+/* ── 單字記憶法（kioku.html 入口＋kioku/<slug>.html 單字頁，2026-12-15） ── */
+.ks-crumb{font-size:13px;color:var(--ink-mute);margin:4px 0 6px;}
+.ks-crumb a{color:var(--accent);text-decoration:none;}
+.ks-hero{display:flex;align-items:center;gap:18px;margin:22px 0 14px;padding:18px 22px;background:rgba(255,255,255,.65);border:1px solid var(--line);}
+.ks-big{font-family:'Shippori Mincho',serif;font-size:44px;font-weight:700;line-height:1.4;color:var(--ink);}
+.ks-ro{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;color:var(--ink-mute);}
+.ks-mean{font-size:16px;color:var(--ink-soft);}
+.ks-hero .play-btn{margin-left:auto;}
+.ks-ref{font-size:13px;margin-top:10px;}
+.ks-share{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 30px;}
+.ks-share button{font-family:'Noto Serif TC',serif;font-size:13px;padding:6px 14px;border:1px solid var(--accent);background:#fff;color:var(--accent);cursor:pointer;border-radius:999px;}
+.ks-share button:hover{background:var(--accent);color:#fff;}
+.ks-ok{font-size:13px;color:var(--ink-mute);}
+.ks-more{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 30px;}
+.ks-more a{font-family:'Shippori Mincho',serif;font-size:15px;padding:6px 12px;border:1px solid var(--line);background:rgba(255,255,255,.6);text-decoration:none;color:var(--ink);}
+.ks-more a .r{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:13px;color:var(--ink-mute);margin-left:4px;}
+.ks-more a:hover{border-color:var(--accent);color:var(--accent);}
+.ks-hub-grp{margin:30px 0 6px;}
+.ks-hub-lead{font-size:14px;color:var(--ink-mute);line-height:1.8;margin:0 0 10px;}
+.ks-hub-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line);}
+.ks-hub-list li{border-bottom:1px solid var(--line);}
+.ks-hub-list a{display:grid;grid-template-columns:9em 1fr auto;gap:12px;align-items:baseline;padding:10px 4px;text-decoration:none;color:inherit;}
+.ks-hub-list .w{font-family:'Shippori Mincho',serif;font-size:19px;font-weight:700;color:var(--ink);}
+.ks-hub-list .w small{display:block;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:13px;color:var(--ink-mute);}
+.ks-hub-list .h{font-size:14.5px;color:var(--ink-soft);line-height:1.7;}
+.ks-hub-list .arrow{color:var(--ink-mute);transition:transform .15s;}
+.ks-hub-list a:hover .w,.ks-hub-list a:hover .arrow{color:var(--accent);}
+.ks-hub-list.taigi a:hover .w{color:#d92818;}
+.ks-hub-list a:hover .arrow{transform:translateX(3px);}
+@media(max-width:600px){.ks-hub-list a{grid-template-columns:1fr auto;}.ks-hub-list .h{grid-column:1/2;}.ks-big{font-size:36px;}}
+/* 課程頁貼紙右下角的「分享這個字」（js/kioku-share-link.js 插入） */
+.mn-share{display:block;text-align:right;margin-top:10px;font-size:13px;}
+.mn-share a{text-decoration:none;}

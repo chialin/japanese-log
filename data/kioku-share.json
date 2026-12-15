@@ -1,0 +1,701 @@
+{
+  "groups": [
+    {
+      "id": 1,
+      "title": "台語唸出來就是日文",
+      "lead": "漢字詞的音讀跟台語都保留了古代漢語的發音。有些詞整串唸出來幾乎一樣，有些至少一兩個字對得上，會台語的話可以少背很多。",
+      "taigi": true
+    },
+    {
+      "id": 2,
+      "title": "用諧音記",
+      "lead": "日文固有的字沒有漢字音可以借，但有些唸起來剛好像中文或台語的某個詞。",
+      "taigi": false
+    },
+    {
+      "id": 3,
+      "title": "漢字一樣，意思不一樣",
+      "lead": "看到漢字就照中文猜，會猜錯的幾個字。",
+      "taigi": false
+    },
+    {
+      "id": 4,
+      "title": "拆開來看就懂",
+      "lead": "把詞拆成幾個學過的部分，意思自己就出來了。",
+      "taigi": false
+    },
+    {
+      "id": 5,
+      "title": "外來語跟原本的字不一樣",
+      "lead": "片假名的字不一定來自英文；就算是英文，借進日文後也常常被砍掉一半，或只剩其中一個意思。",
+      "taigi": false
+    }
+  ],
+  "items": [
+    {
+      "slug": "yuubinkyoku",
+      "group": 1,
+      "word": "郵便局",
+      "reading": "ゆうびんきょく",
+      "romaji": "yuubinkyoku",
+      "meaning": "郵局",
+      "headline": "郵便局 的「局」就是台語的 kiok",
+      "body": "前半的 郵便（ゆうびん，yuubin）是郵政，後半的 局 用台語唸是 kiok，日文唸 きょく（kyoku），是同一個音。所以「〜局」都唸 きょく：薬局（やっきょく，yakkyoku，藥局）、放送局（ほうそうきょく，housoukyoku，電視台）。",
+      "source": "lessons/2026-08-05-doko.html",
+      "sourceTitle": "どこですか",
+      "speak": "ゆうびんきょく",
+      "ref": [
+        "局",
+        "郵局"
+      ]
+    },
+    {
+      "slug": "shashin",
+      "group": 1,
+      "word": "写真",
+      "reading": "しゃしん",
+      "romaji": "shashin",
+      "meaning": "照片",
+      "headline": "写真 就是台語的「寫真」sia-tsin",
+      "body": "台語的「寫真」唸 sia-tsin，日文 写真 唸 しゃしん（shashin），整串唸起來幾乎一樣，意思都是照片。教育部的台語辭典也收了這個意思，註明是從日文來的。台語的拍照是「翕相」（hip-siong）。",
+      "source": "lessons/2026-08-29-naritai-biyouin.html",
+      "sourceTitle": "〜くなります・〜くします・〜になりたいです",
+      "speak": "写真",
+      "ref": [
+        "寫真",
+        "翕相"
+      ]
+    },
+    {
+      "slug": "shoukai",
+      "group": 1,
+      "word": "紹介",
+      "reading": "しょうかい",
+      "romaji": "shoukai",
+      "meaning": "介紹",
+      "headline": "華語說「介紹」，台語和日文都說「紹介」",
+      "body": "寫日文時很容易照華語的順序寫成 介紹。台語也說 紹介（siau-kai），順序跟日文一樣，唸起來也像 しょうかい（shoukai）。教育部的台語辭典註明台語的「紹介」是從日文借來的，所以兩邊才會一樣。用台語想就不會把順序寫反。",
+      "source": "lessons/2026-11-03-hiroba-noboriguchi.html",
+      "sourceTitle": "場所を紹介します",
+      "speak": "紹介",
+      "ref": [
+        "紹介"
+      ]
+    },
+    {
+      "slug": "kantan",
+      "group": 1,
+      "word": "簡単",
+      "reading": "かんたん",
+      "romaji": "kantan",
+      "meaning": "簡單",
+      "headline": "簡単 跟台語的「簡單」kan-tan 一樣",
+      "body": "台語的「簡單」唸 kan-tan，日文 かんたん（kantan）只差在沒有聲調。兩個字的 -n 收尾到日文都變成 ん。",
+      "source": "lessons/2026-08-21-bouldering-kaiwa.html",
+      "sourceTitle": "ボルダリングの話",
+      "speak": "簡単",
+      "ref": [
+        "簡單"
+      ]
+    },
+    {
+      "slug": "shinbun",
+      "group": 1,
+      "word": "新聞",
+      "reading": "しんぶん",
+      "romaji": "shinbun",
+      "meaning": "報紙",
+      "headline": "新聞 唸起來像台語 sin-bun，但在日文是「報紙」",
+      "body": "台語的「新聞」唸 sin-bun，日文 しんぶん（shinbun）幾乎一樣。要注意意思：日文的 新聞 是報紙，電視上的新聞叫 ニュース（nyuusu）。",
+      "source": "lessons/2026-08-19-naka.html",
+      "sourceTitle": "XはYの中です",
+      "speak": "新聞",
+      "ref": [
+        "新聞"
+      ]
+    },
+    {
+      "slug": "denchi",
+      "group": 1,
+      "word": "電池",
+      "reading": "でんち",
+      "romaji": "denchi",
+      "meaning": "電池",
+      "headline": "電池 用台語唸就是 でんち",
+      "body": "台語的「電池」唸 tian-ti，日文 でんち（denchi）整串都對得上。電 都唸 でん：電車（でんしゃ，densha）、電話（でんわ，denwa）。",
+      "source": "lessons/2026-11-09-sagasu-mitsukeru.html",
+      "sourceTitle": "探す vs 見つける",
+      "speak": "でんち",
+      "ref": [
+        "電池"
+      ]
+    },
+    {
+      "slug": "denki",
+      "group": 1,
+      "word": "電気",
+      "reading": "でんき",
+      "romaji": "denki",
+      "meaning": "電；電燈",
+      "headline": "電気 是台語的「電氣」tian-khi",
+      "body": "台語的「電氣」唸 tian-khi，日文 でんき（denki）。台語辭典註明這個詞是從日文借來的。日文的 電気 除了「電」，也常指電燈：電気をつける（denki o tsukeru，開燈）。",
+      "source": "lessons/2026-11-22-fuyu-no-heya.html",
+      "sourceTitle": "部屋は暖かいです",
+      "speak": "電気",
+      "ref": [
+        "電氣"
+      ]
+    },
+    {
+      "slug": "tenki",
+      "group": 1,
+      "word": "天気",
+      "reading": "てんき",
+      "romaji": "tenki",
+      "meaning": "天氣",
+      "headline": "天気 用台語文讀唸是 thian-khi，跟 電気 只差一個音",
+      "body": "天 的台語文讀是 thian，氣 是 khi，用文讀唸「天氣」就是 thian-khi，跟日文 てんき（tenki）很像。平常台語說天氣是 thinn-khi，那是白話音，跟日文就不像了。跟 電気（でんき，denki）只差第一個音，兩個一起記。",
+      "source": "lessons/2026-12-09-node.html",
+      "sourceTitle": "Aので、B",
+      "speak": "てんき",
+      "ref": [
+        "天氣",
+        "天"
+      ]
+    },
+    {
+      "slug": "taiwan",
+      "group": 1,
+      "word": "台湾",
+      "reading": "たいわん",
+      "romaji": "taiwan",
+      "meaning": "台灣",
+      "headline": "台湾 的日文唸法就是台語的 Tai-uan",
+      "body": "台 tai → たい、湾 uan → わん，日文 たいわん（taiwan）跟台語的 Tai-uan 幾乎一模一樣。",
+      "source": "lessons/2026-09-02-taiwan-ni-kaerimasu.html",
+      "sourceTitle": "台湾に帰ります",
+      "speak": "たいわん",
+      "ref": [
+        "臺",
+        "灣"
+      ]
+    },
+    {
+      "slug": "shinkansen",
+      "group": 1,
+      "word": "新幹線",
+      "reading": "しんかんせん",
+      "romaji": "shinkansen",
+      "meaning": "新幹線",
+      "headline": "新幹線 的「新幹」用台語唸就是 しんかん",
+      "body": "新 sin → しん、幹 kan → かん，前兩個字用台語唸就對得上。最後的 線 台語唸 suann，跟 せん 不像，這個字直接記：線 都唸 せん，例如 山手線（やまのてせん，yamanotesen）。",
+      "source": "lessons/2026-11-07-ichiban-hayai.html",
+      "sourceTitle": "X が一番〜です",
+      "speak": "しんかんせん",
+      "ref": [
+        "新",
+        "幹",
+        "線"
+      ]
+    },
+    {
+      "slug": "gakusei",
+      "group": 1,
+      "word": "学生",
+      "reading": "がくせい",
+      "romaji": "gakusei",
+      "meaning": "學生",
+      "headline": "学生 唸起來接近台語的「學生」hak-sing",
+      "body": "学 台語唸 hak，日文 がく（gaku）多了一拍 く；生 sing，日文 せい（sei）。兩個字不是完全一樣，但整串唸 hak-sing 和 がくせい（gakusei），開頭的音都對得上，可以拿來幫忙記。",
+      "source": "lessons/2026-08-12-hitei.html",
+      "sourceTitle": "否定的說法",
+      "speak": "学生",
+      "ref": [
+        "學生"
+      ]
+    },
+    {
+      "slug": "daigaku",
+      "group": 1,
+      "word": "大学",
+      "reading": "だいがく",
+      "romaji": "daigaku",
+      "meaning": "大學",
+      "headline": "大学 的「大」就是台語的 tai",
+      "body": "台語的「大學」唸 tai-hak，日文 だいがく（daigaku）。前半的 大 tai 跟 だい 幾乎一樣；後半的 学 hak 到日文變成 がく，多了一拍。学 一律唸 がく：小学校（しょうがっこう，shougakkou）、中学生（ちゅうがくせい，chuugakusei）。",
+      "source": "lessons/2026-10-28-te-iru-meishi.html",
+      "sourceTitle": "〜ている＋名詞",
+      "speak": "大学",
+      "ref": [
+        "大學"
+      ]
+    },
+    {
+      "slug": "toshokan",
+      "group": 1,
+      "word": "図書館",
+      "reading": "としょかん",
+      "romaji": "toshokan",
+      "meaning": "圖書館",
+      "headline": "図書館 是台語的「圖書館」too-su-kuan",
+      "body": "三個字都對得上：図 too → と、書 su → しょ、館 kuan → かん。「〇〇館」都唸 かん：体育館（たいいくかん，taiikukan）、水族館（すいぞくかん，suizokukan）。",
+      "source": "lessons/2026-12-09-node.html",
+      "sourceTitle": "Aので、B",
+      "speak": "図書館",
+      "ref": [
+        "圖書館"
+      ]
+    },
+    {
+      "slug": "sanpo",
+      "group": 1,
+      "word": "散歩",
+      "reading": "さんぽ",
+      "romaji": "sanpo",
+      "meaning": "散步",
+      "headline": "散歩 是台語的「散步」san-poo",
+      "body": "台語的「散步」唸 san-poo，日文 さんぽ（sanpo）。",
+      "source": "lessons/2026-12-09-node.html",
+      "sourceTitle": "Aので、B",
+      "speak": "さんぽ",
+      "ref": [
+        "散步"
+      ]
+    },
+    {
+      "slug": "kuyakusho",
+      "group": 1,
+      "word": "区役所",
+      "reading": "くやくしょ",
+      "romaji": "kuyakusho",
+      "meaning": "區公所",
+      "headline": "区役所 用台語唸是 khu-ik-soo",
+      "body": "区 khu → く、役 ik → やく、所 soo → しょ，整串幾乎是台語直翻。市役所（しやくしょ，shiyakusho）是市公所，市 tshi → し。",
+      "source": "lessons/2026-08-07-kuyakusho-te.html",
+      "sourceTitle": "区役所で申し込みました",
+      "speak": "くやくしょ",
+      "ref": [
+        "區",
+        "役",
+        "所"
+      ]
+    },
+    {
+      "slug": "kankoku",
+      "group": 1,
+      "word": "韓国",
+      "reading": "かんこく",
+      "romaji": "kankoku",
+      "meaning": "韓國",
+      "headline": "韓国 的「国」就是台語的 kok",
+      "body": "台語的「韓國」唸 Han-kok，日文 かんこく（kankoku）。国 kok 跟 こく 幾乎一樣；韓 han 跟 かん 只差開頭的 h 和 k。中国（ちゅうごく，chuugoku）、外国（がいこく，gaikoku）的 国 也是這個音。",
+      "source": "lessons/2026-11-23-kankoku-ryouri.html",
+      "sourceTitle": "韓国料理を食べました",
+      "speak": "かんこく",
+      "ref": [
+        "韓",
+        "國"
+      ]
+    },
+    {
+      "slug": "shikaku",
+      "group": 1,
+      "word": "四角",
+      "reading": "しかく",
+      "romaji": "shikaku",
+      "meaning": "四方形",
+      "headline": "四角 是台語的 si-kak",
+      "body": "台語的「四角」唸 si-kak，日文 しかく（shikaku），意思就是四方形。",
+      "source": "lessons/2026-12-11-nitori-kaimono-kaiwa.html",
+      "sourceTitle": "いろいろ買い物をしました",
+      "speak": "四角",
+      "ref": [
+        "四",
+        "角"
+      ]
+    },
+    {
+      "slug": "sanka",
+      "group": 1,
+      "word": "参加",
+      "reading": "さんか",
+      "romaji": "sanka",
+      "meaning": "參加",
+      "headline": "参加 是台語的「參加」tsham-ka",
+      "body": "參 tsham → さん、加 ka → か，日文 さんか（sanka）。",
+      "source": "lessons/2026-11-03-bunka-no-hi-bouldering.html",
+      "sourceTitle": "文化の日はボルダリングのイベント",
+      "speak": "参加",
+      "ref": [
+        "參加"
+      ]
+    },
+    {
+      "slug": "shoutengai",
+      "group": 1,
+      "word": "商店街",
+      "reading": "しょうてんがい",
+      "romaji": "shoutengai",
+      "meaning": "商店街",
+      "headline": "商店街 的「商店」就是台語的 siong-tiam",
+      "body": "商 siong → しょう、店 tiam → てん，「商店」用台語唸就是 しょうてん。最後的 街 台語唸 ke，跟 がい 不像，要另外記：街 單獨用唸 まち（machi），跟別的漢字組成詞才唸 がい。",
+      "source": "lessons/2026-08-18-machi-tana-shouhin.html",
+      "sourceTitle": "街・棚・商品の単語",
+      "speak": "商店街",
+      "ref": [
+        "商店",
+        "街"
+      ]
+    },
+    {
+      "slug": "douro",
+      "group": 1,
+      "word": "道路",
+      "reading": "どうろ",
+      "romaji": "douro",
+      "meaning": "道路",
+      "headline": "道路 是台語的 to-loo",
+      "body": "道 to → どう、路 loo → ろ，日文 どうろ（douro）。道 的 どう 也在 柔道（じゅうどう，juudou）、北海道（ほっかいどう，hokkaidou）裡。",
+      "source": "lessons/2026-08-16-x-ga-imasu.html",
+      "sourceTitle": "Xがいます",
+      "speak": "道路",
+      "ref": [
+        "道路"
+      ]
+    },
+    {
+      "slug": "ryouri",
+      "group": 1,
+      "word": "料理",
+      "reading": "りょうり",
+      "romaji": "ryouri",
+      "meaning": "做菜；菜餚",
+      "headline": "料理 是台語的 liau-li",
+      "body": "台語的「料理」唸 liau-li，日文 りょうり（ryouri），整串唸起來很像。台語的料理本來是「處理、辦理」，例如家裡的事都是她在料理；當「菜餚」用的意思是從日文來的。日文的 料理 就是做菜、菜餚。",
+      "source": "lessons/2026-10-08-suru-dekiru.html",
+      "sourceTitle": "する 的可能形是 できる",
+      "speak": "料理",
+      "ref": [
+        "料理"
+      ]
+    },
+    {
+      "slug": "shinsetsu",
+      "group": 1,
+      "word": "親切",
+      "reading": "しんせつ",
+      "romaji": "shinsetsu",
+      "meaning": "親切；熱心",
+      "headline": "親切 是台語的 tshin-tshiat",
+      "body": "親 tshin → しん、切 tshiat → せつ，日文 しんせつ（shinsetsu）。日文的 親切 比較接近「熱心助人」。",
+      "source": "lessons/2026-08-25-naru.html",
+      "sourceTitle": "形容詞加上 なる，就是在講變化",
+      "speak": "しんせつ",
+      "ref": [
+        "親切"
+      ]
+    },
+    {
+      "slug": "getabako",
+      "group": 2,
+      "word": "下駄箱",
+      "reading": "げたばこ",
+      "romaji": "getabako",
+      "meaning": "玄關的鞋櫃",
+      "headline": "げたばこ 聽起來像「給他箱」",
+      "body": "鞋子脫下來，給它一個箱子放，就是 げたばこ（getabako）。下駄（げた，geta）是木屐，箱 接在後面變成 ばこ（bako）。",
+      "source": "lessons/2026-08-19-naka.html",
+      "sourceTitle": "XはYの中です",
+      "speak": "下駄箱"
+    },
+    {
+      "slug": "ushiro",
+      "group": 2,
+      "word": "後ろ",
+      "reading": "うしろ",
+      "romaji": "ushiro",
+      "meaning": "後面",
+      "headline": "うしろ 是「牛（うし）在後面」",
+      "body": "開頭的 うし（ushi）是牛。牛走得慢，永遠跟在後面，うしろ（ushiro）就是後面。",
+      "source": "lessons/2026-08-18-machi-tana-shouhin.html",
+      "sourceTitle": "街・棚・商品の単語",
+      "speak": "後ろ"
+    },
+    {
+      "slug": "tana",
+      "group": 2,
+      "word": "棚",
+      "reading": "たな",
+      "romaji": "tana",
+      "meaning": "架子",
+      "headline": "たな 聽起來像台語「擔仔」的擔 tann",
+      "body": "台語的擔仔（tann-a）是攤子，攤子是一層一層把東西擺出來給人看，跟架子是同一個畫面。字形也幫得上忙：棚 是木＋朋，兩塊木板並排，就是層架。",
+      "source": "lessons/2026-08-18-machi-tana-shouhin.html",
+      "sourceTitle": "街・棚・商品の単語",
+      "speak": "棚",
+      "ref": [
+        "擔仔"
+      ]
+    },
+    {
+      "slug": "kumori",
+      "group": 2,
+      "word": "曇り",
+      "reading": "くもり",
+      "romaji": "kumori",
+      "meaning": "陰天",
+      "headline": "くもり 的前兩個音就是 雲（くも）",
+      "body": "雲（くも，kumo）把太陽擋住，就是陰天 くもり（kumori）。漢字 曇 也是 日 下面壓著一個 雲。",
+      "source": "lessons/2026-11-24-blog-osaka-kaiwa.html",
+      "sourceTitle": "ブログの画面を作っています",
+      "speak": "曇り"
+    },
+    {
+      "slug": "namida",
+      "group": 2,
+      "word": "涙",
+      "reading": "なみだ",
+      "romaji": "namida",
+      "meaning": "眼淚",
+      "headline": "なみだ 的開頭是 波（なみ）",
+      "body": "眼淚像一波一波湧出來，なみだ（namida）的 なみ（nami）就是波浪。漢字 涙 是 氵（水）加 戻（回來）。",
+      "source": "lessons/2026-08-11-masu-kei-tango.html",
+      "sourceTitle": "助詞「を」：動作的對象",
+      "speak": "涙"
+    },
+    {
+      "slug": "hashiru",
+      "group": 3,
+      "word": "走る",
+      "reading": "はしる",
+      "romaji": "hashiru",
+      "meaning": "跑",
+      "headline": "日文的 走る 是「跑」不是「走」",
+      "body": "日文保留了古漢語「走」＝奔跑的意思，像成語「奔走」「走馬看花」。中文說的走路，日文用 歩く（あるく，aruku）。",
+      "source": "lessons/2026-10-21-jimu-kafe-kaiwa.html",
+      "sourceTitle": "ジムとカフェに行きました",
+      "speak": "走る"
+    },
+    {
+      "slug": "yuka",
+      "group": 3,
+      "word": "床",
+      "reading": "ゆか",
+      "romaji": "yuka",
+      "meaning": "地板",
+      "headline": "日文的 床 是地板，睡的床是 ベッド",
+      "body": "床（ゆか，yuka）是腳踩的地板，睡覺的床是 ベッド（beddo）。可以想成在榻榻米地板上鋪棉被睡覺，睡的地方就是地板。",
+      "source": "lessons/2026-12-11-nitori-kaimono-kaiwa.html",
+      "sourceTitle": "いろいろ買い物をしました",
+      "speak": "床"
+    },
+    {
+      "slug": "jaguchi",
+      "group": 3,
+      "word": "蛇口",
+      "reading": "じゃぐち",
+      "romaji": "jaguchi",
+      "meaning": "水龍頭",
+      "headline": "水龍頭在日文是「蛇口」",
+      "body": "明治時代的公共水栓做成龍頭吐水的樣子，當時龍被看成跟蛇同一類，所以叫 蛇口（じゃぐち，jaguchi）。中文叫龍，日文叫蛇，是同一個畫面。",
+      "source": "lessons/2026-12-11-jaguchi-imo.html",
+      "sourceTitle": "蛇口・じゃがいも・さつまいも",
+      "speak": "蛇口"
+    },
+    {
+      "slug": "ninjin",
+      "group": 3,
+      "word": "人参",
+      "reading": "にんじん",
+      "romaji": "ninjin",
+      "meaning": "紅蘿蔔",
+      "headline": "日文的 人参 是紅蘿蔔",
+      "body": "紅蘿蔔傳進日本時，因為根長得像人參，就借了這個名字。真正的人參反而要說 高麗人参（こうらいにんじん，kourai ninjin）。",
+      "source": "lessons/2026-11-23-kankoku-ryouri.html",
+      "sourceTitle": "韓国料理を食べました",
+      "speak": "人参"
+    },
+    {
+      "slug": "jagaimo",
+      "group": 4,
+      "word": "じゃがいも",
+      "reading": "",
+      "romaji": "jagaimo",
+      "meaning": "馬鈴薯",
+      "headline": "じゃがいも 的 じゃが 是雅加達",
+      "body": "じゃが 是 ジャガタラ（jagatara）的縮寫，就是印尼的雅加達。荷蘭船經過雅加達把馬鈴薯帶到長崎，所以叫「雅加達來的芋」。さつまいも（satsumaimo，地瓜）的 さつま 則是鹿兒島的舊名薩摩。",
+      "source": "lessons/2026-12-11-jaguchi-imo.html",
+      "sourceTitle": "蛇口・じゃがいも・さつまいも",
+      "speak": "じゃがいも"
+    },
+    {
+      "slug": "kudamono",
+      "group": 4,
+      "word": "果物",
+      "reading": "くだもの",
+      "romaji": "kudamono",
+      "meaning": "水果",
+      "headline": "くだもの 是「樹上的東西」，けだもの 是「長毛的東西」",
+      "body": "く 是樹，だ 是古時候的「の」，もの 是東西：樹上的東西就是水果。把 く 換成 け（毛），けだもの（kedamono）就是野獸。",
+      "source": "lessons/2026-10-10-mono.html",
+      "sourceTitle": "「物」的詞",
+      "speak": "果物"
+    },
+    {
+      "slug": "dekiru",
+      "group": 4,
+      "word": "出来る",
+      "reading": "できる",
+      "romaji": "dekiru",
+      "meaning": "會；做得到",
+      "headline": "できる 就是中文的「出來」",
+      "body": "出（で，de）是 出ます 的 で，来（き，ki）是 来ます 的 き。用中文想就是「做得出來」：做得出來＝できます（dekimasu）。",
+      "source": "lessons/2026-10-08-dekimasen.html",
+      "sourceTitle": "できません",
+      "speak": "できる"
+    },
+    {
+      "slug": "higashi",
+      "group": 4,
+      "word": "東",
+      "reading": "ひがし",
+      "romaji": "higashi",
+      "meaning": "東邊",
+      "headline": "ひがし 的 ひ 是太陽",
+      "body": "ひがし（higashi）一般拆成 ひ（日）＋むか（向）＋し（方向），意思是朝著太陽的那一邊。早上太陽從東邊出來，記住 ひ＝日 就好。",
+      "source": "lessons/2026-06-01-directions.html",
+      "sourceTitle": "方向のことば",
+      "speak": "東"
+    },
+    {
+      "slug": "suizokukan",
+      "group": 4,
+      "word": "水族館",
+      "reading": "すいぞくかん",
+      "romaji": "suizokukan",
+      "meaning": "水族館",
+      "headline": "水族館 拆成三個常見的字：水・族・館",
+      "body": "水（すい，sui）是 水曜日（すいようび，suiyoubi）的 すい，族（ぞく，zoku）是 家族（かぞく，kazoku）的 ぞく，館（かん，kan）是 図書館（としょかん，toshokan）的 かん。三個字都在別的詞裡唸過，拼起來就是 すいぞくかん。",
+      "source": "lessons/2026-10-13-tsuri-kyanpu-suizokukan.html",
+      "sourceTitle": "釣り・キャンプ・水族館",
+      "speak": "水族館"
+    },
+    {
+      "slug": "pan",
+      "group": 5,
+      "word": "パン",
+      "reading": "",
+      "romaji": "pan",
+      "meaning": "麵包",
+      "headline": "パン 是葡萄牙語的 pão，不是英文的 bread",
+      "body": "十六世紀葡萄牙的傳教士和商人把麵包帶到日本，名字也一起帶過來，所以是 パン（pan）。法文的 pain、義大利文的 pane 也長得像，學過歐洲語言的話一看就通，照英文 bread 去猜反而會猜錯。",
+      "source": "lessons/2026-08-18-pan.html",
+      "sourceTitle": "パン屋のことば",
+      "speak": "パン"
+    },
+    {
+      "slug": "botan",
+      "group": 5,
+      "word": "ボタン",
+      "reading": "",
+      "romaji": "botan",
+      "meaning": "鈕扣；按鈕",
+      "headline": "ボタン 是葡萄牙語的 botão，跟 パン 同一批進來",
+      "body": "ボタン（botan）來自葡萄牙語 botão（鈕扣），跟 パン（pan）、タバコ（tabako，菸）、カステラ（kasutera，長崎蛋糕）都是十六世紀葡萄牙人帶進來的字。本來指衣服的鈕扣，現在機器上的按鈕也叫 ボタン。英文 button 長得很像，但日文是先從葡萄牙語借來的。",
+      "source": "lessons/2026-08-18-pan.html",
+      "sourceTitle": "パン屋のことば",
+      "speak": "ボタン"
+    },
+    {
+      "slug": "eakon",
+      "group": 5,
+      "word": "エアコン",
+      "reading": "",
+      "romaji": "eakon",
+      "meaning": "空調",
+      "headline": "エアコン 是 air conditioner 縮成四拍，而且冷暖兩用",
+      "body": "英語 air conditioner 借進日文，只留下前面的 エア（ea，air）和 コン（kon，con-），變成 エアコン（eakon）。日本的 エアコン 冷氣暖氣都能開，冬天說 エアコンをつける（eakon o tsukeru）開的是暖氣。",
+      "source": "lessons/2026-11-22-fuyu-no-heya.html",
+      "sourceTitle": "部屋は暖かいです",
+      "speak": "エアコン"
+    },
+    {
+      "slug": "terebi",
+      "group": 5,
+      "word": "テレビ",
+      "reading": "",
+      "romaji": "terebi",
+      "meaning": "電視",
+      "headline": "テレビ 是 television 只留前半，英語不會這樣縮",
+      "body": "テレビ（terebi）是英語 television 的前半段 tele-vi。英語本身不會這樣縮，只會說 TV，所以跟講英語的人說 terebi 對方聽不懂。日文把長的外來語砍掉後半是很常見的做法。",
+      "source": "lessons/2026-11-19-tari-tari.html",
+      "sourceTitle": "〜たり〜たりします",
+      "speak": "テレビ"
+    },
+    {
+      "slug": "suupaa",
+      "group": 5,
+      "word": "スーパー",
+      "reading": "",
+      "romaji": "suupaa",
+      "meaning": "超市",
+      "headline": "スーパー 單獨說就是超市",
+      "body": "スーパー（suupaa）是英語 supermarket 的縮寫。英語的 super 是形容詞，單獨說沒有意思；日文把後面的 market 省掉，スーパー 就直接指超市。スーパーに行きます（suupaa ni ikimasu）是去超市。",
+      "source": "lessons/2026-10-21-jimu-kafe-kaiwa.html",
+      "sourceTitle": "ジムとカフェに行きました",
+      "speak": "スーパー"
+    },
+    {
+      "slug": "ribingu",
+      "group": 5,
+      "word": "リビング",
+      "reading": "",
+      "romaji": "ribingu",
+      "meaning": "客廳",
+      "headline": "リビング 是客廳，英語單說 living 沒有這個意思",
+      "body": "英語的 living room 借進日文，把 room 省掉，只留下 リビング（ribingu）。英語單說 living 是「生活、生計」，不是客廳，所以這個用法只在日文裡通。",
+      "source": "lessons/2026-12-11-nitori-kaimono-kaiwa.html",
+      "sourceTitle": "いろいろ買い物をしました",
+      "speak": "リビング"
+    },
+    {
+      "slug": "mausu",
+      "group": 5,
+      "word": "マウス",
+      "reading": "",
+      "romaji": "mausu",
+      "meaning": "滑鼠",
+      "headline": "日文的 マウス 只指滑鼠，老鼠是 ネズミ",
+      "body": "英語的 mouse 是老鼠也是滑鼠，借進日文的 マウス（mausu）幾乎只指電腦的滑鼠。動物的老鼠要說 ネズミ（nezumi）。",
+      "source": "lessons/2026-11-09-sagasu-mitsukeru.html",
+      "sourceTitle": "探す vs 見つける",
+      "speak": "マウス"
+    },
+    {
+      "slug": "biru",
+      "group": 5,
+      "word": "ビル",
+      "reading": "",
+      "romaji": "biru",
+      "meaning": "大樓",
+      "headline": "ビル 是 building 的縮寫，專指大樓",
+      "body": "ビル（biru）是英語 building 砍掉後半剩下的。英語的 building 什麼建築都算，日文的 ビル 專指水泥蓋的大樓，木造的房子不叫 ビル。このビルは高いです（kono biru wa takai desu）是「這棟大樓很高」。",
+      "source": "lessons/2026-10-27-hantaigo.html",
+      "sourceTitle": "形容詞的反義詞",
+      "speak": "ビル"
+    },
+    {
+      "slug": "shiriaru",
+      "group": 5,
+      "word": "シリアル",
+      "reading": "",
+      "romaji": "shiriaru",
+      "meaning": "穀片",
+      "headline": "穀片 シリアル 來自英語 cereal，跟產品序號同一個寫法",
+      "body": "シリアル（shiriaru）是英語 cereal，名字來自羅馬神話的穀物女神 Ceres。但英語 serial 借進日文也寫成 シリアル，シリアル番号（shiriaru bangou）是產品序號。英語拼法不一樣，片假名卻一模一樣，要看前後文分。",
+      "source": "kioku.html",
+      "sourceTitle": "我的筆記（2026-12-15）",
+      "speak": "シリアル"
+    }
+  ]
+}

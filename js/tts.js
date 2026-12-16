@@ -1,7 +1,7 @@
 // js/tts.js — 共用日文 TTS
 //
 // 行為：
-//   1. 先嘗試播本地預先生成的 audio/<sha256-16>.mp3（VOICEVOX 高音質）
+//   1. 先嘗試播預先生成的 mp3（Azure Mayu，放 Cloudflare R2：AUDIO_BASE/<sha256-16>.mp3）
 //   2. 找不到（404）→ fallback 到瀏覽器內建 speechSynthesis（Kyoko/O-ren）
 //
 // 使用方式：
@@ -13,18 +13,19 @@
 // hash 演算法跟 scripts/generate-audio.mjs 必須一致：sha256(text utf8) 前 16 字元
 
 window.JTalk = (function () {
-  // audio/ 路徑從本 script 自己的 src 推導（<script src> 已含正確的相對深度），
-  // 子目錄再深、部署在子路徑都對。
-  // 舊版是寫死 '/lessons/' + '/readings/' 清單，新增 tadoku/ 時漏改 → 404 →
-  // 整頁靜悄悄退回 speechSynthesis 機器音。別再改回列舉式。
-  const AUDIO_BASE = (function () {
-    const s = document.currentScript;
-    if (s && s.src) {
-      const base = s.src.replace(/[?#].*$/, '').replace(/js\/tts\.js$/, 'audio/');
-      if (base !== s.src) return base;
-    }
-    return './audio/';
-  })();
+  // 音檔放在 Cloudflare R2（2026-12-15 起，不再放 repo 的 audio/）。
+  // 資料夾是聲音名稱：換聲音就換資料夾，瀏覽器不會播到快取裡的舊聲音。
+  // 上傳用 scripts/upload-audio.mjs；設計見 docs/superpowers/specs/2026-12-15-audio-azure-r2-design.md
+  const AUDIO_ORIGIN = 'https://audio.nihongo.chialin.me';
+  const AUDIO_BASE = AUDIO_ORIGIN + '/mayu/';
+
+  // 先跟音檔網域建立連線，第一次按播放時不用等
+  try {
+    const l = document.createElement('link');
+    l.rel = 'preconnect';
+    l.href = AUDIO_ORIGIN;
+    document.head.appendChild(l);
+  } catch {}
 
   // ── 播放音量（0–1，存 localStorage 跨頁記住）──
   // 預設 0.5：使用者反映外接喇叭下原音量太大。音檔本身已正規化到 -1.5 dBFS，

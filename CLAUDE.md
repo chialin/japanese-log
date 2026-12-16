@@ -88,10 +88,10 @@ Scarlett 在對話裡講自己的記法時（例如「借りる 我都想成…�
   `groups` 是分組（`taigi: true` 的那組貼紙是紅色台語線索），`items` 每個字一筆：
   `slug`（網址，小寫英數＋連字號）、`group`、`word`、`reading`（假名，片假名字可留空）、`romaji`、`meaning`、
   `headline`（一句話的記法，也是頁面副標和搜尋描述）、`body`（貼紙內文）、`source`／`sourceTitle`（出處那一課）、
-  `speak`（給 VOICEVOX 唸的文字）、`ref`（台語詞，會變成萌典連結，選填）、`noSticker`（出處那課沒有貼紙，只有單字卡，選填）。
+  `speak`（給 TTS 唸的文字）、`ref`（台語詞，會變成萌典連結，選填）、`noSticker`（出處那課沒有貼紙，只有單字卡，選填）。
 - **課程頁的貼紙要掛 `data-share="<slug>"`**，貼紙右下角就會出現「分享這個字」連到那一頁（`js/kioku-share-link.js` 插的）。
   一張貼紙講好幾個字就寫多個 slug，用空白隔開，連結指到第一個。`build-kioku.mjs` 會列出不存在的 slug、和出處那課還沒標的字。
-- **新增一個字**：在 json 加一筆 → 原課貼紙加 `data-share` → 跑 `generate-audio.mjs`（會掃 `kioku/`）→ 跑 `build-all.sh`。
+- **新增一個字**：在 json 加一筆 → 原課貼紙加 `data-share` → 跑 `generate-audio.mjs`（會掃 `kioku/`）＋ `upload-audio.mjs` → 跑 `build-all.sh`。
   `build-seo.mjs` 會自動幫新頁加描述、放進 sitemap。台語讀音照下面〈音讀連結〉的規則先查萌典。
 - 刪掉一筆，對應的 `kioku/<slug>.html` 會在下次 build 時自動刪除；記得把課程頁的 `data-share` 一起拿掉。
 
@@ -237,36 +237,36 @@ canonical 會指回 `xxx.html` 且不進 sitemap。
   紀錄在 `local/review/state.json`。`local/` 是獨立的私人 git repo，**不會部署**。
 - `local/` 的 remote 是 private 的 `chialin/japanese-log-local`（2026-11-12 建立）。iPhone 上（Mac 關機時）用雲端 session 練：skill 會先把它 clone／pull 到 `local/`，結束時 commit＋push，兩邊共用同一份紀錄。
 
-### TTS — VOICEVOX 預生 mp3（主要）＋ speechSynthesis（fallback）
+### TTS — Azure Mayu 預生 mp3，放 Cloudflare R2（2026-12-15 起）＋ speechSynthesis（fallback）
 
-**音檔一律用 VOICEVOX 離線預先生成 mp3，不靠瀏覽器即時合成。** 瀏覽器內建的
-`speechSynthesis` 只是在找不到對應 mp3（404）時的退路，不是主要方案。
+**音檔一律預先生成 mp3，不靠瀏覽器即時合成。** 聲音是 Azure 的 `ja-JP-MayuNeural`（2026-12-15 前是 VOICEVOX 波音リツ）。
+音檔**不進 git**，放 Cloudflare R2 的 bucket `nihongo-audio`，網址 `https://audio.nihongo.chialin.me/mayu/<sha256-16>.mp3`。
+`audio/` 只是本機快取（`.gitignore`），複習 app 與跟讀頁從這裡讀。設計與免費額度用量見
+[docs/superpowers/specs/2026-12-15-audio-azure-r2-design.md](docs/superpowers/specs/2026-12-15-audio-azure-r2-design.md)。
 
 **新增／更新教材發音的工作流：**
-1. 可發音元素照舊帶 `data-text="<日文>"`（kanji+kana 混寫即可，VOICEVOX 自己判讀）。
-2. 開 VOICEVOX app（engine 自動上 `:50021`），跑 `node scripts/generate-audio.mjs`
-   （預設角色 = 波音リツ ノーマル，speaker_id=9，2026-07-20 起；強制重生加 `--force`。
-   2026-07-20 前的舊音檔多為春日部つむぎ(8)，store-phrasebook.html 用九州そら(16)——
-   重生舊頁時注意語者，別整批蓋成新聲）。
-   腳本會掃所有 lesson/reading HTML 的 `data-text`，增量生成 `audio/<sha256-16>.mp3`。
-3. **生完務必 Cmd+Shift+R 硬重整瀏覽器**——檔名 hash 不含參數，重生會覆寫同名檔，cache 不會自動失效。
-4. **看最後的「讀音可能被唸錯」警告**（2026-11-07 加）——腳本會在四字以內的短字後面補「。」再合成，
-   這有時會讓 VOICEVOX 換一種漢字讀法（登って。→ とおって、買って。→ かいって）。
-   含漢字的短字會比對加「。」前後的讀音，不一樣就列出來；聽過確定唸錯，
-   就把該頁 `data-text` 改成假名（のぼって、かって），刪掉警告列出的 mp3 再跑一次。
-   別拿掉「。」——它是用來讓短字語調自然的，而且也有字是加了才唸對（会社の後＝あと）。
+1. 可發音元素照舊帶 `data-text="<日文>"`（kanji+kana 混寫即可）。
+2. 跑 `node scripts/generate-audio.mjs`：掃全站 `data-text`，增量生成 `audio/<sha256-16>.mp3`。
+   金鑰從 1Password 拿（`local/azure-tts.env` 只寫位置與區域），會跳 1Password 授權。
+   免費方案每分鐘最多 20 次請求，腳本一句隔 3.2 秒；新課幾十句約兩三分鐘。
+3. 跑 `node scripts/upload-audio.mjs` 上傳新檔到 R2（只傳沒傳過的，記在 `.cache/audio-uploaded-mayu.txt`）。
+   需要先 `npx wrangler login` 過一次。**上傳完才 push 課程頁**，不然線上會退回機器音。
+4. 聽一下短字有沒有唸錯漢字。唸錯就把該頁 `data-text` 改成假名、刪掉本機那個 mp3、重跑 1～3。
+   重生同一句會覆寫 R2 上的同名檔，但線上快取一年，**要換掉已上線的音，改 data-text（檔名就會變）比較可靠**。
+- 換聲音：`--voice <Azure 聲音名>` 生成、`upload-audio.mjs --prefix <新資料夾>` 上傳、`js/tts.js` 的 `AUDIO_BASE` 換資料夾。
+- 舊的 VOICEVOX 還能用：`--engine voicevox`（短字補「。」與讀音比對只在 VOICEVOX 做）。
 
 **單音不發音：** 單一假名（`data-text` 只有 1 個 kana）一律不生 mp3、也不綁 click→speak，
 kana 卡片純視覺對照。只有單字／句子（含外來語）才有發音。
 
 **客戶端：** 每頁載入 `js/tts.js`，用 `JTalk.speak(text, button, { rate })`。
-`JTalk` 先試 `audio/<hash>.mp3`，404 才 fallback 到 `speechSynthesis`。
+`JTalk` 先試 R2 上的 `mayu/<hash>.mp3`，播不了才 fallback 到 `speechSynthesis`。
 
 **fallback 的語音偏好（女聲優先，僅在沒 mp3 時生效）：** `Kyoko → O-ren → Hana`，
 再退到任一 `ja` 語音；排除男聲 `Otoya`。
 
-**生成參數（寫死在 `scripts/generate-audio.mjs`）：** 依字長 speedScale、`volumeScale=1.0`
-＋兩段式峰值正規化拉到 -1.5 dBFS（不要用 loudnorm 或 volumeScale>1 去加大聲，會破音）。
+**生成參數（寫死在 `scripts/generate-audio.mjs`）：** Azure 回傳 24 kHz WAV，兩段式峰值正規化拉到 -1.5 dBFS
+（不要用 loudnorm 去加大聲，會破音），再編成 48 kbps 單聲道 mp3。
 
 Speed slider: `0.5x` to `1.2x`, default **`0.8x`** (slightly slower for learning)。
 綁 `.speed-control input` 控制傳給 `JTalk.speak` 的 `rate`。

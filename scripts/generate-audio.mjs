@@ -14,8 +14,16 @@
 // 單字／句子維持一般合成。全部用兩段式峰值正規化拉到 -1.5 dBFS（不經限幅器，不破音）。
 // （孤立單音不再餵進來——所有頁面已移除單音 data-text，故無單音特殊處理。）
 //
+// 2026-12-15 起預設用 Azure（ja-JP-MayuNeural），音檔放 Cloudflare R2，不進 git：
+//   audio/ 只是本機快取（.gitignore），生完跑 node scripts/upload-audio.mjs 上傳。
+//   Azure 金鑰：local/azure-tts.env 的 AZURE_KEY_REF（1Password 位置）＋ AZURE_REGION，用 op read 取。
+//   免費方案有每分鐘請求上限，一次一句、句間隔 3.2 秒，429 會等待重試。
+//   設計見 docs/superpowers/specs/2026-12-15-audio-azure-r2-design.md
+//
 // 用法：
-//   node scripts/generate-audio.mjs                    # 用預設角色（波音リツ ノーマル, id=9）
+//   node scripts/generate-audio.mjs                    # Azure Mayu（預設）
+//   node scripts/generate-audio.mjs --voice ja-JP-NanamiNeural   # 換 Azure 聲音（R2 資料夾也要跟著換）
+//   node scripts/generate-audio.mjs --engine voicevox  # 改用 VOICEVOX（預設角色 波音リツ, id=9）
 //   node scripts/generate-audio.mjs --speaker 16       # 換角色（例：store-phrasebook 用九州そら 16）
 //   node scripts/generate-audio.mjs --list-speakers    # 列出所有可選角色
 //   node scripts/generate-audio.mjs --force            # 強制重新生成（即使 cache 已存在）
@@ -25,7 +33,7 @@
 
 import { readFile, writeFile, mkdir, readdir, access, unlink } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-import { spawn } from 'node:child_process';
+import { spawn, execFileSync } from 'node:child_process';
 import path from 'node:path';
 
 // 用 127.0.0.1 而非 localhost：Node fetch 會把 localhost 解析成 IPv6 ::1，
@@ -43,6 +51,52 @@ const listOnly = args.includes('--list-speakers');
 const speakerIdx = args.indexOf('--speaker');
 const SPEAKER = speakerIdx >= 0 ? parseInt(args[speakerIdx + 1], 10) : 9;
 const SPEED = 1.0;
+const ENGINE_NAME = argAfter('--engine') || 'azure';
+const AZ_VOICE = argAfter('--voice') || 'ja-JP-MayuNeural';
+const AZ_GAP_MS = 3200;
+if (!['azure', 'voicevox'].includes(ENGINE_NAME)) { console.error('--engine 只能是 azure 或 voicevox'); process.exit(1); }
+
+// ── Azure ────────────────────────────────
+let AZ = null; // { key, region }，只放記憶體
+async function azureInit() {
+  const env = Object.fromEntries((await readFile(path.join(ROOT, 'local/azure-tts.env'), 'utf8'))
+    .split('\n').map(l => l.match(/^\s*([A-Z_]+)\s*=\s*'?([^']*?)'?\s*$/)).filter(Boolean).map(m => [m[1], m[2]]));
+  if (!/^[a-z0-9]+$/.test(env.AZURE_REGION || '')) throw new Error('local/azure-tts.env 的 AZURE_REGION 不對');
+  const key = execFileSync('op', ['read', env.AZURE_KEY_REF], { encoding: 'utf8' }).trim();
+  if (!key) throw new Error('1Password 沒有拿到 Azure 金鑰');
+  AZ = { key, region: env.AZURE_REGION };
+  console.log(`✅ Azure ${AZ.region} / ${AZ_VOICE}`);
+}
+
+const xmlEscape = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const sleep = (ms) => new Promise(r => setTimeout(r, ms));
+let azLast = 0;
+
+async function synthesizeAzure(text) {
+  const ssml = `<speak version='1.0' xml:lang='ja-JP'><voice name='${AZ_VOICE}'>${xmlEscape(text)}</voice></speak>`;
+  for (let attempt = 1; ; attempt++) {
+    const wait = azLast + AZ_GAP_MS - Date.now();
+    if (wait > 0) await sleep(wait);
+    azLast = Date.now();
+    const res = await fetch(`https://${AZ.region}.tts.speech.microsoft.com/cognitiveservices/v1`, {
+      method: 'POST',
+      headers: {
+        'Ocp-Apim-Subscription-Key': AZ.key,
+        'Content-Type': 'application/ssml+xml',
+        'X-Microsoft-OutputFormat': 'riff-24khz-16bit-mono-pcm',
+        'User-Agent': 'japanese-log-generate-audio',
+      },
+      body: ssml,
+    });
+    if (res.ok) return { wav: Buffer.from(await res.arrayBuffer()), warning: null };
+    if ((res.status === 429 || res.status >= 500) && attempt < 6) {
+      const ra = parseInt(res.headers.get('retry-after') || '', 10);
+      await sleep((Number.isFinite(ra) ? ra : 10 * attempt) * 1000);
+      continue;
+    }
+    throw new Error(`Azure ${res.status}`);
+  }
+}
 
 // ── 1. ping engine ───────────────────────
 async function pingEngine() {
@@ -222,7 +276,9 @@ async function wavToMp3(wavBuf, outPath) {
     await ffmpegRun([
       '-y', '-loglevel', 'error', '-i', tmpWav,
       '-af', `volume=${gainDb}dB`,
-      '-codec:a', 'libmp3lame', '-b:a', '128k',
+      // Azure：48 kbps 單聲道（放 R2，越小越快）；VOICEVOX 維持舊設定
+      ...(ENGINE_NAME === 'azure' ? ['-ac', '1', '-b:a', '48k'] : ['-b:a', '128k']),
+      '-codec:a', 'libmp3lame',
       outPath,
     ]);
   } finally {
@@ -231,14 +287,15 @@ async function wavToMp3(wavBuf, outPath) {
 }
 
 // ── main ─────────────────────────────────
-await pingEngine();
+if (ENGINE_NAME === 'voicevox' || listOnly) await pingEngine();
 
 if (listOnly) {
   await listSpeakers();
   process.exit(0);
 }
 
-console.log(`🎙  speaker_id=${SPEAKER}, speed=${SPEED}`);
+if (ENGINE_NAME === 'azure') await azureInit();
+else console.log(`🎙  VOICEVOX speaker_id=${SPEAKER}, speed=${SPEED}`);
 
 const texts = await collectTexts();
 console.log(`📝 ${texts.size} 句獨立文字（去重）`);
@@ -265,7 +322,7 @@ for (const [text, files] of texts) {
 
   process.stdout.write(`[${i}/${total}] ${text.slice(0, 30).padEnd(30)} → ${filename}  `);
   try {
-    const { wav, warning } = await synthesize(text);
+    const { wav, warning } = ENGINE_NAME === 'azure' ? await synthesizeAzure(text) : await synthesize(text);
     await wavToMp3(wav, filepath);
     generated++;
     console.log(warning ? '✓ ⚠️ 讀音' : '✓');
@@ -278,6 +335,7 @@ for (const [text, files] of texts) {
 
 console.log(`\n完成。新生成: ${generated}, 已存在: ${skipped}, 失敗: ${failed}`);
 console.log(`輸出資料夾: ${AUDIO_DIR}/`);
+if (ENGINE_NAME === 'azure' && AUDIO_DIR === 'audio' && generated) console.log('➡️  記得上傳：node scripts/upload-audio.mjs');
 
 if (readingWarnings.length) {
   console.log(`\n⚠️  ${readingWarnings.length} 個短字的讀音可能被 VOICEVOX 唸錯，請聽一下：`);

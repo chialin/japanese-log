@@ -10,3 +10,7 @@ node_modules/
 
 # 設計比較稿（只在本地看，不部署）
 /mockups/
+
+# 音檔放 Cloudflare R2（2026-12-15 起），本機 audio/ 只是快取，見 scripts/upload-audio.mjs
+/audio/
+.wrangler/

@@ -1,6 +1,344 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "words": [
+  {
+   "text": "四時",
+   "ja": "<ruby>四<rt>よ</rt>時<rt>じ</rt></ruby>",
+   "kana": "よじ",
+   "romaji": "yoji",
+   "meaning": "四點。不是 よんじ，也不是 しじ",
+   "kind": "word",
+   "form": "phrase",
+   "lessons": [
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
+    }
+   ],
+   "tags": [
+    "時間・日期",
+    "數字"
+   ]
+  },
+  {
+   "text": "四時間",
+   "ja": "<ruby>四<rt>よ</rt>時<rt>じ</rt>間<rt>かん</rt></ruby>",
+   "kana": "よじかん",
+   "romaji": "yojikan",
+   "meaning": "四個小時。跟 四時 一樣唸 よ",
+   "kind": "word",
+   "form": "phrase",
+   "lessons": [
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
+    }
+   ],
+   "tags": [
+    "時間・日期",
+    "數字"
+   ]
+  },
+  {
+   "text": "四人",
+   "ja": "<ruby>四<rt>よ</rt>人<rt>にん</rt></ruby>",
+   "kana": "よにん",
+   "romaji": "yonin",
+   "meaning": "四個人。在 何名様ですか 那課出現過",
+   "kind": "word",
+   "form": "phrase",
+   "lessons": [
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
+    }
+   ],
+   "tags": [
+    "數字",
+    "家族・人"
+   ]
+  },
+  {
+   "text": "四年",
+   "ja": "<ruby>四<rt>よ</rt>年<rt>ねん</rt></ruby>",
+   "kana": "よねん",
+   "romaji": "yonen",
+   "meaning": "四年",
+   "kind": "word",
+   "form": "phrase",
+   "lessons": [
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
+    }
+   ],
+   "tags": [
+    "時間・日期",
+    "數字"
+   ]
+  },
+  {
+   "text": "四円",
+   "ja": "<ruby>四<rt>よ</rt>円<rt>えん</rt></ruby>",
+   "kana": "よえん",
+   "romaji": "yoen",
+   "meaning": "四日圓。四百円 則是 よんひゃくえん，看的是緊接在 4 後面的字",
+   "kind": "word",
+   "form": "phrase",
+   "lessons": [
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
+    }
+   ],
+   "tags": [
+    "數字"
+   ]
+  },
+  {
+   "text": "四月",
+   "ja": "<ruby>四<rt>し</rt>月<rt>がつ</rt></ruby>",
+   "kana": "しがつ",
+   "romaji": "shigatsu",
+   "meaning": "四月。月份裡唯一唸 し 的，不是 よんがつ",
+   "kind": "word",
+   "form": "phrase",
+   "lessons": [
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
+    }
+   ],
+   "tags": [
+    "時間・日期",
+    "數字"
+   ]
+  },
+  {
+   "text": "四分",
+   "ja": "<ruby>四<rt>よん</rt>分<rt>ぷん</rt></ruby>",
+   "kana": "よんぷん",
+   "romaji": "yonpun",
+   "meaning": "四分鐘。4 照常唸 よん，變的是後面：ふん 變成 ぷん",
+   "kind": "word",
+   "form": "phrase",
+   "lessons": [
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
+    }
+   ],
+   "tags": [
+    "時間・日期",
+    "數字"
+   ]
+  },
+  {
+   "text": "四時に四人で行きます",
+   "ja": "<ruby>四<rt>よ</rt>時<rt>じ</rt></ruby>に <ruby>四<rt>よ</rt>人<rt>にん</rt></ruby>で <ruby>行<rt>い</rt></ruby>きます",
+   "kana": "よじに よにんで いきます",
+   "romaji": "yoji ni yonin de ikimasu",
+   "meaning": "四點四個人一起去",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
+    }
+   ],
+   "tags": [
+    "時間・日期",
+    "數字",
+    "家族・人"
+   ]
+  },
+  {
+   "text": "九時",
+   "ja": "<ruby>九<rt>く</rt>時<rt>じ</rt></ruby>",
+   "kana": "くじ",
+   "romaji": "kuji",
+   "meaning": "九點。在 時間速記表 也有",
+   "kind": "word",
+   "form": "phrase",
+   "lessons": [
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
+    }
+   ],
+   "tags": [
+    "時間・日期",
+    "數字"
+   ]
+  },
+  {
+   "text": "九時間",
+   "ja": "<ruby>九<rt>く</rt>時<rt>じ</rt>間<rt>かん</rt></ruby>",
+   "kana": "くじかん",
+   "romaji": "kujikan",
+   "meaning": "九個小時",
+   "kind": "word",
+   "form": "phrase",
+   "lessons": [
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
+    }
+   ],
+   "tags": [
+    "時間・日期",
+    "數字"
+   ]
+  },
+  {
+   "text": "九月",
+   "ja": "<ruby>九<rt>く</rt>月<rt>がつ</rt></ruby>",
+   "kana": "くがつ",
+   "romaji": "kugatsu",
+   "meaning": "九月。九か月（きゅうかげつ，九個月）就回到 きゅう，見 〜月與〜か月",
+   "kind": "word",
+   "form": "phrase",
+   "lessons": [
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
+    }
+   ],
+   "tags": [
+    "時間・日期",
+    "數字"
+   ]
+  },
+  {
+   "text": "十九日",
+   "ja": "<ruby>十<rt>じゅう</rt>九<rt>く</rt>日<rt>にち</rt></ruby>",
+   "kana": "じゅうくにち",
+   "romaji": "juukunichi",
+   "meaning": "十九號。二十九日（にじゅうくにち）也一樣，見 日にち",
+   "kind": "word",
+   "form": "phrase",
+   "lessons": [
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
+    }
+   ],
+   "tags": [
+    "時間・日期",
+    "數字"
+   ]
+  },
+  {
+   "text": "九人",
+   "ja": "<ruby>九<rt>きゅう</rt>人<rt>にん</rt></ruby>",
+   "kana": "きゅうにん",
+   "romaji": "kyuunin",
+   "meaning": "九個人。偶爾會聽到 くにん，先學 きゅうにん 就好",
+   "kind": "word",
+   "form": "phrase",
+   "lessons": [
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
+    }
+   ],
+   "tags": [
+    "數字",
+    "家族・人"
+   ]
+  },
+  {
+   "text": "二つ",
+   "ja": "<ruby>二<rt>ふた</rt></ruby>つ",
+   "kana": "ふたつ",
+   "romaji": "futatsu",
+   "meaning": "兩個。一路數下去是 ひとつ・ふたつ・みっつ・よっつ……ここのつ",
+   "kind": "word",
+   "form": "phrase",
+   "lessons": [
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
+    }
+   ],
+   "tags": [
+    "數字"
+   ]
+  },
+  {
+   "text": "二日",
+   "ja": "<ruby>二日<rt>ふつか</rt></ruby>",
+   "kana": "ふつか",
+   "romaji": "futsuka",
+   "meaning": "二號，也是兩天。日期 1 號到 10 號都是和語：ついたち・ふつか・みっか・よっか……ここのか・とおか",
+   "kind": "word",
+   "form": "phrase",
+   "lessons": [
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
+    }
+   ],
+   "tags": [
+    "時間・日期",
+    "數字"
+   ]
+  },
+  {
+   "text": "二十日",
+   "ja": "<ruby>二十日<rt>はつか</rt></ruby>",
+   "kana": "はつか",
+   "romaji": "hatsuka",
+   "meaning": "二十號、二十天。整組的特別唸法，拆不開",
+   "kind": "word",
+   "form": "phrase",
+   "lessons": [
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
+    }
+   ],
+   "tags": [
+    "時間・日期",
+    "數字"
+   ]
+  },
+  {
+   "text": "二十歳",
+   "ja": "<ruby>二十歳<rt>はたち</rt></ruby>",
+   "kana": "はたち",
+   "romaji": "hatachi",
+   "meaning": "二十歲。其他年紀都是 〜さい，只有二十歲是 はたち",
+   "kind": "word",
+   "form": "phrase",
+   "lessons": [
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
+    }
+   ],
+   "tags": [
+    "數字"
+   ]
+  },
   {
    "text": "刺身が好きです。",
    "ja": "<ruby>刺身<rt>さしみ</rt></ruby>が　<ruby>好<rt>す</rt></ruby>きです。",
@@ -25814,6 +26152,11 @@
      "date": "2026-07-29",
      "href": "lessons/2026-07-29-hirugohan-chazuke.html",
      "title": "口語練習"
+    },
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
     }
    ],
    "tags": [

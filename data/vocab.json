@@ -2,7 +2,7 @@
  "generated": "2026-12-16",
  "words": [
   {
-   "text": "四時",
+   "text": "よじ",
    "ja": "<ruby>四<rt>よ</rt>時<rt>じ</rt></ruby>",
    "kana": "よじ",
    "romaji": "yoji",
@@ -22,7 +22,7 @@
    ]
   },
   {
-   "text": "四時間",
+   "text": "よじかん",
    "ja": "<ruby>四<rt>よ</rt>時<rt>じ</rt>間<rt>かん</rt></ruby>",
    "kana": "よじかん",
    "romaji": "yojikan",
@@ -42,7 +42,7 @@
    ]
   },
   {
-   "text": "四人",
+   "text": "よにん",
    "ja": "<ruby>四<rt>よ</rt>人<rt>にん</rt></ruby>",
    "kana": "よにん",
    "romaji": "yonin",
@@ -62,7 +62,7 @@
    ]
   },
   {
-   "text": "四年",
+   "text": "よねん",
    "ja": "<ruby>四<rt>よ</rt>年<rt>ねん</rt></ruby>",
    "kana": "よねん",
    "romaji": "yonen",
@@ -82,7 +82,7 @@
    ]
   },
   {
-   "text": "四円",
+   "text": "よえん",
    "ja": "<ruby>四<rt>よ</rt>円<rt>えん</rt></ruby>",
    "kana": "よえん",
    "romaji": "yoen",
@@ -101,7 +101,7 @@
    ]
   },
   {
-   "text": "四月",
+   "text": "しがつ",
    "ja": "<ruby>四<rt>し</rt>月<rt>がつ</rt></ruby>",
    "kana": "しがつ",
    "romaji": "shigatsu",
@@ -121,7 +121,7 @@
    ]
   },
   {
-   "text": "四分",
+   "text": "よんぷん",
    "ja": "<ruby>四<rt>よん</rt>分<rt>ぷん</rt></ruby>",
    "kana": "よんぷん",
    "romaji": "yonpun",
@@ -141,7 +141,7 @@
    ]
   },
   {
-   "text": "四時に四人で行きます",
+   "text": "よじに よにんで いきます",
    "ja": "<ruby>四<rt>よ</rt>時<rt>じ</rt></ruby>に <ruby>四<rt>よ</rt>人<rt>にん</rt></ruby>で <ruby>行<rt>い</rt></ruby>きます",
    "kana": "よじに よにんで いきます",
    "romaji": "yoji ni yonin de ikimasu",
@@ -162,7 +162,7 @@
    ]
   },
   {
-   "text": "九時",
+   "text": "くじ",
    "ja": "<ruby>九<rt>く</rt>時<rt>じ</rt></ruby>",
    "kana": "くじ",
    "romaji": "kuji",
@@ -182,7 +182,7 @@
    ]
   },
   {
-   "text": "九時間",
+   "text": "くじかん",
    "ja": "<ruby>九<rt>く</rt>時<rt>じ</rt>間<rt>かん</rt></ruby>",
    "kana": "くじかん",
    "romaji": "kujikan",
@@ -202,7 +202,7 @@
    ]
   },
   {
-   "text": "九月",
+   "text": "くがつ",
    "ja": "<ruby>九<rt>く</rt>月<rt>がつ</rt></ruby>",
    "kana": "くがつ",
    "romaji": "kugatsu",
@@ -222,27 +222,7 @@
    ]
   },
   {
-   "text": "十九日",
-   "ja": "<ruby>十<rt>じゅう</rt>九<rt>く</rt>日<rt>にち</rt></ruby>",
-   "kana": "じゅうくにち",
-   "romaji": "juukunichi",
-   "meaning": "十九號。二十九日（にじゅうくにち）也一樣，見 日にち",
-   "kind": "word",
-   "form": "phrase",
-   "lessons": [
-    {
-     "date": "2026-12-16",
-     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
-     "title": "二・四・九 什麼時候換唸法"
-    }
-   ],
-   "tags": [
-    "時間・日期",
-    "數字"
-   ]
-  },
-  {
-   "text": "九人",
+   "text": "きゅうにん",
    "ja": "<ruby>九<rt>きゅう</rt>人<rt>にん</rt></ruby>",
    "kana": "きゅうにん",
    "romaji": "kyuunin",
@@ -262,11 +242,11 @@
    ]
   },
   {
-   "text": "二つ",
-   "ja": "<ruby>二<rt>ふた</rt></ruby>つ",
-   "kana": "ふたつ",
-   "romaji": "futatsu",
-   "meaning": "兩個。一路數下去是 ひとつ・ふたつ・みっつ・よっつ……ここのつ",
+   "text": "ふたり",
+   "ja": "<ruby>二人<rt>ふたり</rt></ruby>",
+   "kana": "ふたり",
+   "romaji": "futari",
+   "meaning": "兩個人。只有 一人（ひとり）、二人 是和語，三人 以後就回到 さんにん、よにん",
    "kind": "word",
    "form": "phrase",
    "lessons": [
@@ -277,51 +257,12 @@
     }
    ],
    "tags": [
-    "數字"
+    "數字",
+    "家族・人"
    ]
   },
   {
-   "text": "二日",
-   "ja": "<ruby>二日<rt>ふつか</rt></ruby>",
-   "kana": "ふつか",
-   "romaji": "futsuka",
-   "meaning": "二號，也是兩天。日期 1 號到 10 號都是和語：ついたち・ふつか・みっか・よっか……ここのか・とおか",
-   "kind": "word",
-   "form": "phrase",
-   "lessons": [
-    {
-     "date": "2026-12-16",
-     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
-     "title": "二・四・九 什麼時候換唸法"
-    }
-   ],
-   "tags": [
-    "時間・日期",
-    "數字"
-   ]
-  },
-  {
-   "text": "二十日",
-   "ja": "<ruby>二十日<rt>はつか</rt></ruby>",
-   "kana": "はつか",
-   "romaji": "hatsuka",
-   "meaning": "二十號、二十天。整組的特別唸法，拆不開",
-   "kind": "word",
-   "form": "phrase",
-   "lessons": [
-    {
-     "date": "2026-12-16",
-     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
-     "title": "二・四・九 什麼時候換唸法"
-    }
-   ],
-   "tags": [
-    "時間・日期",
-    "數字"
-   ]
-  },
-  {
-   "text": "二十歳",
+   "text": "はたち",
    "ja": "<ruby>二十歳<rt>はたち</rt></ruby>",
    "kana": "はたち",
    "romaji": "hatachi",
@@ -24508,18 +24449,23 @@
    ]
   },
   {
-   "text": "ついたち",
-   "ja": "ついたち",
-   "kana": "ついたち",
-   "romaji": "tsuitachi",
-   "meaning": "1日",
+   "text": "じゅうくにち",
+   "ja": "<ruby>十<rt>じゅう</rt>九<rt>く</rt>日<rt>にち</rt></ruby>",
+   "kana": "じゅうくにち",
+   "romaji": "juukunichi",
+   "meaning": "十九號。二十九日（にじゅうくにち）也一樣，見 日にち",
    "kind": "word",
-   "form": "word",
+   "form": "phrase",
    "lessons": [
     {
      "date": "2026-08-05",
      "href": "lessons/2026-08-05-hinichi.html",
      "title": "日にち"
+    },
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
     }
    ],
    "tags": [
@@ -24529,10 +24475,60 @@
   },
   {
    "text": "ふつか",
-   "ja": "ふつか",
+   "ja": "<ruby>二日<rt>ふつか</rt></ruby>",
    "kana": "ふつか",
    "romaji": "futsuka",
-   "meaning": "2日",
+   "meaning": "二號，也是兩天。日期 1 號到 10 號都是和語：ついたち・ふつか・みっか・よっか……ここのか・とおか",
+   "kind": "word",
+   "form": "phrase",
+   "lessons": [
+    {
+     "date": "2026-08-05",
+     "href": "lessons/2026-08-05-hinichi.html",
+     "title": "日にち"
+    },
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
+    }
+   ],
+   "tags": [
+    "時間・日期",
+    "數字"
+   ]
+  },
+  {
+   "text": "はつか",
+   "ja": "<ruby>二十日<rt>はつか</rt></ruby>",
+   "kana": "はつか",
+   "romaji": "hatsuka",
+   "meaning": "二十號、二十天。整組的特別唸法，拆不開",
+   "kind": "word",
+   "form": "phrase",
+   "lessons": [
+    {
+     "date": "2026-08-05",
+     "href": "lessons/2026-08-05-hinichi.html",
+     "title": "日にち"
+    },
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
+    }
+   ],
+   "tags": [
+    "時間・日期",
+    "數字"
+   ]
+  },
+  {
+   "text": "ついたち",
+   "ja": "ついたち",
+   "kana": "ついたち",
+   "romaji": "tsuitachi",
+   "meaning": "1日",
    "kind": "word",
    "form": "word",
    "lessons": [
@@ -24853,46 +24849,6 @@
    "kana": "じゅうはちにち",
    "romaji": "jūhachi-nichi",
    "meaning": "18日",
-   "kind": "word",
-   "form": "word",
-   "lessons": [
-    {
-     "date": "2026-08-05",
-     "href": "lessons/2026-08-05-hinichi.html",
-     "title": "日にち"
-    }
-   ],
-   "tags": [
-    "時間・日期",
-    "數字"
-   ]
-  },
-  {
-   "text": "じゅうくにち",
-   "ja": "じゅうくにち",
-   "kana": "じゅうくにち",
-   "romaji": "jūku-nichi",
-   "meaning": "19日",
-   "kind": "word",
-   "form": "word",
-   "lessons": [
-    {
-     "date": "2026-08-05",
-     "href": "lessons/2026-08-05-hinichi.html",
-     "title": "日にち"
-    }
-   ],
-   "tags": [
-    "時間・日期",
-    "數字"
-   ]
-  },
-  {
-   "text": "はつか",
-   "ja": "はつか",
-   "kana": "はつか",
-   "romaji": "hatsuka",
-   "meaning": "20日",
    "kind": "word",
    "form": "word",
    "lessons": [
@@ -26540,11 +26496,6 @@
      "date": "2026-07-29",
      "href": "lessons/2026-07-29-hirugohan-chazuke.html",
      "title": "口語練習"
-    },
-    {
-     "date": "2026-12-16",
-     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
-     "title": "二・四・九 什麼時候換唸法"
     }
    ],
    "tags": [
@@ -36281,6 +36232,11 @@
      "date": "2026-05-04",
      "href": "lessons/2026-05-04-ha-row.html",
      "title": "日文 は行 練習"
+    },
+    {
+     "date": "2026-12-16",
+     "href": "lessons/2026-12-16-ni-yon-kyuu.html",
+     "title": "二・四・九 什麼時候換唸法"
     }
    ],
    "tags": [

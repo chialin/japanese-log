@@ -21,21 +21,11 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"毛先を揃える程度で — 剪頭髮只想修短、維持原本髮型時怎麼說","description":"剪頭髮不想換造型、只想修短一點時怎麼跟設計師說：毛先を揃える程度で、形は今のままで；再加上剪完設計師問「スタイリング剤、つけますか？」時怎麼回","image":"https://nihongo.chialin.me/images/og.png","url":"https://nihongo.chialin.me/lessons/2026-12-17-kesaki-soroeru","inLanguage":"zh-Hant","datePublished":"2026-12-17","isPartOf":{"@type":"WebSite","name":"日本語學習日誌","url":"https://nihongo.chialin.me/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"日本語學習日誌","item":"https://nihongo.chialin.me/"},{"@type":"ListItem","position":2,"name":"課程","item":"https://nihongo.chialin.me/kamoku"},{"@type":"ListItem","position":3,"name":"毛先を揃える程度で"}]}]}</script>
 <!-- seo:end -->
 <style>
-/* lessons/* 棕橘色票（不要動） */
-:root{--paper:#fdf6f0;--paper-deep:#f5e8d8;--ink:#2a1810;--ink-soft:#4a3020;--ink-mute:#8a6040;--accent:#c96830;--accent-soft:#f0b48a;--accent-pale:#fce8d8;--line:#f0d0b8;--bg-spot-1:#fdf0e5;--bg-spot-2:#f8e0c8;}
+/* 生活會話課 — 煙燻玫瑰色票（不要動） */
+:root{--paper:#f8f2f3;--paper-deep:#ede0e3;--ink:#2f2427;--ink-soft:#52404a;--ink-mute:#7b6268;--accent:#94485c;--accent-soft:#d4a6b3;--accent-pale:#efdfe4;--line:#e3cfd5;--bg-spot-1:#f6ecef;--bg-spot-2:#ecdce1;}
 
 .j-mark{display:inline-block;background:var(--accent-pale);color:var(--accent);font-weight:600;padding:0 4px;border-radius:2px;font-family:'Klee One','Shippori Mincho',serif;}
 
-/* 對話 */
-.dialog{border:1px solid var(--line);background:rgba(255,255,255,.55);border-radius:8px;padding:6px 18px 14px;margin:18px 0;}
-.dl-row{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);}
-.dl-row:last-child{border-bottom:none;}
-.dl-who{flex:0 0 62px;font-size:12px;color:var(--ink-mute);font-family:'Cormorant Garamond',serif;letter-spacing:.08em;padding-top:4px;}
-.dl-body{flex:1;}
-.dl-ja{font-family:'Klee One','Shippori Mincho',serif;font-size:17px;line-height:2.1;color:var(--ink);}
-.dl-ro{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:13px;color:var(--ink-mute);}
-.dl-cn{font-size:13.5px;color:var(--ink-soft);margin-top:2px;}
-.dl-row .play-btn{align-self:center;flex:0 0 auto;}
 
 /* Self-Quiz */
 .quiz-box{background:rgba(255,255,255,.7);border:1px solid var(--line);border-left:4px solid var(--accent);padding:16px 20px;margin-top:20px;border-radius:4px;}
@@ -80,120 +70,98 @@
   </div>
 
   <!-- ─────────────────────────────────────── -->
-  <div class="divider">一、以「不想換髮型」為主軸，先把整段對話走一遍</div>
+  <div class="divider">一、以設計師會問的話為主軸，先自己選一句回答看看</div>
 
   <p class="lead">
-    從坐上椅子到剪完離開，設計師會問好幾次問題。先把整段唸過一次，後面每一句都會拆開來講。
+    從坐上椅子到剪完離開，設計師會問好幾次問題。每一題下面列了可以回答的說法，點一句，它會變成你送出的訊息，也會唸給你聽；想試別的就按「換一句」。後面每一句都會拆開來講。
   </p>
 
-  <div class="dialog">
-    <div class="dl-row" data-text="今日はどうされますか">
-      <div class="dl-who">店員 · Staff</div>
-      <div class="dl-body">
-        <div class="dl-ja"><ruby>今日<rt>きょう</rt></ruby>はどうされますか？</div>
-        <div class="dl-ro">kyou wa dou saremasu ka?</div>
-        <div class="dl-cn">今天想怎麼剪呢？</div>
+  <div class="chat-practice">
+    <div class="cp-turn">
+      <div class="cp-scene">坐上椅子</div>
+      <div class="cp-row staff" data-text="今日はどうされますか">
+        <div class="cp-avatar" aria-hidden="true">店員</div>
+        <div class="cp-body">
+          <div class="cp-bubble"><ruby>今日<rt>きょう</rt></ruby>はどうされますか？</div>
+          <div class="cp-ro">kyou wa dou saremasu ka?</div>
+          <div class="cp-zh">今天想怎麼剪呢？</div>
+        </div>
+        <button class="play-btn" aria-label="播放">▶</button>
       </div>
-      <button class="play-btn" aria-label="播放">▶</button>
+      <div class="cp-opts">
+        <div class="cp-hint">選一句回答</div>
+        <button class="cp-opt" type="button" data-text="今日はカットだけお願いします" data-ro="kyou wa katto dake onegai shimasu." data-zh="今天只要剪髮。"><ruby>今日<rt>きょう</rt></ruby>はカットだけお<ruby>願<rt>ねが</rt></ruby>いします。</button>
+        <button class="cp-opt" type="button" data-text="けさきをそろえるていどでおねがいします" data-ro="kesaki o soroeru teido de onegai shimasu." data-zh="修齊髮尾就好。"><ruby>毛<rt>け</rt></ruby><ruby>先<rt>さき</rt></ruby>を<ruby>揃<rt>そろ</rt></ruby>える<ruby>程<rt>てい</rt></ruby><ruby>度<rt>ど</rt></ruby>でお<ruby>願<rt>ねが</rt></ruby>いします。</button>
+      </div>
     </div>
-    <div class="dl-row" data-text="今日はカットだけお願いします">
-      <div class="dl-who">客 · Guest</div>
-      <div class="dl-body">
-        <div class="dl-ja"><ruby>今日<rt>きょう</rt></ruby>はカットだけお<ruby>願<rt>ねが</rt></ruby>いします。</div>
-        <div class="dl-ro">kyou wa katto dake onegai shimasu.</div>
-        <div class="dl-cn">今天只要剪髮。</div>
+    <div class="cp-turn">
+      <div class="cp-scene">說長度</div>
+      <div class="cp-row staff" data-text="長さはどのくらい切りますか">
+        <div class="cp-avatar" aria-hidden="true">店員</div>
+        <div class="cp-body">
+          <div class="cp-bubble"><ruby>長<rt>なが</rt></ruby>さはどのくらい<ruby>切<rt>き</rt></ruby>りますか？</div>
+          <div class="cp-ro">nagasa wa dono kurai kirimasu ka?</div>
+          <div class="cp-zh">長度要剪多少？</div>
+        </div>
+        <button class="play-btn" aria-label="播放">▶</button>
       </div>
-      <button class="play-btn" aria-label="播放">▶</button>
+      <div class="cp-opts">
+        <div class="cp-hint">選一句回答</div>
+        <button class="cp-opt" type="button" data-text="さんセンチくらいです" data-ro="san-senchi kurai desu." data-zh="三公分左右。"><ruby>3<rt>さん</rt></ruby>センチくらいです。</button>
+        <button class="cp-opt" type="button" data-text="かたちはいまのままでいいです" data-ro="katachi wa ima no mama de ii desu." data-zh="髮型維持現在這樣就好。"><ruby>形<rt>かたち</rt></ruby>は<ruby>今<rt>いま</rt></ruby>のままでいいです。</button>
+        <button class="cp-opt" type="button" data-text="前髪はそのままでいいです" data-ro="maegami wa sono mama de ii desu." data-zh="瀏海不用動。"><ruby>前<rt>まえ</rt></ruby><ruby>髪<rt>がみ</rt></ruby>はそのままでいいです。</button>
+      </div>
     </div>
-    <div class="dl-row" data-text="けさきをそろえるていどでおねがいします">
-      <div class="dl-who">客 · Guest</div>
-      <div class="dl-body">
-        <div class="dl-ja"><ruby>毛<rt>け</rt>先<rt>さき</rt></ruby>を<ruby>揃<rt>そろ</rt></ruby>える<ruby>程<rt>てい</rt>度<rt>ど</rt></ruby>でお<ruby>願<rt>ねが</rt></ruby>いします。</div>
-        <div class="dl-ro">kesaki o soroeru teido de onegai shimasu.</div>
-        <div class="dl-cn">修齊髮尾就好。</div>
+    <div class="cp-turn">
+      <div class="cp-scene">洗頭的時候</div>
+      <div class="cp-row staff" data-text="かゆいところはありませんか">
+        <div class="cp-avatar" aria-hidden="true">店員</div>
+        <div class="cp-body">
+          <div class="cp-bubble">かゆいところはありませんか？</div>
+          <div class="cp-ro">kayui tokoro wa arimasen ka?</div>
+          <div class="cp-zh">有哪裡會癢嗎？</div>
+        </div>
+        <button class="play-btn" aria-label="播放">▶</button>
       </div>
-      <button class="play-btn" aria-label="播放">▶</button>
+      <div class="cp-opts">
+        <div class="cp-hint">選一句回答</div>
+        <button class="cp-opt" type="button" data-text="大丈夫です" data-ro="daijoubu desu." data-zh="沒有，不用了。"><ruby>大<rt>だい</rt></ruby><ruby>丈<rt>じょう</rt></ruby><ruby>夫<rt>ぶ</rt></ruby>です。</button>
+      </div>
     </div>
-    <div class="dl-row" data-text="長さはどのくらい切りますか">
-      <div class="dl-who">店員 · Staff</div>
-      <div class="dl-body">
-        <div class="dl-ja"><ruby>長<rt>なが</rt></ruby>さはどのくらい<ruby>切<rt>き</rt></ruby>りますか？</div>
-        <div class="dl-ro">nagasa wa dono kurai kirimasu ka?</div>
-        <div class="dl-cn">長度要剪多少？</div>
+    <div class="cp-turn">
+      <div class="cp-scene">剪完照鏡子</div>
+      <div class="cp-row staff" data-text="こんな感じでいかがですか">
+        <div class="cp-avatar" aria-hidden="true">店員</div>
+        <div class="cp-body">
+          <div class="cp-bubble">こんな<ruby>感<rt>かん</rt></ruby>じでいかがですか？</div>
+          <div class="cp-ro">konna kanji de ikaga desu ka?</div>
+          <div class="cp-zh">這樣可以嗎？</div>
+        </div>
+        <button class="play-btn" aria-label="播放">▶</button>
       </div>
-      <button class="play-btn" aria-label="播放">▶</button>
+      <div class="cp-opts">
+        <div class="cp-hint">選一句回答</div>
+        <button class="cp-opt" type="button" data-text="いい感じです。ありがとうございます" data-ro="ii kanji desu. arigatou gozaimasu." data-zh="很好，謝謝。">いい<ruby>感<rt>かん</rt></ruby>じです。ありがとうございます。</button>
+        <button class="cp-opt" type="button" data-text="もう少し短くしてください" data-ro="mou sukoshi mijikaku shite kudasai." data-zh="再短一點。">もう<ruby>少<rt>すこ</rt></ruby>し<ruby>短<rt>みじか</rt></ruby>くしてください。</button>
+      </div>
     </div>
-    <div class="dl-row" data-text="さんセンチくらいです。かたちはいまのままでいいです">
-      <div class="dl-who">客 · Guest</div>
-      <div class="dl-body">
-        <div class="dl-ja"><ruby>3<rt>さん</rt></ruby>センチくらいです。<ruby>形<rt>かたち</rt></ruby>は<ruby>今<rt>いま</rt></ruby>のままでいいです。</div>
-        <div class="dl-ro">san-senchi kurai desu. katachi wa ima no mama de ii desu.</div>
-        <div class="dl-cn">三公分左右。髮型維持現在這樣就好。</div>
+    <div class="cp-turn">
+      <div class="cp-scene">最後</div>
+      <div class="cp-row staff" data-text="スタイリングざい、つけますか">
+        <div class="cp-avatar" aria-hidden="true">店員</div>
+        <div class="cp-body">
+          <div class="cp-bubble">スタイリング<ruby>剤<rt>ざい</rt></ruby>、つけますか？</div>
+          <div class="cp-ro">sutairingu-zai, tsukemasu ka?</div>
+          <div class="cp-zh">要上造型品嗎？</div>
+        </div>
+        <button class="play-btn" aria-label="播放">▶</button>
       </div>
-      <button class="play-btn" aria-label="播放">▶</button>
-    </div>
-    <div class="dl-row" data-text="かしこまりました">
-      <div class="dl-who">店員 · Staff</div>
-      <div class="dl-body">
-        <div class="dl-ja"><ruby>畏<rt>かしこ</rt></ruby>まりました。</div>
-        <div class="dl-ro">kashikomarimashita.</div>
-        <div class="dl-cn">好的。</div>
+      <div class="cp-opts">
+        <div class="cp-hint">選一句回答</div>
+        <button class="cp-opt" type="button" data-text="大丈夫です" data-ro="daijoubu desu." data-zh="不用了，謝謝。"><ruby>大<rt>だい</rt></ruby><ruby>丈<rt>じょう</rt></ruby><ruby>夫<rt>ぶ</rt></ruby>です。</button>
+        <button class="cp-opt" type="button" data-text="オイルだけお願いします" data-ro="oiru dake onegai shimasu." data-zh="只要護髮油。">オイルだけお<ruby>願<rt>ねが</rt></ruby>いします。</button>
+        <button class="cp-opt" type="button" data-text="いいです" data-ro="ii desu." data-zh="好，或是不用（聽的人分不出來）" data-note="小心：いいです 可以是「好，要」，也可以是「不用了」，設計師會猜不出你的意思。不要就說 大丈夫です，要就說 お願いします。第六段會再講一次。">いいです。</button>
       </div>
-      <button class="play-btn" aria-label="播放">▶</button>
-    </div>
-    <div class="dl-row" data-text="かゆいところはありませんか">
-      <div class="dl-who">店員 · Staff</div>
-      <div class="dl-body">
-        <div class="dl-ja">かゆいところはありませんか？</div>
-        <div class="dl-ro">kayui tokoro wa arimasen ka?</div>
-        <div class="dl-cn">有哪裡會癢嗎？（洗頭的時候）</div>
-      </div>
-      <button class="play-btn" aria-label="播放">▶</button>
-    </div>
-    <div class="dl-row" data-text="大丈夫です">
-      <div class="dl-who">客 · Guest</div>
-      <div class="dl-body">
-        <div class="dl-ja"><ruby>大<rt>だい</rt>丈<rt>じょう</rt>夫<rt>ぶ</rt></ruby>です。</div>
-        <div class="dl-ro">daijoubu desu.</div>
-        <div class="dl-cn">沒有，不用了。</div>
-      </div>
-      <button class="play-btn" aria-label="播放">▶</button>
-    </div>
-    <div class="dl-row" data-text="こんな感じでいかがですか">
-      <div class="dl-who">店員 · Staff</div>
-      <div class="dl-body">
-        <div class="dl-ja">こんな<ruby>感<rt>かん</rt></ruby>じでいかがですか？</div>
-        <div class="dl-ro">konna kanji de ikaga desu ka?</div>
-        <div class="dl-cn">這樣可以嗎？（拿鏡子給你看後面）</div>
-      </div>
-      <button class="play-btn" aria-label="播放">▶</button>
-    </div>
-    <div class="dl-row" data-text="いい感じです。ありがとうございます">
-      <div class="dl-who">客 · Guest</div>
-      <div class="dl-body">
-        <div class="dl-ja">いい<ruby>感<rt>かん</rt></ruby>じです。ありがとうございます。</div>
-        <div class="dl-ro">ii kanji desu. arigatou gozaimasu.</div>
-        <div class="dl-cn">很好，謝謝。</div>
-      </div>
-      <button class="play-btn" aria-label="播放">▶</button>
-    </div>
-    <div class="dl-row" data-text="スタイリングざい、つけますか">
-      <div class="dl-who">店員 · Staff</div>
-      <div class="dl-body">
-        <div class="dl-ja">スタイリング<ruby>剤<rt>ざい</rt></ruby>、つけますか？</div>
-        <div class="dl-ro">sutairingu-zai, tsukemasu ka?</div>
-        <div class="dl-cn">要上造型品嗎？</div>
-      </div>
-      <button class="play-btn" aria-label="播放">▶</button>
-    </div>
-    <div class="dl-row" data-text="何もつけなくて大丈夫です">
-      <div class="dl-who">客 · Guest</div>
-      <div class="dl-body">
-        <div class="dl-ja"><ruby>何<rt>なに</rt></ruby>もつけなくて<ruby>大<rt>だい</rt>丈<rt>じょう</rt>夫<rt>ぶ</rt></ruby>です。</div>
-        <div class="dl-ro">nani mo tsukenakute daijoubu desu.</div>
-        <div class="dl-cn">什麼都不用擦，沒關係。</div>
-      </div>
-      <button class="play-btn" aria-label="播放">▶</button>
     </div>
   </div>
 
@@ -693,6 +661,7 @@
 </div>
 
 <script src="../js/tts.js"></script>
+<script src="../js/chat-practice.js"></script>
 <script>
   const rateSlider = document.getElementById('rate');
   const rateValue = document.getElementById('rateValue');
@@ -704,7 +673,7 @@
     return JTalk.speak(text, button, { rate: parseFloat(rateSlider.value) });
   }
 
-  document.querySelectorAll('.word-item[data-text], .dl-row[data-text]').forEach(item => {
+  document.querySelectorAll('.word-item[data-text]').forEach(item => {
     const button = item.querySelector('.play-btn');
     const text = item.dataset.text;
     const handler = (e) => { e.stopPropagation(); speak(text, button); };

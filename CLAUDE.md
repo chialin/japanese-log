@@ -313,6 +313,7 @@ Speed slider: `0.5x` to `1.2x`, default **`0.8x`** (slightly slower for learning
 | `readings/*`（閱讀筆記） | 深紅 / 暗朱 | `#f4ece0` | `#8b3a3a` |
 | `grammar.html` ＋ 它收錄的文法課 | 青碧 / 松葉綠 | `#f2f7f0` | `#3f7a52` |
 | `vocab.html`（単語帳） | 小豆／海老茶 | `#fbf3f1` | `#96504b` |
+| 生活會話課（`lessons/*` 裡講真實生活情境的課） | 煙燻玫瑰 | `#f8f2f3` | `#94485c` |
 
 > **文法課用青碧色票**（2026-08-11 起）——`grammar.html` 文法書，以及它收錄的每一篇
 > `lessons/*` 文法課，都換成青碧，進頁面一眼就知道「這篇在講規則」。
@@ -374,6 +375,45 @@ tip／note／alert／warning／section-title／quiz-title／看解答 `<summary>
 
 - 新的 icon 也要自製 SVG，先做比較頁給 Scarlett 選樣式再套用，不要直接放 emoji。
 - 小標前面的主題小圖（🍽️、🚃 這類）還是 emoji，之後要換再另外設計。
+
+#### 生活會話課：煙燻玫瑰色票＋選回答練習 `.chat-practice`（2026-12-17 起）
+
+**生活中發生的事**（剪頭髮、看醫生、跟店員來回對話這類，有一段真實對話可以練的課）用這一套，
+是她從三種粉紅 × 三種樣板的比較稿挑的（C 選回答練習 × 煙燻玫瑰）。第一篇是
+[kesaki-soroeru](lessons/2026-12-17-kesaki-soroeru.html)。
+
+- **色票**：頁面 `:root` 用煙燻玫瑰那組（註解寫「生活會話課 — 煙燻玫瑰色票」），整組從 kesaki-soroeru 複製：
+  `--paper:#f8f2f3;--paper-deep:#ede0e3;--ink:#2f2427;--ink-soft:#52404a;--ink-mute:#7b6268;--accent:#94485c;--accent-soft:#d4a6b3;--accent-pale:#efdfe4;--line:#e3cfd5;--bg-spot-1:#f6ecef;--bg-spot-2:#ecdce1;`
+- **log 卡片**：`index.html`、`kamoku.html`、`tenin.html` 的 `<a>` 都掛 `class="lesson-link seikatsu"`，左邊框才會是玫瑰色
+  （`index.html` 的 `:root` 有 `--seikatsu-accent`，其他頁 shared.css 直接 fallback 到 `#94485c`）。
+- **對話用 `.chat-practice`**（CSS 在 shared.css 最後面，JS 是 `js/chat-practice.js`，頁尾在 `tts.js` 後面載入）：
+  店員說的話是左邊白泡泡，下面列回答選項；點選項就換成右邊自己的泡泡並唸出來，可以按「換一句」重選。
+  選項帶 `data-note` 時，選了會跳出提醒，用來放「這樣回會被誤會」的說法（例：いいです）。
+
+```html
+<div class="chat-practice">
+  <div class="cp-turn">
+    <div class="cp-scene">洗頭的時候</div>
+    <div class="cp-row staff" data-text="かゆいところはありませんか">
+      <div class="cp-avatar" aria-hidden="true">店員</div>
+      <div class="cp-body">
+        <div class="cp-bubble">かゆいところはありませんか？</div>
+        <div class="cp-ro">kayui tokoro wa arimasen ka?</div>
+        <div class="cp-zh">有哪裡會癢嗎？</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+    <div class="cp-opts">
+      <div class="cp-hint">選一句回答</div>
+      <button class="cp-opt" type="button" data-text="大丈夫です" data-ro="daijoubu desu." data-zh="沒有，不用了。"><ruby>大<rt>だい</rt>…</ruby>です。</button>
+    </div>
+  </div>
+</div>
+```
+
+- 對話放在第一段（「一、以〇〇為主軸，先自己選一句回答看看」），後面幾段照舊用單字卡拆開講，單字卡才會進単語帳和複習題庫
+  （`.chat-practice` 裡的句子**不會**被 `build-vocab.mjs` 收），所以重要的句子在後面要有一張 `.word-item`。
+- 文法課、單字課、一般主題課維持原本的色票，不要套這一套。
 
 #### 高低アクセント `.acc`（2026-08-11 收進 shared.css）
 

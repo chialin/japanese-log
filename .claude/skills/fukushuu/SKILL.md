@@ -1,6 +1,6 @@
 ---
 name: fukushuu
-description: 複習課程的單字與瞬間作文（Leitner 間隔複習＋連續天數），以及把 Native Camp 會話課後的聊天紀錄整理進題庫。當 Scarlett 說「複習」「複習 単語」「複習 作文」「考我」「整理會話」、貼上 Native Camp 聊天室紀錄，或新增完課程頁後她答應要複習時使用。
+description: 複習課程的單字與瞬間作文（Leitner 間隔複習＋連續天數），以及把 Native Camp 會話課後的聊天紀錄、「街の日本語」街拍收藏的句子整理進題庫。當 Scarlett 說「複習」「複習 単語」「複習 作文」「考我」「整理會話」「整理街拍」、貼上 Native Camp 聊天室紀錄，或新增完課程頁後她答應要複習時使用。
 ---
 
 # 複習（fukushuu）
@@ -123,6 +123,32 @@ AskUserQuestion 一張卡只放一題——放兩題會互相洩題。
    音檔放在私人 repo，不要放進公開的 `audio/`。
 6. **commit**：`git -C local add kaiwa && git -C local commit -m "kaiwa: <日期> <話題>" && git -C local push`。
 7. 問她要不要現在練：要的話跑 `session --lesson <上課日期> --only-lesson`，新題會優先出這次的句子。
+
+## 5b. 整理街拍（「街の日本語」收藏的句子，2026-12-17 起）
+
+她在日本街上用 iPhone 的「街の日本語」（Claude artifact，原始碼在 `~/Documents/3-resources/programming/shadowing-nihongo`）
+拍招牌、菜單，按 ☆ 收藏想學的句子。她說「整理街拍」就照這個做，把收藏檢查過再收進題庫。
+**一定要先檢查**：Claude 看照片時偶爾會標錯讀音，錯的進了題庫會被反覆背錯。
+
+1. **先同步**：照第 0 步把 `local/` pull 到最新。
+2. **讀收藏**：用 artifacts 的 `db_query`（slug `021c1876-0bf6-4b66-a497-87ed32b00979`）讀 collection `snaps`，
+   取 `done` 不是 true 的。每筆有 `ja, kana, romaji, zh, note, what, at`（`at` 是毫秒時間戳，拍攝日期用日本時間換算）。
+   沒有新的就跟她說「沒有要整理的收藏」，結束。
+3. **檢查**：逐句看讀音（平假名）、羅馬拼音（助詞分開、長音 ā ō）、台灣中文翻譯；重音不檢查。
+   有疑問的讀音查辭典，不要憑印象。照全站規則看台語線索（唸起來像才寫）和外來語來源，有的話寫進 note。
+   列成表給她：每句附「漢字（假名）」、羅馬拼音、中文，改過的地方標出來，問哪幾句要留。
+4. **寫檔**：照拍攝日期和 `what` 分組，寫 `local/kaiwa/<YYYY-MM-DD>-machi-<英數 slug>.json`：
+   ```json
+   { "date": "2026-12-20", "source": "machi", "topic": "拉麵店菜單",
+     "items": [ { "text": "大盛り無料", "kana": "おおもりむりょう", "romaji": "ōmori muryō", "meaning": "大碗免費", "note": "（選填）" } ] }
+   ```
+   `"source": "machi"` 一定要有，複習 app 才會把出處標成「街拍：拉麵店菜單」。
+   招牌上的字常沒有句號，沒句號的會進單字題，這是正常的；同一天同一個地方的加進同一個檔案。
+5. **產生音檔**：`node scripts/generate-audio.mjs --from-json local/kaiwa --out local/kaiwa/audio`（Azure Mayu，會跳 1Password 授權）。
+6. **標成已整理**：用 `db_write` 把這次收進題庫的那幾筆 `snaps/<id>` 加上 `done: true`（其他欄位照舊，整筆寫回）。
+   她決定不留的也標 done，免得下次又出現。
+7. **commit**：`git -C local add kaiwa && git -C local commit -m "machi: <日期> <地點>" && git -C local push`。
+8. 問她要不要現在練：要的話跑 `session --lesson <拍攝日期> --only-lesson`。
 
 ## 6. Mac app（2026-12-08 起）
 

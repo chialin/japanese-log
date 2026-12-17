@@ -256,6 +256,15 @@ canonical 會指回 `xxx.html` 且不進 sitemap。
 - 換聲音：`--voice <Azure 聲音名>` 生成、`upload-audio.mjs --prefix <新資料夾>` 上傳、`js/tts.js` 的 `AUDIO_BASE` 換資料夾。
 - 舊的 VOICEVOX 還能用：`--engine voicevox`（短字補「。」與讀音比對只在 VOICEVOX 做）。
 
+**雲端 session（手機上的 Claude Code）做不出音檔**（2026-12-17 評估後決定不另外打通）：
+container 裡有 Node 和 ffmpeg，但拿不到 1Password 的 Azure 金鑰、連不到 Azure，也沒有 `wrangler login`，
+所以上面 2～3 步只能在 Mac 上跑。手機上做課的流程：
+1. 照常寫課程頁、跑 `build-all.sh`、commit，**只 push 到 `claude/...` 工作分支，不要合併進 `main`**
+   （合併了網站就會上線沒有音檔的頁面，新句子會退回機器音）。
+2. 做完時**主動提醒 Scarlett**：「這課的音檔還沒做，回 Mac 切到 `<分支名>`，跑
+   `node scripts/generate-audio.mjs` ＋ `node scripts/upload-audio.mjs`，聽過再合併進 `main`。」把分支名寫出來。
+3. `build-og.mjs` 在雲端找不到 Chrome 會警告並跳過，新增單字記憶法頁的字時，預覽圖也要回 Mac 再跑一次 `build-all.sh` 補上。
+
 **單音不發音：** 單一假名（`data-text` 只有 1 個 kana）一律不生 mp3、也不綁 click→speak，
 kana 卡片純視覺對照。只有單字／句子（含外來語）才有發音。
 

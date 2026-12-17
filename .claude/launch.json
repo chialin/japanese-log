@@ -4,7 +4,9 @@
     {
       "name": "npx-serve",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["serve"],
+      "runtimeArgs": [
+        "serve"
+      ],
       "port": 3000,
       "autoPort": true
     }

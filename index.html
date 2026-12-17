@@ -73,8 +73,28 @@
   .cal-sheet-years .cal-chip{padding:4px 12px;}
   .cal-chip.on{background:var(--accent);border-color:var(--accent);color:#fff;}
   .cal-chip:disabled{color:#d8c4b4;border-style:dashed;background:transparent;cursor:default;}
-  .cal-month{background:rgba(255,255,255,.55);border:1px solid var(--line);padding:16px 24px;}.cal-month-title{text-align:center;font-size:14px;letter-spacing:.25em;color:var(--ink-mute);text-transform:uppercase;margin-bottom:12px;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;}.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;}.cal-dow{text-align:center;font-size:14px;letter-spacing:.08em;color:var(--ink-mute);text-transform:uppercase;padding-bottom:5px;font-family:'Cormorant Garamond',serif;}.cal-day{height:40px;display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--ink);font-family:'Cormorant Garamond',serif;}.cal-day.has-lesson{background:var(--accent-pale);color:var(--accent);font-weight:700;cursor:pointer;transition:background .15s;}.cal-day.has-lesson:hover{background:var(--accent);color:white;}.cal-day.has-lesson.active{background:var(--accent);color:white;}/* ── Calendar popup ── */
-  .cal-popup{display:none;background:rgba(255,255,255,.8);border:1px solid var(--line);border-left:3px solid var(--accent);padding:14px 18px;margin:0 48px 32px;}.cal-popup.visible{display:block;}.cal-popup-date{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:14px;letter-spacing:.15em;color:var(--ink-mute);text-transform:uppercase;margin-bottom:10px;}.cal-popup-item{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);font-size:14px;transition:color .1s;}.cal-popup-item:last-child{border-bottom:none;}.cal-popup-item:hover{color:var(--accent);}.cal-popup-arrow{margin-left:auto;color:var(--ink-mute);font-size:14px;}/* ── Lesson list ── */
+  .cal-month{background:rgba(255,255,255,.55);border:1px solid var(--line);padding:16px 24px;}.cal-month-title{text-align:center;font-size:14px;letter-spacing:.25em;color:var(--ink-mute);text-transform:uppercase;margin-bottom:12px;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;}.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;}.cal-dow{text-align:center;font-size:14px;letter-spacing:.08em;color:var(--ink-mute);text-transform:uppercase;padding-bottom:5px;font-family:'Cormorant Garamond',serif;}.cal-day{height:40px;display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--ink);font-family:'Cormorant Garamond',serif;}.cal-day.has-lesson{--day-accent:var(--accent);--day-pale:var(--accent-pale);background:var(--day-pale);color:var(--day-accent);font-weight:700;cursor:pointer;transition:background .15s;}.cal-day.has-lesson:hover{background:var(--day-accent);color:white;}.cal-day.has-lesson.active{background:var(--day-accent);color:white;}/* 日曆格子與下方卡片跟著課程類型換色，跟 Log 卡片左邊框一致 */.cal-day.t-grammar,.cal-popup.t-grammar{--day-accent:var(--grammar-accent);--day-pale:#e0efe4;--day-line:#cfe1d4;}.cal-day.t-seikatsu,.cal-popup.t-seikatsu{--day-accent:var(--seikatsu-accent);--day-pale:#efdfe4;--day-line:#e3cfd5;}/* ── Calendar popup ── */
+  .cal-popup{--day-accent:var(--accent);--day-line:var(--line);display:none;background:rgba(255,255,255,.8);border:1px solid var(--day-accent);border-left:3px solid var(--day-accent);padding:14px 18px;margin:0 48px 32px;}.cal-popup.visible{display:block;}.cal-popup-date{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:14px;letter-spacing:.15em;color:var(--ink-mute);text-transform:uppercase;margin-bottom:10px;}.cal-popup-item{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);font-size:14px;transition:color .1s;}.cal-popup-item:last-child{border-bottom:none;}.cal-popup-item{border-bottom-color:var(--day-line);}.cal-popup-item:hover{color:var(--day-accent);}.cal-popup-arrow{margin-left:auto;color:var(--ink-mute);font-size:14px;}/* ── Lesson list ── */
+  /* Log 卡片平常就是整圈類型色（跟日曆下面那張卡片一致），不用等 hover */
+  #lesson-list .lesson-link{border-color:var(--accent);}
+  #lesson-list .lesson-link.grammar{border-color:var(--grammar-accent);}
+  #lesson-list .lesson-link.seikatsu{border-color:var(--seikatsu-accent);}
+  /* 圓角（2026-12-17 從比較稿挑的 B）：大圓角，左邊粗線收進框裡變成一條圓頭短色條；
+     日曆有課的日子是圓點（比較稿 C 的日曆） */
+  #lesson-list .lesson-link{position:relative;border-radius:16px;border-left-width:1px;padding-left:30px;}
+  #lesson-list .lesson-link::before,.cal-popup::before{content:"";position:absolute;left:12px;top:14px;bottom:14px;width:4px;border-radius:2px;background:var(--accent);}
+  #lesson-list .lesson-link.grammar::before{background:var(--grammar-accent);}
+  #lesson-list .lesson-link.seikatsu::before{background:var(--seikatsu-accent);}
+  .cal-popup{position:relative;border-radius:16px;border-left-width:1px !important;padding-left:30px !important;}
+  .cal-popup::before{background:var(--day-accent);}
+  .cal-month{border-radius:16px;}
+  .dl-link{border-radius:16px;}
+  /* 右上角的類型小標（比較稿 C），用 ::after 依 class 換字，不必每張卡手寫 */
+  #lesson-list .lesson-link::after{content:"課程";position:absolute;top:12px;right:16px;font-family:'Noto Serif TC',serif;font-size:12px;line-height:1.6;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:0 10px;background:#fff;}
+  #lesson-list .lesson-link.grammar::after{content:"文法";color:var(--grammar-accent);border-color:var(--grammar-accent);}
+  #lesson-list .lesson-link.seikatsu::after{content:"生活會話";color:var(--seikatsu-accent);border-color:var(--seikatsu-accent);}
+  #lesson-list .lesson-meta{padding-right:84px;}
+  .cal-day.has-lesson{border-radius:50%;width:min(40px,100%);height:auto;aspect-ratio:1;margin:0 auto;}
   @media(max-width:600px){.container{padding:32px 18px 64px;}.hero h1{font-size:36px;}
     /* 手機：藏起左邊清單，改用日曆上方的標題按鈕打開年份／月份選單 */
     .cal-wrap{grid-template-columns:1fr;padding:0;}
@@ -1709,7 +1729,9 @@
     const d = link.dataset.date;
     if (!byDate[d]) byDate[d] = [];
     const title = link.querySelector('.lesson-title').childNodes[0].textContent.trim();
-    byDate[d].push({ title, href: link.getAttribute('href') });
+    const type = link.classList.contains('seikatsu') ? 'seikatsu'
+               : link.classList.contains('grammar') ? 'grammar' : '';
+    byDate[d].push({ title, href: link.getAttribute('href'), type });
   });
 
   /* ── Calendar renderer ── */
@@ -1753,6 +1775,9 @@
       cell.textContent = d;
       if (byDate[dateKey]) {
         cell.classList.add('has-lesson');
+        // 同一天有多篇時，照清單最上面（最新）那篇的類型上色
+        const t = byDate[dateKey][0].type;
+        if (t) cell.classList.add('t-' + t);
         cell.title = byDate[dateKey].map(l => l.title).join(' / ');
         cell.addEventListener('click', () => showPopup(dateKey, cell));
       }
@@ -1786,6 +1811,8 @@
       a.innerHTML = `<span>${lesson.title}</span><span class="cal-popup-arrow">→</span>`;
       itemsEl.appendChild(a);
     });
+    popup.classList.remove('t-grammar', 't-seikatsu');
+    if (byDate[dateKey][0].type) popup.classList.add('t-' + byDate[dateKey][0].type);
     popup.classList.add('visible');
   }
 

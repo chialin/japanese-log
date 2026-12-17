@@ -1,6 +1,591 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "words": [
+  {
+   "text": "けさき",
+   "ja": "<ruby>毛<rt>け</rt>先<rt>さき</rt></ruby>",
+   "kana": "けさき",
+   "romaji": "kesaki",
+   "meaning": "髮尾。毛（け，毛髮）＋ 先（さき，尖端），就是頭髮的最末端",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "身體・健康"
+   ]
+  },
+  {
+   "text": "そろえる",
+   "ja": "<ruby>揃<rt>そろ</rt></ruby>える",
+   "kana": "そろえる",
+   "romaji": "soroeru",
+   "meaning": "弄整齊、對齊。鞋子排好、文件疊整齊也用這個字。ます形是 揃えます",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "動詞"
+   ]
+  },
+  {
+   "text": "ていど",
+   "ja": "<ruby>程<rt>てい</rt>度<rt>ど</rt></ruby>",
+   "kana": "ていど",
+   "romaji": "teido",
+   "meaning": "程度。接在動詞後面變成「大概做到〜的程度」，意思接近「〜就好」",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "けさきをそろえるていどでおねがいします",
+   "ja": "<ruby>毛<rt>け</rt>先<rt>さき</rt></ruby>を<ruby>揃<rt>そろ</rt></ruby>える<ruby>程<rt>てい</rt>度<rt>ど</rt></ruby>でお<ruby>願<rt>ねが</rt></ruby>いします",
+   "kana": "けさきをそろえるていどでおねがいします",
+   "romaji": "kesaki o soroeru teido de onegai shimasu",
+   "meaning": "修齊髮尾就好。這是本篇最重要的一句，設計師聽到就知道你只要修，不會大改",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "身體・健康",
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "今日はカットだけお願いします",
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>はカットだけお<ruby>願<rt>ねが</rt></ruby>いします",
+   "kana": "きょうはカットだけおねがいします",
+   "romaji": "kyou wa katto dake onegai shimasu",
+   "meaning": "今天只要剪髮。だけ＝只有，表示不染、不燙",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "身體・健康",
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "少しだけ短くしてください",
+   "ja": "<ruby>少<rt>すこ</rt></ruby>しだけ<ruby>短<rt>みじか</rt></ruby>くしてください",
+   "kana": "すこしだけみじかくしてください",
+   "romaji": "sukoshi dake mijikaku shite kudasai",
+   "meaning": "只要短一點點。短くします 是 8/29 的 〜くします，前面加 少しだけ 把份量壓小",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "身體・健康",
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "さんセンチくらいきってください",
+   "ja": "<ruby>3<rt>さん</rt></ruby>センチくらい<ruby>切<rt>き</rt></ruby>ってください",
+   "kana": "さんセンチくらいきってください",
+   "romaji": "san-senchi kurai kitte kudasai",
+   "meaning": "請剪三公分左右。說不出數字時，用手指比出長度說 このくらい（大概這樣）也可以",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "身體・健康",
+    "數字"
+   ]
+  },
+  {
+   "text": "かたち",
+   "ja": "<ruby>形<rt>かたち</rt></ruby>",
+   "kana": "かたち",
+   "romaji": "katachi",
+   "meaning": "形狀、樣子。在美容院講的是整體的髮型輪廓",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "生活雜貨"
+   ]
+  },
+  {
+   "text": "まま",
+   "ja": "まま",
+   "kana": "まま",
+   "romaji": "mama",
+   "meaning": "原樣、照舊。前面一定要接東西：今のまま、そのまま、このまま",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "かたちはいまのままでいいです",
+   "ja": "<ruby>形<rt>かたち</rt></ruby>は<ruby>今<rt>いま</rt></ruby>のままでいいです",
+   "kana": "かたちはいまのままでいいです",
+   "romaji": "katachi wa ima no mama de ii desu",
+   "meaning": "髮型維持現在這樣就好",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "身體・健康",
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "前髪はそのままでいいです",
+   "ja": "<ruby>前<rt>まえ</rt>髪<rt>がみ</rt></ruby>はそのままでいいです",
+   "kana": "まえがみはそのままでいいです",
+   "romaji": "maegami wa sono mama de ii desu",
+   "meaning": "瀏海不用動。前髪 在 8/29 那篇學過（前髪は眉まで）",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "身體・健康",
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "量はそのままでお願いします",
+   "ja": "<ruby>量<rt>りょう</rt></ruby>はそのままでお<ruby>願<rt>ねが</rt></ruby>いします",
+   "kana": "りょうはそのままでおねがいします",
+   "romaji": "ryou wa sono mama de onegai shimasu",
+   "meaning": "髮量維持原樣（不要打薄）。設計師常會問要不要把髮量打薄，不想打薄就這樣說",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "身體・健康",
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "スタイリングざい",
+   "ja": "スタイリング<ruby>剤<rt>ざい</rt></ruby>",
+   "kana": "スタイリングざい",
+   "romaji": "sutairingu-zai",
+   "meaning": "造型品（髮蠟、髮油、定型液的總稱）。剤＝劑，洗剤（洗潔劑）也是這個字",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "生活雜貨"
+   ]
+  },
+  {
+   "text": "ワックス",
+   "ja": "ワックス",
+   "kana": "ワックス",
+   "romaji": "wakkusu",
+   "meaning": "髮蠟",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "生活雜貨"
+   ]
+  },
+  {
+   "text": "オイル",
+   "ja": "オイル",
+   "kana": "オイル",
+   "romaji": "oiru",
+   "meaning": "髮油、護髮油",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "生活雜貨"
+   ]
+  },
+  {
+   "text": "スプレー",
+   "ja": "スプレー",
+   "kana": "スプレー",
+   "romaji": "supuree",
+   "meaning": "噴霧、定型液。スプレーします＝噴",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "生活雜貨"
+   ]
+  },
+  {
+   "text": "しあげ",
+   "ja": "<ruby>仕<rt>し</rt>上<rt>あ</rt></ruby>げ",
+   "kana": "しあげ",
+   "romaji": "shiage",
+   "meaning": "最後的收尾、完工。美容院講的是吹整、上造型品這個步驟",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "身體・健康"
+   ]
+  },
+  {
+   "text": "スタイリングざい、つけますか",
+   "ja": "スタイリング<ruby>剤<rt>ざい</rt></ruby>、つけますか？",
+   "kana": "スタイリングざい、つけますか？",
+   "romaji": "sutairingu-zai, tsukemasu ka?",
+   "meaning": "要上造型品嗎？最常聽到的問法",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "生活雜貨",
+    "動詞"
+   ]
+  },
+  {
+   "text": "ワックス、つけてもいいですか",
+   "ja": "ワックス、つけてもいいですか？",
+   "kana": "ワックス、つけてもいいですか？",
+   "romaji": "wakkusu, tsukete mo ii desu ka?",
+   "meaning": "可以幫你抓髮蠟嗎？〜てもいいですか 是「可以〜嗎」",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "生活雜貨",
+    "動詞"
+   ]
+  },
+  {
+   "text": "しあげになにかつけますか",
+   "ja": "<ruby>仕<rt>し</rt>上<rt>あ</rt></ruby>げに<ruby>何<rt>なに</rt></ruby>かつけますか？",
+   "kana": "しあげになにかつけますか？",
+   "romaji": "shiage ni nanika tsukemasu ka?",
+   "meaning": "最後要擦點什麼嗎？",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "生活雜貨",
+    "動詞"
+   ]
+  },
+  {
+   "text": "大丈夫です",
+   "ja": "<ruby>大<rt>だい</rt>丈<rt>じょう</rt>夫<rt>ぶ</rt></ruby>です",
+   "kana": "だいじょうぶです",
+   "romaji": "daijoubu desu",
+   "meaning": "不用了，謝謝。最簡單的婉拒",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "何もつけなくて大丈夫です",
+   "ja": "<ruby>何<rt>なに</rt></ruby>もつけなくて<ruby>大<rt>だい</rt>丈<rt>じょう</rt>夫<rt>ぶ</rt></ruby>です",
+   "kana": "なにもつけなくてだいじょうぶです",
+   "romaji": "nani mo tsukenakute daijoubu desu",
+   "meaning": "什麼都不用擦。何も 後面接否定，是「什麼都不」",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "動詞"
+   ]
+  },
+  {
+   "text": "オイルだけお願いします",
+   "ja": "オイルだけお<ruby>願<rt>ねが</rt></ruby>いします",
+   "kana": "オイルだけおねがいします",
+   "romaji": "oiru dake onegai shimasu",
+   "meaning": "只要護髮油。跟第二段的 カットだけ 是同一個 だけ",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "生活雜貨",
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "はい、お願いします",
+   "ja": "はい、お<ruby>願<rt>ねが</rt></ruby>いします",
+   "kana": "はい、おねがいします",
+   "romaji": "hai, onegai shimasu",
+   "meaning": "好，麻煩你了（要上）",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "かゆい",
+   "ja": "かゆい",
+   "kana": "かゆい",
+   "romaji": "kayui",
+   "meaning": "癢。漢字寫 痒い，平常多寫假名",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "身體・健康",
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "かんじ",
+   "ja": "<ruby>感<rt>かん</rt></ruby>じ",
+   "kana": "かんじ",
+   "romaji": "kanji",
+   "meaning": "感覺、樣子。いい感じ＝感覺不錯，こんな感じ＝像這樣",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "かゆいところはありませんか",
+   "ja": "かゆいところはありませんか？",
+   "kana": "かゆいところはありませんか？",
+   "romaji": "kayui tokoro wa arimasen ka?",
+   "meaning": "有哪裡癢嗎？洗頭時幾乎一定會被問。沒有就說 大丈夫です",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "身體・健康",
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "こんな感じでいかがですか",
+   "ja": "こんな<ruby>感<rt>かん</rt></ruby>じでいかがですか？",
+   "kana": "こんなかんじでいかがですか？",
+   "romaji": "konna kanji de ikaga desu ka?",
+   "meaning": "這樣可以嗎？剪完拿鏡子照後面時問的",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "いい感じです。ありがとうございます",
+   "ja": "いい<ruby>感<rt>かん</rt></ruby>じです。ありがとうございます",
+   "kana": "いいかんじです。ありがとうございます",
+   "romaji": "ii kanji desu. arigatou gozaimasu",
+   "meaning": "很好，謝謝",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "もう少し短くしてください",
+   "ja": "もう<ruby>少<rt>すこ</rt></ruby>し<ruby>短<rt>みじか</rt></ruby>くしてください",
+   "kana": "もうすこしみじかくしてください",
+   "romaji": "mou sukoshi mijikaku shite kudasai",
+   "meaning": "再短一點。照鏡子覺得還不夠短時說",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
+    }
+   ],
+   "tags": [
+    "身體・健康",
+    "形容詞・副詞"
+   ]
+  },
   {
    "text": "よじ",
    "ja": "<ruby>四<rt>よ</rt>時<rt>じ</rt></ruby>",
@@ -2412,6 +2997,11 @@
      "date": "2026-11-22",
      "href": "lessons/2026-11-22-fuyu-no-heya.html",
      "title": "部屋は暖かいです"
+    },
+    {
+     "date": "2026-12-17",
+     "href": "lessons/2026-12-17-kesaki-soroeru.html",
+     "title": "毛先を揃える程度で"
     }
    ],
    "tags": [

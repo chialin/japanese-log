@@ -287,6 +287,212 @@
    ]
   },
   {
+   "text": "この着物を着てみます。",
+   "ja": "この　<ruby>着<rt>き</rt>物<rt>もの</rt></ruby>を　<ruby>着<rt>き</rt></ruby>てみます。",
+   "kana": "この きものを きてみます。",
+   "romaji": "kono kimono o kite mimasu.",
+   "meaning": "我來穿穿看這件和服 — 着る → 着て（一段動詞，る 換成 て）",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-te-mimasu.html",
+     "title": "動詞て形 ＋ みます"
+    }
+   ],
+   "grammar": [
+    "2026-12-21-te-mimasu"
+   ],
+   "tags": [
+    "動詞",
+    "生活雜貨"
+   ]
+  },
+  {
+   "text": "あのワインを飲んでみます。",
+   "ja": "あの　ワインを　<ruby>飲<rt>の</rt></ruby>んでみます。",
+   "kana": "あの ワインを のんでみます。",
+   "romaji": "ano wain o nonde mimasu.",
+   "meaning": "我來喝喝看那瓶葡萄酒 — 飲む → 飲んで",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-te-mimasu.html",
+     "title": "動詞て形 ＋ みます"
+    }
+   ],
+   "grammar": [
+    "2026-12-21-te-mimasu"
+   ],
+   "tags": [
+    "動詞",
+    "食物"
+   ]
+  },
+  {
+   "text": "その本を読んでみます。",
+   "ja": "その　<ruby>本<rt>ほん</rt></ruby>を　<ruby>読<rt>よ</rt></ruby>んでみます。",
+   "kana": "その ほんを よんでみます。",
+   "romaji": "sono hon o yonde mimasu.",
+   "meaning": "我來讀讀看那本書 — 読む → 読んで",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-te-mimasu.html",
+     "title": "動詞て形 ＋ みます"
+    }
+   ],
+   "grammar": [
+    "2026-12-21-te-mimasu"
+   ],
+   "tags": [
+    "動詞"
+   ]
+  },
+  {
+   "text": "納豆を食べてみます。",
+   "ja": "<ruby>納<rt>なっ</rt>豆<rt>とう</rt></ruby>を　<ruby>食<rt>た</rt></ruby>べてみます。",
+   "kana": "なっとうを たべてみます。",
+   "romaji": "nattou o tabete mimasu.",
+   "meaning": "我來吃吃看納豆",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-te-mimasu.html",
+     "title": "動詞て形 ＋ みます"
+    }
+   ],
+   "grammar": [
+    "2026-12-21-te-mimasu"
+   ],
+   "tags": [
+    "動詞",
+    "食物"
+   ]
+  },
+  {
+   "text": "店員さんに聞いてみます。",
+   "ja": "<ruby>店<rt>てん</rt>員<rt>いん</rt></ruby>さんに　<ruby>聞<rt>き</rt></ruby>いてみます。",
+   "kana": "てんいんさんに きいてみます。",
+   "romaji": "ten'in-san ni kiite mimasu.",
+   "meaning": "我去問問看店員 — 聞く 除了「聽」，也是「問」",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-te-mimasu.html",
+     "title": "動詞て形 ＋ みます"
+    }
+   ],
+   "grammar": [
+    "2026-12-21-te-mimasu"
+   ],
+   "tags": [
+    "動詞",
+    "購物"
+   ]
+  },
+  {
+   "text": "一度、着物を着てみたいです。",
+   "ja": "<ruby>一<rt>いち</rt>度<rt>ど</rt></ruby>、<ruby>着<rt>き</rt>物<rt>もの</rt></ruby>を　<ruby>着<rt>き</rt></ruby>てみたいです。",
+   "kana": "いちど、きものを きてみたいです。",
+   "romaji": "ichido, kimono o kite mitai desu.",
+   "meaning": "想穿一次和服看看 — 還沒穿，只是想",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-te-mimasu.html",
+     "title": "動詞て形 ＋ みます"
+    }
+   ],
+   "grammar": [
+    "2026-12-21-te-mimasu"
+   ],
+   "tags": [
+    "動詞",
+    "生活雜貨"
+   ]
+  },
+  {
+   "text": "日本のワインを飲んでみたいです。",
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の　ワインを　<ruby>飲<rt>の</rt></ruby>んでみたいです。",
+   "kana": "にほんの ワインを のんでみたいです。",
+   "romaji": "nihon no wain o nonde mitai desu.",
+   "meaning": "想喝喝看日本的葡萄酒",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-te-mimasu.html",
+     "title": "動詞て形 ＋ みます"
+    }
+   ],
+   "grammar": [
+    "2026-12-21-te-mimasu"
+   ],
+   "tags": [
+    "動詞",
+    "食物"
+   ]
+  },
+  {
+   "text": "納豆を食べてみました。おいしかったです。",
+   "ja": "<ruby>納<rt>なっ</rt>豆<rt>とう</rt></ruby>を　<ruby>食<rt>た</rt></ruby>べてみました。おいしかったです。",
+   "kana": "なっとうを たべてみました。おいしかったです。",
+   "romaji": "nattou o tabete mimashita. oishikatta desu.",
+   "meaning": "吃了納豆看看，很好吃 — 試過之後接感想",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-te-mimasu.html",
+     "title": "動詞て形 ＋ みます"
+    }
+   ],
+   "grammar": [
+    "2026-12-21-te-mimasu"
+   ],
+   "tags": [
+    "動詞",
+    "食物"
+   ]
+  },
+  {
+   "text": "その本を読んでみました。少し難しかったです。",
+   "ja": "その　<ruby>本<rt>ほん</rt></ruby>を　<ruby>読<rt>よ</rt></ruby>んでみました。<ruby>少<rt>すこ</rt></ruby>し　<ruby>難<rt>むずか</rt></ruby>しかったです。",
+   "kana": "その ほんを よんでみました。すこし むずかしかったです。",
+   "romaji": "sono hon o yonde mimashita. sukoshi muzukashikatta desu.",
+   "meaning": "讀了那本書看看，有點難",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-te-mimasu.html",
+     "title": "動詞て形 ＋ みます"
+    }
+   ],
+   "grammar": [
+    "2026-12-21-te-mimasu"
+   ],
+   "tags": [
+    "動詞",
+    "形容詞・副詞"
+   ]
+  },
+  {
    "text": "けさき",
    "ja": "<ruby>毛<rt>け</rt>先<rt>さき</rt></ruby>",
    "kana": "けさき",
@@ -10923,6 +11129,11 @@
      "date": "2026-10-10",
      "href": "lessons/2026-10-10-mono.html",
      "title": "「物」的詞"
+    },
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-te-mimasu.html",
+     "title": "動詞て形 ＋ みます"
     }
    ],
    "tags": [
@@ -21915,6 +22126,11 @@
      "date": "2026-08-14",
      "href": "lessons/2026-08-14-ne-no-tango.html",
      "title": "ね・の 開頭的單字"
+    },
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-te-mimasu.html",
+     "title": "動詞て形 ＋ みます"
     }
    ],
    "tags": [
@@ -33748,6 +33964,11 @@
      "date": "2026-05-28",
      "href": "lessons/2026-05-28-katakana-wa-row.html",
      "title": "片假名 ワ行 + ン 練習"
+    },
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-te-mimasu.html",
+     "title": "動詞て形 ＋ みます"
     }
    ],
    "tags": [

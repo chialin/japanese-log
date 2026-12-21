@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>日語的聲調 — 音在哪一拍往下掉</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+<!-- seo:start（scripts/build-seo.mjs 產生，不要手改） -->
+<meta name="description" content="日語的重音是音的高低，不是輕重。四種型、0型到4型的編號、數拍子的方法，以及猜重音時可以先用的幾條規律">
+<link rel="canonical" href="https://nihongo.chialin.me/lessons/2026-12-21-akusento">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="日本語學習日誌">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="日語的聲調 — 音在哪一拍往下掉">
+<meta property="og:description" content="日語的重音是音的高低，不是輕重。四種型、0型到4型的編號、數拍子的方法，以及猜重音時可以先用的幾條規律">
+<meta property="og:url" content="https://nihongo.chialin.me/lessons/2026-12-21-akusento">
+<meta property="og:image" content="https://nihongo.chialin.me/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"日語的聲調 — 音在哪一拍往下掉","description":"日語的重音是音的高低，不是輕重。四種型、0型到4型的編號、數拍子的方法，以及猜重音時可以先用的幾條規律","image":"https://nihongo.chialin.me/images/og.png","url":"https://nihongo.chialin.me/lessons/2026-12-21-akusento","inLanguage":"zh-Hant","datePublished":"2026-12-21","isPartOf":{"@type":"WebSite","name":"日本語學習日誌","url":"https://nihongo.chialin.me/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"日本語學習日誌","item":"https://nihongo.chialin.me/"},{"@type":"ListItem","position":2,"name":"文法書","item":"https://nihongo.chialin.me/grammar"},{"@type":"ListItem","position":3,"name":"日語的聲調"}]}]}</script>
+<!-- seo:end -->
+<style>
+/* 文法課 — 青碧／松葉綠色票 */
+:root{--paper:#f2f7f0;--paper-deep:#e2ecdf;--ink:#16261c;--ink-soft:#33513e;--ink-mute:#6a8a76;--accent:#3f7a52;--accent-soft:#a8cbb4;--accent-pale:#e0efe4;--line:#cfe1d4;--bg-spot-1:#eaf4e8;--bg-spot-2:#d8ecdc;}
+
+.j-mark{display:inline-block;background:var(--accent-pale);color:var(--accent);font-weight:600;padding:0 4px;border-radius:2px;font-family:'Klee One','Shippori Mincho',serif;}
+
+/* 規則框 */
+.formula{border:1px solid var(--line);background:rgba(255,255,255,.6);border-radius:8px;padding:18px 20px;margin:16px 0;}
+.formula h4{margin:0 0 10px;font-family:'Shippori Mincho',serif;font-size:16px;color:var(--accent);}
+.formula ul{margin:0;padding-left:20px;color:var(--ink-soft);font-size:15px;line-height:1.9;}
+.formula b{color:var(--accent);}
+
+/* 拍數 × 型 的格子裡放重音箭頭 */
+.sum-grid.beat-grid{grid-template-columns:2.6em repeat(5,minmax(0,1fr));gap:5px;}
+.sum-grid.beat-grid .rl{padding:8px 6px;text-align:center;}
+.sum-grid .c{min-width:0;padding:8px 7px;}
+.sum-grid .c .acc-k{display:block;font-family:'Klee One','Shippori Mincho',serif;font-size:14px;letter-spacing:0;white-space:nowrap;}
+.sum-grid .c .acc-k .ar{padding:0;}
+.sum-grid .c .gloss{display:block;font-size:13px;color:var(--ink-mute);}
+.sum-grid .c.empty{background:transparent;border-style:dashed;}
+@media (max-width:560px){.sum-grid.beat-grid{grid-template-columns:1fr 1fr;}.sum-grid .c.empty{display:none;}}
+
+/* 數拍子 */
+.beats{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 2px;}
+.beats span{display:inline-flex;align-items:center;justify-content:center;min-width:2.2em;height:2.2em;padding:0 6px;border:1px solid var(--accent-soft);border-radius:6px;background:#fff;font-family:'Klee One','Shippori Mincho',serif;font-size:18px;color:var(--ink);}
+.beats span.sp{border-style:dashed;color:var(--accent);}
+.beats-row{margin:12px 0 14px;}
+.beats-row .lbl{font-size:14px;color:var(--ink-soft);}
+
+/* Self-Quiz */
+.quiz-box{background:rgba(255,255,255,.7);border:1px solid var(--line);border-left:4px solid var(--accent);padding:16px 20px;margin-top:20px;border-radius:4px;}
+.quiz-title{font-family:'Shippori Mincho',serif;font-size:18px;font-weight:700;color:var(--ink);margin-bottom:10px;}
+.quiz-ol{margin:0;padding-left:20px;color:var(--ink-soft);line-height:1.8;font-size:15px;}
+.quiz-ol li{margin-bottom:14px;}
+.quiz-ans{margin-top:6px;background:var(--paper-deep);padding:8px 14px;border-radius:4px;font-size:14px;color:var(--ink-soft);}
+.quiz-ans summary{cursor:pointer;font-weight:600;color:var(--accent);}
+.quiz-ans p{margin:8px 0 0 0;line-height:1.9;}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700;800&family=Noto+Serif+TC:wght@300;400;500;600&family=Klee+One:wght@400;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../shared.css" />
+<script src="../js/site-chrome.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+<site-header></site-header>
+
+  <h1 class="page-title">日語的聲調：<span class="accent">音在哪一拍往下掉</span></h1>
+  <div class="page-meta">發音 · Pitch Accent · 2026 / 12 / 21</div>
+  <p class="page-subtitle">日語的重音是音的高低，不是輕重。四種型、0型到4型的編號、數拍子的方法，以及猜重音時可以先用的幾條規律</p>
+
+  <div class="speed-control">
+    <label for="rate">速度</label>
+    <input type="range" id="rate" min="0.5" max="1.2" step="0.1" value="1">
+    <span class="speed-value" id="rateValue">1.0x</span>
+  </div>
+
+  <div class="tip">
+    <span class="ui-ic ui-tip" aria-hidden="true"></span><strong>讀完這篇可以這樣用</strong><br>
+    查 OJAD 或辭典時，常看到「0型」「3型」或「頭高型」「平板型」這些標記。這篇把它們的意思一次講清楚。讀完這篇可以：
+    <ul class="tip-list">
+      <li>知道日語的重音是高低，跟英語唸得比較用力的重音不一樣</li>
+      <li>分清楚頭高型、中高型、尾高型、平板型，知道為什麼要接 が 才聽得出差別</li>
+      <li>看懂「3型」就是重音在第三拍，音在那一拍之後往下掉</li>
+      <li>用拍來數一個字有幾拍，知道 ん、っ、ー 各算一拍，小的 ゃゅょ 不算</li>
+      <li>知道 ます形的重音一律在 ま，外來語先從後面數第三拍</li>
+    </ul>
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider">一、日語的重音是音的高低，不是輕重</div>
+
+  <p class="lead">
+    英語的重音是把某個音節唸得比較大聲、比較長，例如 banana 唸成 ba-NA-na。
+    日語不一樣，每一拍都一樣長，也沒有哪一拍特別用力，差別只在音高：每一拍不是高就是低。
+    所以日語的バナナ banana，是 バ 高、ナナ 低，三拍一樣長。
+  </p>
+
+  <div class="formula">
+    <h4>高低有三條基本規則</h4>
+    <ul>
+      <li><b>第一拍和第二拍一定一高一低。</b>第一拍低的話，第二拍會升上去；第一拍高的話，第二拍就掉下來。</li>
+      <li><b>一個詞最多只往下掉一次。</b>掉下去之後，後面就一直是低的，不會再升回來。</li>
+      <li><b>重音就是往下掉之前，最後一個高的那一拍。</b>學術上叫「アクセント核」(akusento kaku)，中文常譯作重音核或下降點。一個詞也可以完全不往下掉，這種就說它沒有重音。</li>
+    </ul>
+  </div>
+
+  <p class="lead">
+    本篇的箭頭跟 <a href="2026-08-07-kankouchi-he.html" style="color:var(--accent);">8/7〈観光地へ〉</a>那篇一樣，標在它作用的那一拍前面：
+    <span class="ar-legend"><span class="ar">↗</span> 往上升</span>、
+    <span class="ar-legend"><span class="ar">↘</span> 往下掉</span>、
+    <span class="ar-legend"><span class="ar">→</span> 維持平平的</span>。
+  </p>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider">二、以 はし 為主軸，把四種型排出來</div>
+
+  <p class="lead">
+    箸、橋、端 三個字都唸 はし hashi，差別只在音從哪裡往下掉。這是<a href="https://kotoba.ninjal.ac.jp/qa/yokuaru/qa-204/" target="_blank" rel="noopener" style="color:var(--accent);">國立國語研究所的問答</a>拿來說明重音的例子。
+    單獨唸的時候，橋和端聽起來一樣，要接上助詞 が (ga) 才分得出來：橋的 が 會掉下來，端的 が 維持高。所以記重音時，要連後面的助詞一起記。
+  </p>
+
+  <div class="section">
+    <div class="section-title"><span class="ui-ic ui-book" aria-hidden="true"></span>四種型</div>
+
+    <div class="word-item" data-text="箸が">
+      <div class="word-content">
+        <div class="word-ja"><ruby>箸<rt>はし</rt></ruby></div>
+        <div class="word-romaji">hashi</div>
+        <div class="word-pos">名詞</div>
+        <div>
+          <span class="acc"><span class="acc-k"><span class="ar">↗</span>は<span class="ar">↘</span>しが</span></span>
+          <span class="acc-note">頭高型 · 1型</span>
+        </div>
+        <div class="word-meaning">筷子 — 頭高型 (atamadaka)：第一拍高，第二拍就掉下來</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="夏休みが">
+      <div class="word-content">
+        <div class="word-ja"><ruby>夏<rt>なつ</rt>休<rt>やす</rt></ruby>み</div>
+        <div class="word-romaji">natsuyasumi</div>
+        <div class="word-pos">名詞</div>
+        <div>
+          <span class="acc"><span class="acc-k"><span class="ar">↘</span>な<span class="ar">↗</span>つや<span class="ar">↘</span>すみが</span></span>
+          <span class="acc-note">中高型 · 3型</span>
+        </div>
+        <div class="word-meaning">暑假 — 中高型 (nakadaka)：在字的中間掉下來，這個字是第三拍 や 之後</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="橋が">
+      <div class="word-content">
+        <div class="word-ja"><ruby>橋<rt>はし</rt></ruby></div>
+        <div class="word-romaji">hashi</div>
+        <div class="word-pos">名詞</div>
+        <div>
+          <span class="acc"><span class="acc-k"><span class="ar">↘</span>は<span class="ar">↗</span>し<span class="ar">↘</span>が</span></span>
+          <span class="acc-note">尾高型 · 2型</span>
+        </div>
+        <div class="word-meaning">橋 — 尾高型 (odaka)：字本身一路升到最後一拍，接上的 が 才掉下來</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="端が">
+      <div class="word-content">
+        <div class="word-ja"><ruby>端<rt>はし</rt></ruby></div>
+        <div class="word-romaji">hashi</div>
+        <div class="word-pos">名詞</div>
+        <div>
+          <span class="acc"><span class="acc-k"><span class="ar">→</span>はしが<span class="ar">→</span></span></span>
+          <span class="acc-note">平板型 · 0型</span>
+        </div>
+        <div class="word-meaning">邊緣、角落 — 平板型 (heiban)：第一拍低，後面一路高，接上的 が 也維持高</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+  </div>
+
+  <div class="note">
+    <span class="ui-ic ui-note" aria-hidden="true"></span><strong>橋 接 が 還是 はし，不會變成 ばし</strong><br>
+    は 變成 ば 叫「連濁」(rendaku)，只發生在複合詞裡，而且橋要放在後面，例如 <ruby>石<rt>いし</rt>橋<rt>ばし</rt></ruby> ishibashi（石橋）、<ruby>日<rt>に</rt>本<rt>ほん</rt>橋<rt>ばし</rt></ruby> nihonbashi（日本橋）。橋單獨出現的時候，後面接 が 也還是 はし。
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider">三、型的編號就是重音在第幾拍</div>
+
+  <p class="lead">
+    OJAD 和 NHK 的辭典大多用數字標：<b>幾型就是重音在第幾拍</b>，音在那一拍之後往下掉。0型是平板，不往下掉。
+    數字跟四種型的名稱可以直接對上：1型是頭高；數字等於拍數的是尾高；介於中間的是中高。
+    下面這張表照拍數和型排開，幾拍的字就有「拍數加一」種型，所以每一列比上一列多一格。
+  </p>
+
+  <div class="sum-grid beat-grid" style="--cols:5">
+    <div></div>
+    <div class="h">0型 平板</div>
+    <div class="h">1型 頭高</div>
+    <div class="h">2型</div>
+    <div class="h">3型</div>
+    <div class="h">4型</div>
+
+    <div class="rl">兩拍</div>
+    <div class="c" data-h="0型 平板"><span class="acc-k"><span class="ar">→</span>はなが<span class="ar">→</span></span><span class="gloss"><ruby>鼻<rt>はな</rt></ruby> 鼻子</span><span class="ro">hana</span></div>
+    <div class="c" data-h="1型 頭高"><span class="acc-k"><span class="ar">↗</span>な<span class="ar">↘</span>す</span><span class="gloss">なす 茄子</span><span class="ro">nasu</span></div>
+    <div class="c" data-h="2型 尾高"><span class="acc-k"><span class="ar">↘</span>は<span class="ar">↗</span>な<span class="ar">↘</span>が</span><span class="gloss"><ruby>花<rt>はな</rt></ruby> 花</span><span class="ro">hana</span></div>
+    <div class="c empty"></div>
+    <div class="c empty"></div>
+
+    <div class="rl">三拍</div>
+    <div class="c" data-h="0型 平板"><span class="acc-k"><span class="ar">→</span>つくえ<span class="ar">→</span></span><span class="gloss"><ruby>机<rt>つくえ</rt></ruby> 書桌</span><span class="ro">tsukue</span></div>
+    <div class="c" data-h="1型 頭高"><span class="acc-k"><span class="ar">↗</span>は<span class="ar">↘</span>なび</span><span class="gloss"><ruby>花<rt>はな</rt>火<rt>び</rt></ruby> 煙火</span><span class="ro">hanabi</span></div>
+    <div class="c" data-h="2型 中高"><span class="acc-k"><span class="ar">↘</span>お<span class="ar">↗</span>で<span class="ar">↘</span>ん</span><span class="gloss">おでん 關東煮</span><span class="ro">oden</span></div>
+    <div class="c" data-h="3型 尾高"><span class="acc-k"><span class="ar">↘</span>あ<span class="ar">↗</span>たま<span class="ar">↘</span>が</span><span class="gloss"><ruby>頭<rt>あたま</rt></ruby> 頭</span><span class="ro">atama</span></div>
+    <div class="c empty"></div>
+
+    <div class="rl">四拍</div>
+    <div class="c" data-h="0型 平板"><span class="acc-k"><span class="ar">→</span>たこやき<span class="ar">→</span></span><span class="gloss">たこ<ruby>焼<rt>や</rt></ruby>き 章魚燒</span><span class="ro">takoyaki</span></div>
+    <div class="c" data-h="1型 頭高"><span class="acc-k"><span class="ar">↗</span>た<span class="ar">↘</span>いよう</span><span class="gloss"><ruby>太<rt>たい</rt>陽<rt>よう</rt></ruby> 太陽</span><span class="ro">taiyou</span></div>
+    <div class="c" data-h="2型 中高"><span class="acc-k"><span class="ar">↘</span>お<span class="ar">↗</span>に<span class="ar">↘</span>ぎり</span><span class="gloss">おにぎり 飯糰</span><span class="ro">onigiri</span></div>
+    <div class="c" data-h="3型 中高"><span class="acc-k"><span class="ar">↘</span>み<span class="ar">↗</span>そし<span class="ar">↘</span>る</span><span class="gloss"><ruby>味<rt>み</rt>噌<rt>そ</rt>汁<rt>しる</rt></ruby> 味噌湯</span><span class="ro">misoshiru</span></div>
+    <div class="c" data-h="4型 尾高"><span class="acc-k"><span class="ar">↘</span>い<span class="ar">↗</span>もうと<span class="ar">↘</span>が</span><span class="gloss"><ruby>妹<rt>いもうと</rt></ruby> 妹妹</span><span class="ro">imouto</span></div>
+  </div>
+
+  <p class="lead">
+    尾高型的字（花、頭、妹）都接上了 が，因為不接助詞的話，聽起來跟同樣拍數的平板型一樣。
+    說「重音在第三拍」也可以，跟「3型」是同一個意思，例如 <ruby>言<rt>い</rt></ruby>います iimasu 就是 3型。
+  </p>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider">四、拍是照假名一個一個數的</div>
+
+  <p class="lead">
+    「第幾拍」的拍，大部分時候就是一個假名。比較容易數錯的有兩種：ん、っ、ー 各自算一拍；小的 ゃ、ゅ、ょ 不另外算，要跟前面的字合成一拍。
+    拍子的算法在 <a href="2026-05-09-dakuten-sokuon.html" style="color:var(--accent);">5/9〈濁音・半濁音・促音〉</a>講過促音，這裡把四種一起列出來。
+  </p>
+
+  <div class="beats-row">
+    <div class="lbl"><ruby>先<rt>せん</rt>生<rt>せい</rt></ruby> sensei，四拍，重音在第三拍 せ</div>
+    <div class="beats"><span>せ</span><span class="sp">ん</span><span>せ</span><span>い</span></div>
+  </div>
+  <div class="beats-row">
+    <div class="lbl"><ruby>東<rt>とう</rt>京<rt>きょう</rt></ruby> toukyou，四拍（きょ 算一拍）</div>
+    <div class="beats"><span>と</span><span>う</span><span>きょ</span><span>う</span></div>
+  </div>
+  <div class="beats-row">
+    <div class="lbl">スーパー suupaa，四拍（ー 各算一拍）</div>
+    <div class="beats"><span>ス</span><span class="sp">ー</span><span>パ</span><span class="sp">ー</span></div>
+  </div>
+
+  <div class="alert">
+    <span class="ui-ic ui-alert" aria-hidden="true"></span><strong>ん、っ、ー 不能當重音</strong><br>
+    虛線框的這幾種拍可以是高的，但不能是往下掉之前的最後一拍。所以 先生 的重音在第三拍 せ，掉在 い 的前面，不會落在 ん 上。
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider">五、ます形的重音一律在 ま</div>
+
+  <p class="lead">
+    動詞變成ます形之後，不管原型是哪一型，音都在 ま 之後掉下來。所以ます形不用一個一個查，記住「ま 是最後一個高的拍」就好。
+    下面四個動詞，原型有平板也有不是平板的，ます形都一樣。這組在 OJAD 查過。
+  </p>
+
+  <div class="section">
+    <div class="section-title"><span class="ui-ic ui-book" aria-hidden="true"></span>ます形</div>
+
+    <div class="word-item" data-kind="word" data-text="着ます">
+      <div class="word-content">
+        <div class="word-ja"><ruby>着<rt>き</rt></ruby>ます</div>
+        <div class="word-romaji">kimasu</div>
+        <div><span class="acc"><span class="acc-k"><span class="ar">↘</span>き<span class="ar">↗</span>ま<span class="ar">↘</span>す</span></span><span class="acc-note">重音在第二拍</span></div>
+        <div class="word-meaning">穿（上衣）— 原型 着る（きる）kiru 是平板型</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-kind="word" data-text="飲みます">
+      <div class="word-content">
+        <div class="word-ja"><ruby>飲<rt>の</rt></ruby>みます</div>
+        <div class="word-romaji">nomimasu</div>
+        <div><span class="acc"><span class="acc-k"><span class="ar">↘</span>の<span class="ar">↗</span>みま<span class="ar">↘</span>す</span></span><span class="acc-note">重音在第三拍</span></div>
+        <div class="word-meaning">喝 — 原型 飲む（のむ）nomu 是頭高型</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-kind="word" data-text="言います">
+      <div class="word-content">
+        <div class="word-ja"><ruby>言<rt>い</rt></ruby>います</div>
+        <div class="word-romaji">iimasu</div>
+        <div><span class="acc"><span class="acc-k"><span class="ar">↘</span>い<span class="ar">↗</span>いま<span class="ar">↘</span>す</span></span><span class="acc-note">重音在第三拍</span></div>
+        <div class="word-meaning">說 — 原型 言う（いう）iu 是平板型</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-kind="word" data-text="食べます">
+      <div class="word-content">
+        <div class="word-ja"><ruby>食<rt>た</rt></ruby>べます</div>
+        <div class="word-romaji">tabemasu</div>
+        <div><span class="acc"><span class="acc-k"><span class="ar">↘</span>た<span class="ar">↗</span>べま<span class="ar">↘</span>す</span></span><span class="acc-note">重音在第三拍</span></div>
+        <div class="word-meaning">吃 — 原型 食べる（たべる）taberu 的重音在 べ</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider">六、平板動詞和有重音的動詞，在て形聽得出差別</div>
+
+  <p class="lead">
+    ます形大家都一樣，原型和て形就不一樣了。動詞照原型分成兩類：平板的，和有重音的。<b>變成て形、た形之後還是同一類。</b>
+    所以「這件T恤試穿看看」和「這瓶紅酒喝喝看」聽起來高低完全不同：着る 是平板，整句一路高到 ます 才掉；飲む 是頭高，在 の 後面就掉下來，後面一直是低的。
+  </p>
+
+  <div class="section">
+    <div class="section-title"><span class="ui-ic ui-book" aria-hidden="true"></span>て形＋みます</div>
+
+    <div class="word-item" data-kind="sentence" data-text="このTシャツを着てみます。">
+      <div class="word-content">
+        <div class="word-ja">この　Tシャツを　<ruby>着<rt>き</rt></ruby>て<span class="j-mark">みます</span>。</div>
+        <div class="word-romaji">kono T-shatsu o kite mimasu.</div>
+        <div><span class="acc"><span class="acc-k"><span class="ar">↘</span>き<span class="ar">↗</span>てみま<span class="ar">↘</span>す</span></span><span class="acc-note">着て 平板</span></div>
+        <div class="word-meaning">我試穿看看這件 T 恤 — 着て（きて）kite 是平板，往下掉要等到 ます</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-kind="sentence" data-text="あのワインを飲んでみます。">
+      <div class="word-content">
+        <div class="word-ja">あの　ワインを　<ruby>飲<rt>の</rt></ruby>んで<span class="j-mark">みます</span>。</div>
+        <div class="word-romaji">ano wain o nonde mimasu.</div>
+        <div><span class="acc"><span class="acc-k"><span class="ar">↗</span>の<span class="ar">↘</span>んでみます</span></span><span class="acc-note">飲んで 頭高</span></div>
+        <div class="word-meaning">我喝喝看那瓶紅酒 — 飲んで（のんで）nonde 在 の 後面就掉了，後面的 みます 一直是低的</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+  </div>
+
+  <p class="lead">
+    平板的動詞比較少，先記這幾個就好：<ruby>行<rt>い</rt></ruby>く iku、<ruby>着<rt>き</rt></ruby>る kiru、<ruby>聞<rt>き</rt></ruby>く kiku、<ruby>言<rt>い</rt></ruby>う iu、<ruby>遊<rt>あそ</rt></ruby>ぶ asobu、<ruby>働<rt>はたら</rt></ruby>く hataraku、<ruby>洗<rt>あら</rt></ruby>う arau、<ruby>歌<rt>うた</rt></ruby>う utau、<ruby>借<rt>か</rt></ruby>りる kariru。
+    其他的動詞先當成有重音的。有重音的動詞，原型的重音大多在倒數第二拍，例如 <ruby>食<rt>た</rt></ruby>べる（たべ↘る）taberu、<ruby>話<rt>はな</rt></ruby>す（はな↘す）hanasu。
+  </p>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider">七、き、す 聽起來變輕，是因為母音沒有出聲</div>
+
+  <p class="lead">
+    き、く、し、ち、つ、ひ、ふ、す 夾在兩個清音中間，或在句尾的時候，母音常常不出聲，只剩下氣音，這叫「無聲化」。
+    那一拍聽起來幾乎不見了，耳朵就會把下一拍當成重點，覺得重音在 き 或 す 的後面。其實重音的位置沒有變，只是那一拍輕到聽不太到。
+  </p>
+
+  <div class="section">
+    <div class="section-title"><span class="ui-ic ui-book" aria-hidden="true"></span>母音不出聲的例子</div>
+
+    <div class="word-item" data-text="好き">
+      <div class="word-content">
+        <div class="word-ja"><ruby>好<rt>す</rt></ruby>き</div>
+        <div class="word-romaji">suki</div>
+        <div class="word-pos">な形容詞</div>
+        <div><span class="acc"><span class="acc-k"><span class="ar">↘</span>す<span class="ar">↗</span>き<span class="ar">↘</span>が</span></span><span class="acc-note">2型</span></div>
+        <div class="word-meaning">喜歡 — す 的母音不出聲，聽起來像 s-ki，所以 き 特別清楚</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-kind="sentence" data-text="着てください。">
+      <div class="word-content">
+        <div class="word-ja"><ruby>着<rt>き</rt></ruby>てください。</div>
+        <div class="word-romaji">kite kudasai.</div>
+        <div class="word-meaning">請穿上 — き 夾在 k 和 t 中間，母音不出聲，聽起來像 k-te</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+  </div>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider">八、外來語先從後面數第三拍</div>
+
+  <p class="lead">
+    片假名的外來語有一條很好用的預設規則：從後面數到第三拍，重音就在那一拍。數到 ー、ん、っ 的話，因為它們不能當重音，再往前移一拍。
+    很多外來語的英文原字，重音在第二個音節（ba-NA-na），照英文習慣唸就會放錯。三拍的外來語，重音大多在第一拍。
+  </p>
+
+  <div class="section">
+    <div class="section-title"><span class="ui-ic ui-book" aria-hidden="true"></span>外來語</div>
+
+    <div class="word-item" data-text="バナナ">
+      <div class="word-content">
+        <div class="word-ja">バナナ</div>
+        <div class="word-romaji">banana</div>
+        <div class="word-pos">名詞</div>
+        <div><span class="acc"><span class="acc-k"><span class="ar">↗</span>バ<span class="ar">↘</span>ナナ</span></span><span class="acc-note">1型</span></div>
+        <div class="word-meaning">香蕉 — 三拍，從後面數第三拍是 バ。英語 banana 的重音在第二個音節，日語在第一拍</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="クリスマス">
+      <div class="word-content">
+        <div class="word-ja">クリスマス</div>
+        <div class="word-romaji">kurisumasu</div>
+        <div class="word-pos">名詞</div>
+        <div><span class="acc"><span class="acc-k"><span class="ar">↘</span>ク<span class="ar">↗</span>リス<span class="ar">↘</span>マス</span></span><span class="acc-note">3型</span></div>
+        <div class="word-meaning">聖誕節（英語 Christmas）— 五拍，從後面數第三拍是 ス</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+
+    <div class="word-item" data-text="スーパー">
+      <div class="word-content">
+        <div class="word-ja">スーパー</div>
+        <div class="word-romaji">suupaa</div>
+        <div class="word-pos">名詞</div>
+        <div><span class="acc"><span class="acc-k"><span class="ar">↗</span>ス<span class="ar">↘</span>ーパー</span></span><span class="acc-note">1型</span></div>
+        <div class="word-meaning">超市（英語 supermarket 的縮寫）— 從後面數第三拍是 ー，不能當重音，往前移到 ス</div>
+      </div>
+      <button class="play-btn" aria-label="播放">▶</button>
+    </div>
+  </div>
+
+  <p class="lead">
+    例外是四拍的外來語和縮寫，常常是平板，例如 アメリカ amerika、パソコン pasokon。
+  </p>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider">九、最後把猜重音的方法放在一起看：名詞查辭典，其他先套規律</div>
+
+  <p class="lead">
+    名詞的重音大多要一個一個記，但有幾種字可以先套規律，猜不到再查 <a href="https://www.gavo.t.u-tokyo.ac.jp/ojad/" target="_blank" rel="noopener" style="color:var(--accent);">OJAD</a>。
+  </p>
+
+  <div class="sum-cards">
+    <div class="sum-card"><div class="want">ます形</div><div class="pat">重音一律在 <b>ま</b></div><div class="ex jp"><ruby>飲<rt>の</rt></ruby>みま↘す<span class="ro">nomimasu</span></div></div>
+    <div class="sum-card"><div class="want">外來語</div><div class="pat">從後面數<b>第三拍</b></div><div class="ex jp">クリス↘マス<span class="ro">kurisumasu</span></div></div>
+    <div class="sum-card"><div class="want">兩個漢字、四拍的名詞</div><div class="pat">大多是<b>平板</b></div><div class="ex jp"><ruby>学<rt>がく</rt>生<rt>せい</rt></ruby>、<ruby>温<rt>おん</rt>泉<rt>せん</rt></ruby><span class="ro">gakusei, onsen</span></div></div>
+    <div class="sum-card"><div class="want">動詞的原型、て形</div><div class="pat">先記<b>平板</b>的那幾個</div><div class="ex jp"><ruby>着<rt>き</rt></ruby>て（平板）・の↘んで<span class="ro">kite, nonde</span></div></div>
+  </div>
+
+  <p class="lead">
+    台灣人說日語，常常把重音放在第二拍。原因可能是英語的習慣，也可能是第一拍低時第二拍本來就會升上去，那個升上去的音很明顯，容易被當成重音。
+    練習平板型時要特別注意：升上去之後不要掉下來，<ruby>学<rt>がく</rt>生<rt>せい</rt></ruby> 是 が↗くせい，不是 が↗く↘せい。
+  </p>
+
+  <!-- ─────────────────────────────────────── -->
+  <div class="divider" id="quiz">十、換你自己做做看 · Self-Quiz</div>
+
+  <div class="quiz-box">
+    <div class="quiz-title"><span class="ui-ic ui-quiz" aria-hidden="true"></span>回答看看</div>
+    <ol class="quiz-ol">
+      <li>辭典上寫 頭（あたま）是 3型。它是四種型裡的哪一型？為什麼要接 が 才聽得出來？
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>尾高型。あたま 有三拍，3型表示重音在最後一拍，音要到後面接的 が 才掉下來。不接助詞的話，聽起來跟三拍的平板型一樣。<br>atama ga</p>
+        </details>
+      </li>
+      <li>きょうしつ（教室）有幾拍？
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>四拍：きょ・う・し・つ。小的 ょ 跟 き 合成一拍。<br>kyoushitsu</p>
+        </details>
+      </li>
+      <li>帰ります（かえります）的重音在第幾拍？
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>第四拍 ま：かえりま↘す。ます形的重音一律在 ま。<br>kaerimasu</p>
+        </details>
+      </li>
+      <li>トマト（tomato）照外來語的規則，重音在哪一拍？
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>三拍，從後面數第三拍是 ト，所以是 ト↘マト（1型）。英語 to-MA-to 的重音在第二個音節，日語不一樣。<br>tomato</p>
+        </details>
+      </li>
+      <li>「行ってみます」和「飲んでみます」，哪一句的音在 ます 之前就掉下來了？
+        <details class="quiz-ans">
+          <summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary>
+          <p>飲んでみます。飲む 有重音，飲んで 在 の 之後就掉下來。行く 是平板，行って 也是平板，整句要到 ます 才掉。<br>nonde mimasu / itte mimasu</p>
+        </details>
+      </li>
+    </ol>
+  </div>
+
+  <a href="2026-08-07-kankouchi-he.html" class="next-link">
+    <span class="next-kicker">— Related —</span>
+    <span class="next-title">観光地へ <span class="next-arrow">→</span></span>
+    <span class="next-sub">8/7：第一次用箭頭標重音，山（尾高）、観光地（中高）、温泉（平板）</span>
+  </a>
+
+  <a href="2026-05-09-dakuten-sokuon.html" class="next-link">
+    <span class="next-kicker">— Related —</span>
+    <span class="next-title">音の変化：濁音・半濁音・促音 <span class="next-arrow">→</span></span>
+    <span class="next-sub">5/9：小さい つ 也算一拍</span>
+  </a>
+
+<site-footer></site-footer>
+</div>
+
+<script src="../js/tts.js"></script>
+<script>
+  const rateSlider = document.getElementById('rate');
+  const rateValue = document.getElementById('rateValue');
+  rateSlider.addEventListener('input', () => {
+    rateValue.textContent = rateSlider.value + 'x';
+  });
+
+  function speak(text, button) {
+    return JTalk.speak(text, button, { rate: parseFloat(rateSlider.value) });
+  }
+
+  document.querySelectorAll('.word-item[data-text]').forEach(item => {
+    const button = item.querySelector('.play-btn');
+    const text = item.dataset.text;
+    const handler = (e) => { e.stopPropagation(); speak(text, button); };
+    button.addEventListener('click', handler);
+  });
+</script>
+</body>
+</html>

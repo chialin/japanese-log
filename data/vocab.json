@@ -1,6 +1,291 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-21",
  "words": [
+  {
+   "text": "箸が",
+   "ja": "<ruby>箸<rt>はし</rt></ruby>",
+   "kana": "はし",
+   "romaji": "hashi",
+   "meaning": "筷子 — 頭高型 (atamadaka)：第一拍高，第二拍就掉下來",
+   "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">↗</span>は<span class=\"ar\">↘</span>しが</span></span>\n          <span class=\"acc-note\">頭高型 · 1型</span>",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-akusento.html",
+     "title": "日語的聲調"
+    }
+   ],
+   "tags": [
+    "生活雜貨"
+   ]
+  },
+  {
+   "text": "夏休みが",
+   "ja": "<ruby>夏<rt>なつ</rt>休<rt>やす</rt></ruby>み",
+   "kana": "なつやすみ",
+   "romaji": "natsuyasumi",
+   "meaning": "暑假 — 中高型 (nakadaka)：在字的中間掉下來，這個字是第三拍 や 之後",
+   "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">↘</span>な<span class=\"ar\">↗</span>つや<span class=\"ar\">↘</span>すみが</span></span>\n          <span class=\"acc-note\">中高型 · 3型</span>",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-akusento.html",
+     "title": "日語的聲調"
+    }
+   ],
+   "tags": [
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "橋が",
+   "ja": "<ruby>橋<rt>はし</rt></ruby>",
+   "kana": "はし",
+   "romaji": "hashi",
+   "meaning": "橋 — 尾高型 (odaka)：字本身一路升到最後一拍，接上的 が 才掉下來",
+   "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">↘</span>は<span class=\"ar\">↗</span>し<span class=\"ar\">↘</span>が</span></span>\n          <span class=\"acc-note\">尾高型 · 2型</span>",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-akusento.html",
+     "title": "日語的聲調"
+    }
+   ],
+   "tags": [
+    "場所"
+   ]
+  },
+  {
+   "text": "端が",
+   "ja": "<ruby>端<rt>はし</rt></ruby>",
+   "kana": "はし",
+   "romaji": "hashi",
+   "meaning": "邊緣、角落 — 平板型 (heiban)：第一拍低，後面一路高，接上的 が 也維持高",
+   "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">→</span>はしが<span class=\"ar\">→</span></span></span>\n          <span class=\"acc-note\">平板型 · 0型</span>",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-akusento.html",
+     "title": "日語的聲調"
+    }
+   ],
+   "tags": [
+    "場所"
+   ]
+  },
+  {
+   "text": "着ます",
+   "ja": "<ruby>着<rt>き</rt></ruby>ます",
+   "kana": "きます",
+   "romaji": "kimasu",
+   "meaning": "穿（上衣）— 原型 着る（きる）kiru 是平板型",
+   "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">↘</span>き<span class=\"ar\">↗</span>ま<span class=\"ar\">↘</span>す</span></span><span class=\"acc-note\">重音在第二拍</span>",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-akusento.html",
+     "title": "日語的聲調"
+    }
+   ],
+   "grammar": [
+    "2026-12-21-akusento"
+   ],
+   "tags": [
+    "動詞"
+   ]
+  },
+  {
+   "text": "飲みます",
+   "ja": "<ruby>飲<rt>の</rt></ruby>みます",
+   "kana": "のみます",
+   "romaji": "nomimasu",
+   "meaning": "喝 — 原型 飲む（のむ）nomu 是頭高型",
+   "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">↘</span>の<span class=\"ar\">↗</span>みま<span class=\"ar\">↘</span>す</span></span><span class=\"acc-note\">重音在第三拍</span>",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-akusento.html",
+     "title": "日語的聲調"
+    }
+   ],
+   "grammar": [
+    "2026-12-21-akusento"
+   ],
+   "tags": [
+    "動詞",
+    "食物"
+   ]
+  },
+  {
+   "text": "言います",
+   "ja": "<ruby>言<rt>い</rt></ruby>います",
+   "kana": "いいます",
+   "romaji": "iimasu",
+   "meaning": "說 — 原型 言う（いう）iu 是平板型",
+   "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">↘</span>い<span class=\"ar\">↗</span>いま<span class=\"ar\">↘</span>す</span></span><span class=\"acc-note\">重音在第三拍</span>",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-akusento.html",
+     "title": "日語的聲調"
+    }
+   ],
+   "grammar": [
+    "2026-12-21-akusento"
+   ],
+   "tags": [
+    "動詞"
+   ]
+  },
+  {
+   "text": "食べます",
+   "ja": "<ruby>食<rt>た</rt></ruby>べます",
+   "kana": "たべます",
+   "romaji": "tabemasu",
+   "meaning": "吃 — 原型 食べる（たべる）taberu 的重音在 べ",
+   "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">↘</span>た<span class=\"ar\">↗</span>べま<span class=\"ar\">↘</span>す</span></span><span class=\"acc-note\">重音在第三拍</span>",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-akusento.html",
+     "title": "日語的聲調"
+    }
+   ],
+   "grammar": [
+    "2026-12-21-akusento"
+   ],
+   "tags": [
+    "動詞",
+    "食物"
+   ]
+  },
+  {
+   "text": "このTシャツを着てみます。",
+   "ja": "この　Tシャツを　<ruby>着<rt>き</rt></ruby>てみます。",
+   "kana": "この Tシャツを きてみます。",
+   "romaji": "kono T-shatsu o kite mimasu.",
+   "meaning": "我試穿看看這件 T 恤 — 着て（きて）kite 是平板，往下掉要等到 ます",
+   "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">↘</span>き<span class=\"ar\">↗</span>てみま<span class=\"ar\">↘</span>す</span></span><span class=\"acc-note\">着て 平板</span>",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-akusento.html",
+     "title": "日語的聲調"
+    }
+   ],
+   "grammar": [
+    "2026-12-21-akusento"
+   ],
+   "tags": [
+    "動詞",
+    "購物"
+   ]
+  },
+  {
+   "text": "あのワインを飲んでみます。",
+   "ja": "あの　ワインを　<ruby>飲<rt>の</rt></ruby>んでみます。",
+   "kana": "あの ワインを のんでみます。",
+   "romaji": "ano wain o nonde mimasu.",
+   "meaning": "我喝喝看那瓶紅酒 — 飲んで（のんで）nonde 在 の 後面就掉了，後面的 みます 一直是低的",
+   "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">↗</span>の<span class=\"ar\">↘</span>んでみます</span></span><span class=\"acc-note\">飲んで 頭高</span>",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-akusento.html",
+     "title": "日語的聲調"
+    }
+   ],
+   "grammar": [
+    "2026-12-21-akusento"
+   ],
+   "tags": [
+    "動詞",
+    "食物"
+   ]
+  },
+  {
+   "text": "着てください。",
+   "ja": "<ruby>着<rt>き</rt></ruby>てください。",
+   "kana": "きてください。",
+   "romaji": "kite kudasai.",
+   "meaning": "請穿上 — き 夾在 k 和 t 中間，母音不出聲，聽起來像 k-te",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-akusento.html",
+     "title": "日語的聲調"
+    }
+   ],
+   "grammar": [
+    "2026-12-21-akusento"
+   ],
+   "tags": [
+    "動詞",
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "バナナ",
+   "ja": "バナナ",
+   "kana": "バナナ",
+   "romaji": "banana",
+   "meaning": "香蕉 — 三拍，從後面數第三拍是 バ。英語 banana 的重音在第二個音節，日語在第一拍",
+   "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">↗</span>バ<span class=\"ar\">↘</span>ナナ</span></span><span class=\"acc-note\">1型</span>",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-akusento.html",
+     "title": "日語的聲調"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "クリスマス",
+   "ja": "クリスマス",
+   "kana": "クリスマス",
+   "romaji": "kurisumasu",
+   "meaning": "聖誕節（英語 Christmas）— 五拍，從後面數第三拍是 ス",
+   "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">↘</span>ク<span class=\"ar\">↗</span>リス<span class=\"ar\">↘</span>マス</span></span><span class=\"acc-note\">3型</span>",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-akusento.html",
+     "title": "日語的聲調"
+    }
+   ],
+   "tags": [
+    "季節・天氣"
+   ]
+  },
   {
    "text": "けさき",
    "ja": "<ruby>毛<rt>け</rt>先<rt>さき</rt></ruby>",
@@ -10067,6 +10352,11 @@
      "date": "2026-10-21",
      "href": "lessons/2026-10-21-jimu-kafe-kaiwa.html",
      "title": "ジムとカフェに行きました"
+    },
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-akusento.html",
+     "title": "日語的聲調"
     }
    ],
    "tags": [
@@ -27221,6 +27511,11 @@
      "date": "2026-07-29",
      "href": "lessons/2026-07-29-hirugohan-chazuke.html",
      "title": "口語練習"
+    },
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-akusento.html",
+     "title": "日語的聲調"
     }
    ],
    "tags": [

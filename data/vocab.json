@@ -287,6 +287,421 @@
    ]
   },
   {
+   "text": "試着",
+   "ja": "<ruby>試<rt>し</rt>着<rt>ちゃく</rt></ruby>",
+   "kana": "しちゃく",
+   "romaji": "shichaku",
+   "meaning": "試穿。試着します＝試穿；店員講客氣一點會加 ご：ご試着",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-shichaku.html",
+     "title": "試着してもいいですか"
+    }
+   ],
+   "tags": [
+    "購物",
+    "生活雜貨"
+   ]
+  },
+  {
+   "text": "試着室",
+   "ja": "<ruby>試<rt>し</rt>着<rt>ちゃく</rt>室<rt>しつ</rt></ruby>",
+   "kana": "しちゃくしつ",
+   "romaji": "shichakushitsu",
+   "meaning": "試衣間。室＝房間，跟 教室（きょうしつ）的 室 一樣",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-shichaku.html",
+     "title": "試着してもいいですか"
+    }
+   ],
+   "tags": [
+    "購物",
+    "場所"
+   ]
+  },
+  {
+   "text": "これ、試着してもいいですか",
+   "ja": "これ、<ruby>試<rt>し</rt>着<rt>ちゃく</rt></ruby>してもいいですか？",
+   "kana": "これ、しちゃくしてもいいですか？",
+   "romaji": "kore, shichaku shite mo ii desu ka?",
+   "meaning": "這件可以試穿嗎？ — 最常用的一句，拿著衣服對店員說",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-shichaku.html",
+     "title": "試着してもいいですか"
+    }
+   ],
+   "tags": [
+    "購物",
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "試着できますか",
+   "ja": "<ruby>試<rt>し</rt>着<rt>ちゃく</rt></ruby>できますか？",
+   "kana": "しちゃくできますか？",
+   "romaji": "shichaku dekimasu ka?",
+   "meaning": "可以試穿嗎？ — する 的可能形是 できる，10/8 學過",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-shichaku.html",
+     "title": "試着してもいいですか"
+    }
+   ],
+   "tags": [
+    "購物",
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "これ、着てみてもいいですか",
+   "ja": "これ、<ruby>着<rt>き</rt></ruby>てみてもいいですか？",
+   "kana": "これ、きてみてもいいですか？",
+   "romaji": "kore, kite mite mo ii desu ka?",
+   "meaning": "這件可以穿穿看嗎？ — 着てみます 的 みます 換成 みてもいいですか",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-shichaku.html",
+     "title": "試着してもいいですか"
+    }
+   ],
+   "tags": [
+    "購物",
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "かぶる",
+   "ja": "かぶる",
+   "kana": "かぶる",
+   "romaji": "kaburu",
+   "meaning": "戴（帽子）、從頭上蓋下來。かぶる → かぶった → かぶって",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-shichaku.html",
+     "title": "試着してもいいですか"
+    }
+   ],
+   "tags": [
+    "動詞",
+    "生活雜貨"
+   ]
+  },
+  {
+   "text": "帽子",
+   "ja": "<ruby>帽<rt>ぼう</rt>子<rt>し</rt></ruby>",
+   "kana": "ぼうし",
+   "romaji": "boushi",
+   "meaning": "帽子。子 在這裡唸 し，不是 こ",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-shichaku.html",
+     "title": "試着してもいいですか"
+    }
+   ],
+   "tags": [
+    "生活雜貨"
+   ]
+  },
+  {
+   "text": "この靴、履いてみてもいいですか",
+   "ja": "この<ruby>靴<rt>くつ</rt></ruby>、<ruby>履<rt>は</rt></ruby>いてみてもいいですか？",
+   "kana": "このくつ、はいてみてもいいですか？",
+   "romaji": "kono kutsu, haite mite mo ii desu ka?",
+   "meaning": "這雙鞋可以穿穿看嗎？ — 履く → 履いた → 履いて",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-shichaku.html",
+     "title": "試着してもいいですか"
+    }
+   ],
+   "tags": [
+    "購物",
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "この帽子、かぶってみてもいいですか",
+   "ja": "この<ruby>帽<rt>ぼう</rt>子<rt>し</rt></ruby>、かぶってみてもいいですか？",
+   "kana": "このぼうし、かぶってみてもいいですか？",
+   "romaji": "kono boushi, kabutte mite mo ii desu ka?",
+   "meaning": "這頂帽子可以戴戴看嗎？ — かぶる → かぶった → かぶって",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-shichaku.html",
+     "title": "試着してもいいですか"
+    }
+   ],
+   "tags": [
+    "購物",
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "二十四センチです",
+   "ja": "<ruby>24<rt>にじゅうよん</rt></ruby>センチです。",
+   "kana": "にじゅうよんセンチです。",
+   "romaji": "nijuuyon-senchi desu.",
+   "meaning": "二十四號（24 公分）。買鞋時店員問 サイズはおいくつですか（尺寸幾號？），日本的鞋子直接用腳長的公分數",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-shichaku.html",
+     "title": "試着してもいいですか"
+    }
+   ],
+   "tags": [
+    "數字",
+    "購物"
+   ]
+  },
+  {
+   "text": "ちょうど",
+   "ja": "ちょうど",
+   "kana": "ちょうど",
+   "romaji": "choudo",
+   "meaning": "剛好、正好。ちょうどいい＝剛剛好；時間也能用：ちょうど三時（剛好三點）",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-shichaku.html",
+     "title": "試着してもいいですか"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "ゆるい",
+   "ja": "ゆるい",
+   "kana": "ゆるい",
+   "romaji": "yurui",
+   "meaning": "鬆、寬鬆。跟 きつい（緊）相反",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-shichaku.html",
+     "title": "試着してもいいですか"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "ほかの",
+   "ja": "ほかの",
+   "kana": "ほかの",
+   "romaji": "hoka no",
+   "meaning": "別的、其他的，後面直接接名詞：ほかの色、ほかのサイズ",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-shichaku.html",
+     "title": "試着してもいいですか"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "ちょうどいいです",
+   "ja": "ちょうどいいです。",
+   "kana": "ちょうどいいです。",
+   "romaji": "choudo ii desu.",
+   "meaning": "剛剛好。",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-shichaku.html",
+     "title": "試着してもいいですか"
+    }
+   ],
+   "tags": [
+    "購物",
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "少し大きいです。もう少し小さいのはありますか",
+   "ja": "<ruby>少<rt>すこ</rt></ruby>し<ruby>大<rt>おお</rt></ruby>きいです。もう<ruby>少<rt>すこ</rt></ruby>し<ruby>小<rt>ちい</rt></ruby>さいのはありますか？",
+   "kana": "すこしおおきいです。もうすこしちいさいのはありますか？",
+   "romaji": "sukoshi ookii desu. mou sukoshi chiisai no wa arimasu ka?",
+   "meaning": "有點大，有再小一點的嗎？ — 小さいの 的 の 是「的那件」，代替衣服",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-shichaku.html",
+     "title": "試着してもいいですか"
+    }
+   ],
+   "tags": [
+    "購物",
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "ちょっときついです",
+   "ja": "ちょっときついです。",
+   "kana": "ちょっときついです。",
+   "romaji": "chotto kitsui desu.",
+   "meaning": "有點緊。",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-shichaku.html",
+     "title": "試着してもいいですか"
+    }
+   ],
+   "tags": [
+    "購物",
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "ほかの色はありますか",
+   "ja": "ほかの<ruby>色<rt>いろ</rt></ruby>はありますか？",
+   "kana": "ほかのいろはありますか？",
+   "romaji": "hoka no iro wa arimasu ka?",
+   "meaning": "有別的顏色嗎？",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-shichaku.html",
+     "title": "試着してもいいですか"
+    }
+   ],
+   "tags": [
+    "購物",
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "考える",
+   "ja": "<ruby>考<rt>かんが</rt></ruby>える",
+   "kana": "かんがえる",
+   "romaji": "kangaeru",
+   "meaning": "想、考慮。考える → 考えた → 考えて，ます形是 考えます",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-shichaku.html",
+     "title": "試着してもいいですか"
+    }
+   ],
+   "tags": [
+    "動詞"
+   ]
+  },
+  {
+   "text": "これにします",
+   "ja": "これにします。",
+   "kana": "これにします。",
+   "romaji": "kore ni shimasu.",
+   "meaning": "我要這件。 — 從幾個選項裡決定",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-shichaku.html",
+     "title": "試着してもいいですか"
+    }
+   ],
+   "tags": [
+    "購物",
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "もう少し考えます",
+   "ja": "もう<ruby>少<rt>すこ</rt></ruby>し<ruby>考<rt>かんが</rt></ruby>えます。",
+   "kana": "もうすこしかんがえます。",
+   "romaji": "mou sukoshi kangaemasu.",
+   "meaning": "我再考慮一下。 — 客氣地說這次先不買",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-shichaku.html",
+     "title": "試着してもいいですか"
+    }
+   ],
+   "tags": [
+    "購物",
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "見ているだけです",
+   "ja": "<ruby>見<rt>み</rt></ruby>ているだけです。",
+   "kana": "みているだけです。",
+   "romaji": "mite iru dake desu.",
+   "meaning": "我只是看看。 — 一進門店員問 何かお探しですか 時，還沒有想買的東西就這樣說",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-shichaku.html",
+     "title": "試着してもいいですか"
+    }
+   ],
+   "tags": [
+    "購物",
+    "問候・句型"
+   ]
+  },
+  {
    "text": "この着物を着てみます。",
    "ja": "この　<ruby>着<rt>き</rt>物<rt>もの</rt></ruby>を　<ruby>着<rt>き</rt></ruby>てみます。",
    "kana": "この きものを きてみます。",

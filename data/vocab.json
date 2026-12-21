@@ -2,7 +2,7 @@
  "generated": "2026-12-21",
  "words": [
   {
-   "text": "箸が",
+   "text": "箸が。",
    "ja": "<ruby>箸<rt>はし</rt></ruby>",
    "kana": "はし",
    "romaji": "hashi",
@@ -22,7 +22,7 @@
    ]
   },
   {
-   "text": "夏休みが",
+   "text": "夏休みが。",
    "ja": "<ruby>夏<rt>なつ</rt>休<rt>やす</rt></ruby>み",
    "kana": "なつやすみ",
    "romaji": "natsuyasumi",
@@ -42,7 +42,7 @@
    ]
   },
   {
-   "text": "橋が",
+   "text": "橋が。",
    "ja": "<ruby>橋<rt>はし</rt></ruby>",
    "kana": "はし",
    "romaji": "hashi",
@@ -62,7 +62,7 @@
    ]
   },
   {
-   "text": "端が",
+   "text": "端が。",
    "ja": "<ruby>端<rt>はし</rt></ruby>",
    "kana": "はし",
    "romaji": "hashi",
@@ -176,7 +176,7 @@
    ]
   },
   {
-   "text": "このTシャツを着てみます。",
+   "text": "このTシャツを着てみます",
    "ja": "この　Tシャツを　<ruby>着<rt>き</rt></ruby>てみます。",
    "kana": "この Tシャツを きてみます。",
    "romaji": "kono T-shatsu o kite mimasu.",
@@ -200,7 +200,7 @@
    ]
   },
   {
-   "text": "あのワインを飲んでみます。",
+   "text": "あのワインを飲んでみます",
    "ja": "あの　ワインを　<ruby>飲<rt>の</rt></ruby>んでみます。",
    "kana": "あの ワインを のんでみます。",
    "romaji": "ano wain o nonde mimasu.",

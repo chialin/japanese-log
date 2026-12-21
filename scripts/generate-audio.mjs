@@ -20,6 +20,10 @@
 //   免費方案有每分鐘請求上限，一次一句、句間隔 3.2 秒，429 會等待重試。
 //   設計見 docs/superpowers/specs/2026-12-15-audio-azure-r2-design.md
 //
+// 指定重音的例外（2026-12-21 起）：data/accent-audio.json 列的 data-text 不交給 Azure，
+//   改用 VOICEVOX 照 kana（AquesTalk 記法，' 標在重音那一拍後面）唸，給講重音的課用。
+//   需要先開 VOICEVOX app。Azure 沒辦法指定日語重音，SSML phoneme 的標記實測沒有作用。
+//
 // 用法：
 //   node scripts/generate-audio.mjs                    # Azure Mayu（預設）
 //   node scripts/generate-audio.mjs --voice ja-JP-NanamiNeural   # 換 Azure 聲音（R2 資料夾也要跟著換）
@@ -73,6 +77,7 @@ const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 let azLast = 0;
 
 async function synthesizeAzure(text) {
+  if (!AZ) await azureInit();
   const ssml = `<speak version='1.0' xml:lang='ja-JP'><voice name='${AZ_VOICE}'>${xmlEscape(text)}</voice></speak>`;
   for (let attempt = 1; ; attempt++) {
     const wait = azLast + AZ_GAP_MS - Date.now();
@@ -241,6 +246,28 @@ async function synthesize(text) {
   return { wav: Buffer.from(await synthRes.arrayBuffer()), warning };
 }
 
+// ── 5b. 指定重音（data/accent-audio.json）────
+let ACCENT = new Map(), ACCENT_SPEAKER = 9, accentPinged = false;
+try {
+  const j = JSON.parse(await readFile(path.join(ROOT, 'data/accent-audio.json'), 'utf8'));
+  ACCENT = new Map((j.items || []).map(it => [it.text, it.kana]));
+  if (j.speaker) ACCENT_SPEAKER = j.speaker;
+} catch {}
+
+async function synthesizeAccent(text, kana) {
+  if (!accentPinged) { await pingEngine(); accentPinged = true; }
+  const post = async (url, body) => {
+    const r = await fetch(url, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : { method: 'POST' });
+    if (!r.ok) throw new Error(`VOICEVOX ${r.status} ${url.split('?')[0]}`);
+    return r;
+  };
+  const q = await (await post(`${ENGINE}/audio_query?speaker=${ACCENT_SPEAKER}&text=${encodeURIComponent(text)}`)).json();
+  q.accent_phrases = await (await post(`${ENGINE}/accent_phrases?speaker=${ACCENT_SPEAKER}&is_kana=true&text=${encodeURIComponent(kana)}`)).json();
+  q.speedScale = SPEED;
+  const res = await post(`${ENGINE}/synthesis?speaker=${ACCENT_SPEAKER}`, q);
+  return { wav: Buffer.from(await res.arrayBuffer()), warning: null };
+}
+
 // ── 6. WAV → MP3：兩段式峰值正規化 ────────
 // VOICEVOX 輸出 volumeScale=1.0（不在合成端放大，避免預先削波），
 // 改在這裡量測真實峰值、補一個靜態增益拉到 -1.5 dBFS。
@@ -294,8 +321,8 @@ if (listOnly) {
   process.exit(0);
 }
 
-if (ENGINE_NAME === 'azure') await azureInit();
-else console.log(`🎙  VOICEVOX speaker_id=${SPEAKER}, speed=${SPEED}`);
+// Azure 金鑰等到真的要合成 Azure 的句子才拿（全部都是快取或指定重音時不跳 1Password）
+if (ENGINE_NAME !== 'azure') console.log(`🎙  VOICEVOX speaker_id=${SPEAKER}, speed=${SPEED}`);
 
 const texts = await collectTexts();
 console.log(`📝 ${texts.size} 句獨立文字（去重）`);
@@ -322,7 +349,8 @@ for (const [text, files] of texts) {
 
   process.stdout.write(`[${i}/${total}] ${text.slice(0, 30).padEnd(30)} → ${filename}  `);
   try {
-    const { wav, warning } = ENGINE_NAME === 'azure' ? await synthesizeAzure(text) : await synthesize(text);
+    const { wav, warning } = ACCENT.has(text) ? await synthesizeAccent(text, ACCENT.get(text))
+      : ENGINE_NAME === 'azure' ? await synthesizeAzure(text) : await synthesize(text);
     await wavToMp3(wav, filepath);
     generated++;
     console.log(warning ? '✓ ⚠️ 讀音' : '✓');

@@ -1,0 +1,12 @@
+{
+  "_說明": "這裡列的 data-text 不交給 Azure，改用 VOICEVOX 照 kana 指定的重音唸（generate-audio.mjs 讀這個檔）。kana 用 AquesTalk 記法：' 放在重音那一拍後面，平板型把 ' 放在片語最後一拍後面（片語內不往下掉），/ 分開重音片語，長音不能寫 ー（ティー 要寫 ティイ）。給講重音的課用，Azure 沒辦法指定重音。",
+  "speaker": 9,
+  "items": [
+    { "text": "箸が。", "kana": "ハ'シガ", "page": "lessons/2026-12-21-akusento.html" },
+    { "text": "夏休みが。", "kana": "ナツヤ'スミガ", "page": "lessons/2026-12-21-akusento.html" },
+    { "text": "橋が。", "kana": "ハシ'ガ", "page": "lessons/2026-12-21-akusento.html" },
+    { "text": "端が。", "kana": "ハシガ'", "page": "lessons/2026-12-21-akusento.html" },
+    { "text": "このTシャツを着てみます", "kana": "コノ'/ティイシャツオ'/キテミマ'ス", "page": "lessons/2026-12-21-akusento.html" },
+    { "text": "あのワインを飲んでみます", "kana": "アノ'/ワ'インオ/ノ'ンデミマス", "page": "lessons/2026-12-21-akusento.html" }
+  ]
+}

@@ -253,6 +253,11 @@ canonical 會指回 `xxx.html` 且不進 sitemap。
    需要先 `npx wrangler login` 過一次。**上傳完才 push 課程頁**，不然線上會退回機器音。
 4. 聽一下短字有沒有唸錯漢字。唸錯就把該頁 `data-text` 改成假名、刪掉本機那個 mp3、重跑 1～3。
    重生同一句會覆寫 R2 上的同名檔，但線上快取一年，**要換掉已上線的音，改 data-text（檔名就會變）比較可靠**。
+- **要指定重音的句子不交給 Azure**（2026-12-21 起）：Azure 沒辦法指定日語重音（SSML `phoneme` 的 `'` 實測沒作用），
+  講重音的課裡用來比較的音檔（箸が／橋が／端が 這種），列進 `data/accent-audio.json`（`text` 是 data-text，
+  `kana` 用 AquesTalk 記法：`'` 放在重音那一拍後面，平板型放在片語最後一拍後面，`/` 分開片語，長音寫 ティイ 不寫 ー），
+  `generate-audio.mjs` 會改用 VOICEVOX（波音リツ）照指定的重音唸，要先開 VOICEVOX app。
+  生完可以用 ffmpeg 抽音高確認高低對不對，再上傳。已經上線的音要換，記得改 data-text（例如句尾加或拿掉「。」）讓檔名變。
 - 換聲音：`--voice <Azure 聲音名>` 生成、`upload-audio.mjs --prefix <新資料夾>` 上傳、`js/tts.js` 的 `AUDIO_BASE` 換資料夾。
 - 舊的 VOICEVOX 還能用：`--engine voicevox`（短字補「。」與讀音比對只在 VOICEVOX 做）。
 

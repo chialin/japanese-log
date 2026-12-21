@@ -447,6 +447,11 @@ CSS 在 [shared.css](shared.css)（`.acc` / `.acc-k` / `.ar` / `.ar-legend` / `.
 範例見 [kankouchi-he](lessons/2026-08-07-kankouchi-he.html)（尾高／中高／平板三型齊全）與
 [masu-kei-tango](lessons/2026-08-11-masu-kei-tango.html)（映画＝→えーが→）。
 
+**唯一的例外**（2026-12-21，她從 [mockups/akusento-lines.html](mockups/akusento-lines.html) 三種比較稿挑了 B）：
+專講聲調規則的 [akusento](lessons/2026-12-21-akusento.html) 那一課，箭頭下面另外加了 `.pitch-dots` 點線圖
+（每拍一個點，高在上、低在下，往下掉的線橘紅、助詞虛線空心點），用來解釋四種型和て形的差別。
+SVG 是寫死在頁面裡的靜態圖，樣式只寫在那一頁的 `<style>`。**其他課照舊只用箭頭，不要加點線圖。**
+
 #### 詞性標籤 `.word-pos`（2026-11-22 起，新字卡片必加）
 
 「本課的新字」的每張 `.word-item` 都要標詞性，放在 `.word-romaji` 之後（有 `.acc` 重音列時放在重音列前面）、`.word-meaning` 之前：

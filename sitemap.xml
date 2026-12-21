@@ -2,13 +2,13 @@
 <!-- scripts/build-seo.mjs 產生，不要手改 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://nihongo.chialin.me/credits</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://nihongo.chialin.me/grammar</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://nihongo.chialin.me/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://nihongo.chialin.me/grammar</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://nihongo.chialin.me/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://nihongo.chialin.me/jikan</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://nihongo.chialin.me/kaiwa-junbi</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://nihongo.chialin.me/kamoku</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://nihongo.chialin.me/kanji</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://nihongo.chialin.me/kioku</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://nihongo.chialin.me/kanji</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://nihongo.chialin.me/kioku</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://nihongo.chialin.me/kioku/biru</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://nihongo.chialin.me/kioku/botan</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://nihongo.chialin.me/kioku/daigaku</loc><lastmod>2026-12-15</lastmod></url>
@@ -137,7 +137,7 @@
   <url><loc>https://nihongo.chialin.me/lessons/2026-08-05-hinichi</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://nihongo.chialin.me/lessons/2026-08-05-renshuu-kaiwa</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://nihongo.chialin.me/lessons/2026-08-06-soko-wa-desu-yo</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://nihongo.chialin.me/lessons/2026-08-07-kankouchi-he</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://nihongo.chialin.me/lessons/2026-08-07-kankouchi-he</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://nihongo.chialin.me/lessons/2026-08-07-kikoemasu</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://nihongo.chialin.me/lessons/2026-08-07-kuyakusho-te</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://nihongo.chialin.me/lessons/2026-08-09-godan-doushi</loc><lastmod>2026-12-15</lastmod></url>

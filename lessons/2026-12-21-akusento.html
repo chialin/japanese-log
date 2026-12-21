@@ -42,6 +42,15 @@
 .sum-grid .c.empty{background:transparent;border-style:dashed;}
 @media (max-width:560px){.sum-grid.beat-grid{grid-template-columns:1fr 1fr;}.sum-grid .c.empty{display:none;}}
 
+/* 點線圖：只有本課用來解釋高低（其他課一律用 .acc 箭頭） */
+.pitch-dots{--drop:#c0583a;margin:4px 0 2px;}
+.pitch-dots svg{display:block;overflow:visible;font-family:'Klee One','Shippori Mincho',serif;}
+.dots-legend{font-size:13px;color:var(--ink-soft);}
+.dots-legend i{display:inline-block;vertical-align:middle;margin-right:4px;}
+.dots-legend .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);}
+.dots-legend .pt{width:10px;height:10px;border-radius:50%;border:1.5px solid var(--ink-mute);background:#fff;}
+.dots-legend .dn{width:20px;height:0;border-top:3.5px solid #c0583a;transform:rotate(30deg);}
+
 /* 數拍子 */
 .beats{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 2px;}
 .beats span{display:inline-flex;align-items:center;justify-content:center;min-width:2.2em;height:2.2em;padding:0 6px;border:1px solid var(--accent-soft);border-radius:6px;background:#fff;font-family:'Klee One','Shippori Mincho',serif;font-size:18px;color:var(--ink);}
@@ -123,6 +132,11 @@
     單獨唸的時候，橋和端聽起來一樣，要接上助詞 が (ga) 才分得出來：橋的 が 會掉下來，端的 が 維持高。所以記重音時，要連後面的助詞一起記。
   </p>
 
+  <p class="lead">
+    每張卡片除了箭頭，下面還有一張點線圖：每一拍是一個點，點在上面是高、在下面是低。
+    <span class="dots-legend"><i class="dot"></i>單字的拍　<i class="pt"></i>助詞 が　<i class="dn"></i>往下掉的地方（重音）</span>
+  </p>
+
   <div class="section">
     <div class="section-title"><span class="ui-ic ui-book" aria-hidden="true"></span>四種型</div>
 
@@ -135,6 +149,7 @@
           <span class="acc"><span class="acc-k"><span class="ar">↗</span>は<span class="ar">↘</span>しが</span></span>
           <span class="acc-note">頭高型 · 1型</span>
         </div>
+        <div class="pitch-dots"><svg width="120" height="80" viewBox="0 0 120 80" role="img" aria-label="は高，し和が低"><line x1="20" y1="10" x2="60" y2="42" style="stroke:var(--drop);stroke-width:3.5;"/><line x1="60" y1="42" x2="100" y2="42" style="stroke:var(--ink-mute);stroke-width:2.5; stroke-dasharray:4 3;"/><circle cx="20" cy="10" r="6" style="fill:var(--accent)"/><text x="20" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">は</text><circle cx="60" cy="42" r="6" style="fill:var(--accent)"/><text x="60" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">し</text><circle cx="100" cy="42" r="6" style="fill:#fff;stroke:var(--ink-mute);stroke-width:1.5"/><text x="100" y="72" text-anchor="middle" style="font-size:15px;fill:var(--ink-mute)">が</text></svg></div>
         <div class="word-meaning">筷子 — 頭高型 (atamadaka)：第一拍高，第二拍就掉下來</div>
       </div>
       <button class="play-btn" aria-label="播放">▶</button>
@@ -149,6 +164,7 @@
           <span class="acc"><span class="acc-k"><span class="ar">↘</span>な<span class="ar">↗</span>つや<span class="ar">↘</span>すみが</span></span>
           <span class="acc-note">中高型 · 3型</span>
         </div>
+        <div class="pitch-dots"><svg width="240" height="80" viewBox="0 0 240 80" role="img" aria-label="な低，つや高，すみが低"><line x1="20" y1="42" x2="60" y2="10" style="stroke:var(--accent);stroke-width:2.5;"/><line x1="60" y1="10" x2="100" y2="10" style="stroke:var(--accent);stroke-width:2.5;"/><line x1="100" y1="10" x2="140" y2="42" style="stroke:var(--drop);stroke-width:3.5;"/><line x1="140" y1="42" x2="180" y2="42" style="stroke:var(--accent);stroke-width:2.5;"/><line x1="180" y1="42" x2="220" y2="42" style="stroke:var(--ink-mute);stroke-width:2.5; stroke-dasharray:4 3;"/><circle cx="20" cy="42" r="6" style="fill:var(--accent)"/><text x="20" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">な</text><circle cx="60" cy="10" r="6" style="fill:var(--accent)"/><text x="60" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">つ</text><circle cx="100" cy="10" r="6" style="fill:var(--accent)"/><text x="100" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">や</text><circle cx="140" cy="42" r="6" style="fill:var(--accent)"/><text x="140" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">す</text><circle cx="180" cy="42" r="6" style="fill:var(--accent)"/><text x="180" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">み</text><circle cx="220" cy="42" r="6" style="fill:#fff;stroke:var(--ink-mute);stroke-width:1.5"/><text x="220" y="72" text-anchor="middle" style="font-size:15px;fill:var(--ink-mute)">が</text></svg></div>
         <div class="word-meaning">暑假 — 中高型 (nakadaka)：在字的中間掉下來，這個字是第三拍 や 之後</div>
       </div>
       <button class="play-btn" aria-label="播放">▶</button>
@@ -163,6 +179,7 @@
           <span class="acc"><span class="acc-k"><span class="ar">↘</span>は<span class="ar">↗</span>し<span class="ar">↘</span>が</span></span>
           <span class="acc-note">尾高型 · 2型</span>
         </div>
+        <div class="pitch-dots"><svg width="120" height="80" viewBox="0 0 120 80" role="img" aria-label="は低，し高，が低"><line x1="20" y1="42" x2="60" y2="10" style="stroke:var(--accent);stroke-width:2.5;"/><line x1="60" y1="10" x2="100" y2="42" style="stroke:var(--drop);stroke-width:3.5; stroke-dasharray:4 3;"/><circle cx="20" cy="42" r="6" style="fill:var(--accent)"/><text x="20" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">は</text><circle cx="60" cy="10" r="6" style="fill:var(--accent)"/><text x="60" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">し</text><circle cx="100" cy="42" r="6" style="fill:#fff;stroke:var(--ink-mute);stroke-width:1.5"/><text x="100" y="72" text-anchor="middle" style="font-size:15px;fill:var(--ink-mute)">が</text></svg></div>
         <div class="word-meaning">橋 — 尾高型 (odaka)：字本身一路升到最後一拍，接上的 が 才掉下來</div>
       </div>
       <button class="play-btn" aria-label="播放">▶</button>
@@ -177,6 +194,7 @@
           <span class="acc"><span class="acc-k"><span class="ar">→</span>はしが<span class="ar">→</span></span></span>
           <span class="acc-note">平板型 · 0型</span>
         </div>
+        <div class="pitch-dots"><svg width="120" height="80" viewBox="0 0 120 80" role="img" aria-label="は低，し和が高"><line x1="20" y1="42" x2="60" y2="10" style="stroke:var(--accent);stroke-width:2.5;"/><line x1="60" y1="10" x2="100" y2="10" style="stroke:var(--ink-mute);stroke-width:2.5; stroke-dasharray:4 3;"/><circle cx="20" cy="42" r="6" style="fill:var(--accent)"/><text x="20" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">は</text><circle cx="60" cy="10" r="6" style="fill:var(--accent)"/><text x="60" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">し</text><circle cx="100" cy="10" r="6" style="fill:#fff;stroke:var(--ink-mute);stroke-width:1.5"/><text x="100" y="72" text-anchor="middle" style="font-size:15px;fill:var(--ink-mute)">が</text></svg></div>
         <div class="word-meaning">邊緣、角落 — 平板型 (heiban)：第一拍低，後面一路高，接上的 が 也維持高</div>
       </div>
       <button class="play-btn" aria-label="播放">▶</button>
@@ -326,6 +344,7 @@
         <div class="word-ja">この　Tシャツを　<ruby>着<rt>き</rt></ruby>て<span class="j-mark">みます</span>。</div>
         <div class="word-romaji">kono T-shatsu o kite mimasu.</div>
         <div><span class="acc"><span class="acc-k"><span class="ar">↘</span>き<span class="ar">↗</span>てみま<span class="ar">↘</span>す</span></span><span class="acc-note">着て 平板</span></div>
+        <div class="pitch-dots"><svg width="200" height="80" viewBox="0 0 200 80" role="img" aria-label="き低，てみま高，す低"><line x1="20" y1="42" x2="60" y2="10" style="stroke:var(--accent);stroke-width:2.5;"/><line x1="60" y1="10" x2="100" y2="10" style="stroke:var(--accent);stroke-width:2.5;"/><line x1="100" y1="10" x2="140" y2="10" style="stroke:var(--accent);stroke-width:2.5;"/><line x1="140" y1="10" x2="180" y2="42" style="stroke:var(--drop);stroke-width:3.5;"/><circle cx="20" cy="42" r="6" style="fill:var(--accent)"/><text x="20" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">き</text><circle cx="60" cy="10" r="6" style="fill:var(--accent)"/><text x="60" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">て</text><circle cx="100" cy="10" r="6" style="fill:var(--accent)"/><text x="100" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">み</text><circle cx="140" cy="10" r="6" style="fill:var(--accent)"/><text x="140" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">ま</text><circle cx="180" cy="42" r="6" style="fill:var(--accent)"/><text x="180" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">す</text></svg></div>
         <div class="word-meaning">我試穿看看這件 T 恤 — 着て（きて）kite 是平板，往下掉要等到 ます</div>
       </div>
       <button class="play-btn" aria-label="播放">▶</button>
@@ -336,6 +355,7 @@
         <div class="word-ja">あの　ワインを　<ruby>飲<rt>の</rt></ruby>んで<span class="j-mark">みます</span>。</div>
         <div class="word-romaji">ano wain o nonde mimasu.</div>
         <div><span class="acc"><span class="acc-k"><span class="ar">↗</span>の<span class="ar">↘</span>んでみます</span></span><span class="acc-note">飲んで 頭高</span></div>
+        <div class="pitch-dots"><svg width="240" height="80" viewBox="0 0 240 80" role="img" aria-label="の高，後面都低"><line x1="20" y1="10" x2="60" y2="42" style="stroke:var(--drop);stroke-width:3.5;"/><line x1="60" y1="42" x2="100" y2="42" style="stroke:var(--accent);stroke-width:2.5;"/><line x1="100" y1="42" x2="140" y2="42" style="stroke:var(--accent);stroke-width:2.5;"/><line x1="140" y1="42" x2="180" y2="42" style="stroke:var(--accent);stroke-width:2.5;"/><line x1="180" y1="42" x2="220" y2="42" style="stroke:var(--accent);stroke-width:2.5;"/><circle cx="20" cy="10" r="6" style="fill:var(--accent)"/><text x="20" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">の</text><circle cx="60" cy="42" r="6" style="fill:var(--accent)"/><text x="60" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">ん</text><circle cx="100" cy="42" r="6" style="fill:var(--accent)"/><text x="100" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">で</text><circle cx="140" cy="42" r="6" style="fill:var(--accent)"/><text x="140" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">み</text><circle cx="180" cy="42" r="6" style="fill:var(--accent)"/><text x="180" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">ま</text><circle cx="220" cy="42" r="6" style="fill:var(--accent)"/><text x="220" y="72" text-anchor="middle" style="font-size:19px;fill:var(--ink)">す</text></svg></div>
         <div class="word-meaning">我喝喝看那瓶紅酒 — 飲んで（のんで）nonde 在 の 後面就掉了，後面的 みます 一直是低的</div>
       </div>
       <button class="play-btn" aria-label="播放">▶</button>

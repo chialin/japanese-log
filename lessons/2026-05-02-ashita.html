@@ -40,10 +40,6 @@
 <div class="page-meta">日常表達 · Daily · 2026 / 05 / 02</div>
   <p class="page-subtitle">明天 — 實用生活表達</p>
 
-  <div id="warning" class="warning">
-    ⚠️ 你的瀏覽器或裝置可能沒安裝日文語音。建議使用 Safari（iOS/Mac）或 Chrome 來獲得最佳效果。
-  </div>
-
   <div class="speed-control">
     <label for="rate">播放速度</label>
     <input type="range" id="rate" min="0.5" max="1.2" step="0.1" value="1">
@@ -160,21 +156,10 @@
 <script>
   const rateSlider = document.getElementById('rate');
   const rateValue = document.getElementById('rateValue');
-  const warning = document.getElementById('warning');
 
   rateSlider.addEventListener('input', () => {
     rateValue.textContent = rateSlider.value + 'x';
   });
-
-  // 檢查日文語音是否可用
-  function checkJapaneseVoice() {
-    const voices = speechSynthesis.getVoices();
-    const hasJa = voices.some(v => v.lang.startsWith('ja'));
-    if (!hasJa && voices.length > 0) {
-      warning.classList.add('show');
-    }
-  }
-  setTimeout(checkJapaneseVoice, 500);
 
   function speak(text, button) {
     return JTalk.speak(text, button, { rate: parseFloat(document.getElementById('rate').value || 1) });

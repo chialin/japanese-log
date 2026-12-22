@@ -119,7 +119,7 @@ AskUserQuestion 一張卡只放一題——放兩題會互相洩題。
    ```
    `text` 就是題目 id，句子要以 。？！ 結尾才會進作文；單字題的發音容易唸錯時加 `"audioText": "かえで"`。
    同一個話題下一堂又整理到新句子，加進同一個檔案，不要另開。
-5. **產生音檔**（VOICEVOX 要開著）：`node scripts/generate-audio.mjs --from-json local/kaiwa --out local/kaiwa/audio`。
+5. **產生音檔**：`node scripts/generate-audio.mjs --from-json local/kaiwa --out local/kaiwa/audio`（Azure Mayu，會跳 1Password 授權）。
    音檔放在私人 repo，不要放進公開的 `audio/`。
 6. **commit**：`git -C local add kaiwa && git -C local commit -m "kaiwa: <日期> <話題>" && git -C local push`。
 7. 問她要不要現在練：要的話跑 `session --lesson <上課日期> --only-lesson`，新題會優先出這次的句子。

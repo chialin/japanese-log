@@ -196,9 +196,8 @@ Calendar 會自動重算——`data-date` 提供即可，新月份不必動 cale
 **Step 7 — 主動問要不要複習**：課程頁做完、`build-all.sh` 跑完、截完圖之後，
 **主動問 Scarlett「要不要現在複習？」**（不用等她開口）。她答應就直接打開 Mac app（2026-12-11 起）：
 `open ~/Applications/"Claude Apps"/複習.app`，不在對話裡出題。
-沒有 app 的環境（iPhone 雲端 session）或她說要在對話裡練，才照 `fukushuu` skill
-（[.claude/skills/fukushuu/SKILL.md](.claude/skills/fukushuu/SKILL.md)）跑 `session --lesson <這一課的日期>`，
-新題會優先從剛做的課出。
+在手機上（雲端 session）就請她打開[手機版](https://claude.ai/artifact/7PPdk1JnVvYyfipSHmKfcQ)，一樣不在對話裡出題；
+剛做好的課要等 Mac 打開過一次複習 app，新題才會出現在手機上。
 
 ### SEO（2026-12-15 起）
 
@@ -228,14 +227,15 @@ canonical 會指回 `xxx.html` 且不進 sitemap。
 
 ### 複習系統（2026-11-09 起）
 
-補充 Duolingo 的每日複習，在 Claude Code 對話裡進行，規則都寫在 `fukushuu` skill 裡。
+補充 Duolingo 的每日複習，在複習 app 裡進行（Mac app 或 [手機版](https://claude.ai/artifact/7PPdk1JnVvYyfipSHmKfcQ)），不在對話裡出題。
+整理會話、整理街拍、處理回報、改 app 的做法都寫在 [`fukushuu` skill](.claude/skills/fukushuu/SKILL.md) 裡。
 - 題庫直接讀 `data/vocab.json`：卡片標 `data-kind="sentence"` 的句子進「瞬間作文」，片語和單字進「単語」（[ADR 0002](docs/adr/0002-card-kind-sentence-phrase-word.md)）；`review.mjs mastery` 照文法書的章算每個文法練到哪了。新課跑完 `build-vocab` 就自動進題庫。
 - Native Camp 自由會話（2026-11-14 起）：課前用 [kaiwa-junbi.html](kaiwa-junbi.html) 的工作表準備，下課後她貼聊天室紀錄，
-  照 `fukushuu` skill 第 5 節整理成 `local/kaiwa/*.json`，音檔用 `generate-audio.mjs --from-json local/kaiwa --out local/kaiwa/audio`
+  照 `fukushuu` skill 的〈整理會話〉整理成 `local/kaiwa/*.json`，音檔用 `generate-audio.mjs --from-json local/kaiwa --out local/kaiwa/audio`
   放在私人 repo，題庫自動併進來。做法的研究見 [docs/research/2026-11-14-native-camp-free-talk.md](docs/research/2026-11-14-native-camp-free-talk.md)。
 - 排程、連續天數由 `local/review/review.mjs` 計算（Leitner 七格 1・3・7・14・30・60・120 天、答錯退兩格、每天新題 8 題；當天答滿 10 題算有練；規則來由見 [ADR 0001](docs/adr/0001-review-strategy-leitner-grammar-tags.md)），
   紀錄在 `local/review/state.json`。`local/` 是獨立的私人 git repo，**不會部署**。
-- `local/` 的 remote 是 private 的 `chialin/japanese-log-local`（2026-11-12 建立）。iPhone 上（Mac 關機時）用雲端 session 練：skill 會先把它 clone／pull 到 `local/`，結束時 commit＋push，兩邊共用同一份紀錄。
+- `local/` 的 remote 是 private 的 `chialin/japanese-log-local`（2026-11-12 建立）。雲端 session 要整理會話或街拍時，skill 會先把它 clone／pull 到 `local/`，結束時 commit＋push。手機版的練習紀錄走 artifact 的資料庫，Mac 打開複習 app 時才合併進 `state.json`。
 
 ### TTS — Azure Mayu 預生 mp3，放 Cloudflare R2（2026-12-15 起）＋ speechSynthesis（fallback）
 

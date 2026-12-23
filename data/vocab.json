@@ -1,6 +1,1001 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "words": [
+  {
+   "text": "寒くて、早く起きました。",
+   "ja": "<ruby>寒<rt>さむ</rt></ruby>くて、<ruby>早<rt>はや</rt></ruby>く　<ruby>起<rt>お</rt></ruby>きました。",
+   "kana": "さむくて、はやく おきました。",
+   "romaji": "samukute, hayaku okimashita.",
+   "meaning": "因為太冷，很早就醒了 — 起きる → 起きた",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "季節・天氣"
+   ]
+  },
+  {
+   "text": "ニトリで毛布を買います。",
+   "ja": "ニトリで　<ruby>毛<rt>もう</rt>布<rt>ふ</rt></ruby>を　<ruby>買<rt>か</rt></ruby>います。",
+   "kana": "ニトリで もうふを かいます。",
+   "romaji": "nitori de moufu o kaimasu.",
+   "meaning": "我要在宜得利買毛毯 — 買的地點用 で",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "購物"
+   ]
+  },
+  {
+   "text": "うもうぶとんはまだ買っていません。",
+   "ja": "<ruby>羽<rt>う</rt>毛<rt>もう</rt>布<rt>ぶ</rt>団<rt>とん</rt></ruby>は　まだ　<ruby>買<rt>か</rt></ruby>っていません。",
+   "kana": "うもうぶとんは まだ かっていません。",
+   "romaji": "umoubuton wa mada katte imasen.",
+   "meaning": "羽絨被還沒買",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "購物"
+   ]
+  },
+  {
+   "text": "毛布",
+   "ja": "<ruby>毛<rt>もう</rt>布<rt>ふ</rt></ruby>",
+   "kana": "もうふ",
+   "romaji": "moufu",
+   "meaning": "毛毯。11/22 學過的 電気毛布（電熱毯）就是前面多了 電気",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "生活雜貨"
+   ]
+  },
+  {
+   "text": "うもうぶとん",
+   "ja": "<ruby>羽<rt>う</rt>毛<rt>もう</rt>布<rt>ぶ</rt>団<rt>とん</rt></ruby>",
+   "kana": "うもうぶとん",
+   "romaji": "umoubuton",
+   "meaning": "羽絨被。布団 單獨唸 ふとん，接在別的字後面變成 ぶとん",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "生活雜貨"
+   ]
+  },
+  {
+   "text": "一枚",
+   "ja": "<ruby>一<rt>いち</rt>枚<rt>まい</rt></ruby>",
+   "kana": "いちまい",
+   "romaji": "ichimai",
+   "meaning": "一條、一張、一件。毛毯、紙、衣服這種薄薄的東西用 枚 數；兩條是 二枚（にまい）",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "數字"
+   ]
+  },
+  {
+   "text": "お正月に鏡餅を飾ります。",
+   "ja": "お<ruby>正<rt>しょう</rt>月<rt>がつ</rt></ruby>に　<ruby>鏡<rt>かがみ</rt>餅<rt>もち</rt></ruby>を　<ruby>飾<rt>かざ</rt></ruby>ります。",
+   "kana": "おしょうがつに かがみもちを かざります。",
+   "romaji": "oshougatsu ni kagamimochi o kazarimasu.",
+   "meaning": "新年會擺鏡餅 — 飾る → 飾った",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "ふたりぶんのおせちを買います。",
+   "ja": "<ruby>二人<rt>ふたり</rt>分<rt>ぶん</rt></ruby>の　おせちを　<ruby>買<rt>か</rt></ruby>います。",
+   "kana": "ふたりぶんの おせちを かいます。",
+   "romaji": "futaribun no osechi o kaimasu.",
+   "meaning": "要買兩人份的年菜",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "食物"
+   ]
+  },
+  {
+   "text": "台湾のお正月は旧暦です。",
+   "ja": "<ruby>台<rt>たい</rt>湾<rt>わん</rt></ruby>の　お<ruby>正<rt>しょう</rt>月<rt>がつ</rt></ruby>は　<ruby>旧<rt>きゅう</rt>暦<rt>れき</rt></ruby>です。",
+   "kana": "たいわんの おしょうがつは きゅうれきです。",
+   "romaji": "taiwan no oshougatsu wa kyuureki desu.",
+   "meaning": "台灣的過年是農曆",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "お正月",
+   "ja": "お<ruby>正<rt>しょう</rt>月<rt>がつ</rt></ruby>",
+   "kana": "おしょうがつ",
+   "romaji": "oshougatsu",
+   "meaning": "新年、過年",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "鏡餅",
+   "ja": "<ruby>鏡<rt>かがみ</rt>餅<rt>もち</rt></ruby>",
+   "kana": "かがみもち",
+   "romaji": "kagamimochi",
+   "meaning": "鏡餅，把一大一小兩塊圓年糕疊起來的新年擺飾",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "食物",
+    "生活雜貨"
+   ]
+  },
+  {
+   "text": "お餅",
+   "ja": "お<ruby>餅<rt>もち</rt></ruby>",
+   "kana": "おもち",
+   "romaji": "omochi",
+   "meaning": "年糕、麻糬",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "飾る",
+   "ja": "<ruby>飾<rt>かざ</rt></ruby>る",
+   "kana": "かざる",
+   "romaji": "kazaru",
+   "meaning": "擺飾、裝飾。飾る → 飾った；12/11 學過的 飾り（裝飾品）就是從這個動詞來的",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "動詞"
+   ]
+  },
+  {
+   "text": "おせち",
+   "ja": "おせち",
+   "kana": "おせち",
+   "romaji": "osechi",
+   "meaning": "日本的年菜，裝在一層一層的盒子裡。漢字寫 御節，平常多半寫假名",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "ふたりぶん",
+   "ja": "<ruby>二人<rt>ふたり</rt>分<rt>ぶん</rt></ruby>",
+   "kana": "ふたりぶん",
+   "romaji": "futaribun",
+   "meaning": "兩人份。二人（ふたり）後面加 分（ぶん，份）",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "數字"
+   ]
+  },
+  {
+   "text": "旧暦",
+   "ja": "<ruby>旧<rt>きゅう</rt>暦<rt>れき</rt></ruby>",
+   "kana": "きゅうれき",
+   "romaji": "kyuureki",
+   "meaning": "農曆",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "祖父母",
+   "ja": "<ruby>祖<rt>そ</rt>父<rt>ふ</rt>母<rt>ぼ</rt></ruby>",
+   "kana": "そふぼ",
+   "romaji": "sofubo",
+   "meaning": "祖父母，講自己家的長輩時用",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "家族・人"
+   ]
+  },
+  {
+   "text": "友達とプレゼント交換をします。",
+   "ja": "<ruby>友<rt>とも</rt>達<rt>だち</rt></ruby>と　プレゼント<ruby>交<rt>こう</rt>換<rt>かん</rt></ruby>を　します。",
+   "kana": "ともだちと プレゼントこうかんを します。",
+   "romaji": "tomodachi to purezento koukan o shimasu.",
+   "meaning": "跟朋友交換禮物",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "クリスマスマーケットは混んでいました。",
+   "ja": "クリスマスマーケットは　<ruby>混<rt>こ</rt></ruby>んでいました。",
+   "kana": "クリスマスマーケットは こんでいました。",
+   "romaji": "kurisumasu maaketto wa konde imashita.",
+   "meaning": "聖誕市集人很多 — 混んでいる 是「很擠」的狀態，11/3 學過",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "イルミネーションを見に行きます。",
+   "ja": "イルミネーションを　<ruby>見<rt>み</rt></ruby>に　<ruby>行<rt>い</rt></ruby>きます。",
+   "kana": "イルミネーションを みに いきます。",
+   "romaji": "irumineeshon o mi ni ikimasu.",
+   "meaning": "去看燈飾 — 見に行きます 是「去看」",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "プレゼント交換",
+   "ja": "プレゼント<ruby>交<rt>こう</rt>換<rt>かん</rt></ruby>",
+   "kana": "プレゼントこうかん",
+   "romaji": "purezento koukan",
+   "meaning": "交換禮物。プレゼント ← 英語 present，日文只當「禮物」用；中文先說交換，日文先說禮物",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "生活雜貨"
+   ]
+  },
+  {
+   "text": "クリスマスマーケット",
+   "ja": "クリスマスマーケット",
+   "kana": "クリスマスマーケット",
+   "romaji": "kurisumasu maaketto",
+   "meaning": "聖誕市集 ← 英語 Christmas market。拆成 クリスマス＋マーケット",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "場所"
+   ]
+  },
+  {
+   "text": "イルミネーション",
+   "ja": "イルミネーション",
+   "kana": "イルミネーション",
+   "romaji": "irumineeshon",
+   "meaning": "燈飾、點燈 ← 英語 illumination。原字是「照明」，日文多半專指冬天街上一整片的裝飾燈",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "季節・天氣"
+   ]
+  },
+  {
+   "text": "ボードゲーム",
+   "ja": "ボードゲーム",
+   "kana": "ボードゲーム",
+   "romaji": "boodo geemu",
+   "meaning": "桌遊 ← 英語 board game。圍著桌子玩的遊戲都算",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "生活雜貨"
+   ]
+  },
+  {
+   "text": "味噌汁に豆腐とわかめを入れます。",
+   "ja": "<ruby>味<rt>み</rt>噌<rt>そ</rt>汁<rt>しる</rt></ruby>に　<ruby>豆<rt>とう</rt>腐<rt>ふ</rt></ruby>と　わかめを　<ruby>入<rt>い</rt></ruby>れます。",
+   "kana": "みそしるに とうふと わかめを いれます。",
+   "romaji": "misoshiru ni toufu to wakame o iremasu.",
+   "meaning": "味噌湯裡放豆腐和海帶芽 — 入れる → 入れた",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "食物"
+   ]
+  },
+  {
+   "text": "お湯にだしパックを入れます。",
+   "ja": "お<ruby>湯<rt>ゆ</rt></ruby>に　だしパックを　<ruby>入<rt>い</rt></ruby>れます。",
+   "kana": "おゆに だしパックを いれます。",
+   "romaji": "oyu ni dashi pakku o iremasu.",
+   "meaning": "把高湯包放進熱水裡",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "食物"
+   ]
+  },
+  {
+   "text": "具材",
+   "ja": "<ruby>具<rt>ぐ</rt>材<rt>ざい</rt></ruby>",
+   "kana": "ぐざい",
+   "romaji": "guzai",
+   "meaning": "湯料、配料，放進料理裡的東西",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "だし",
+   "ja": "<ruby>出汁<rt>だし</rt></ruby>",
+   "kana": "だし",
+   "romaji": "dashi",
+   "meaning": "高湯，用昆布、柴魚煮出來的湯底",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "だしパック",
+   "ja": "だしパック",
+   "kana": "だしパック",
+   "romaji": "dashi pakku",
+   "meaning": "高湯包 — だし ＋ パック（← 英語 pack），像茶包一樣放進水裡煮",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "昆布",
+   "ja": "<ruby>昆<rt>こん</rt>布<rt>ぶ</rt></ruby>",
+   "kana": "こんぶ",
+   "romaji": "konbu",
+   "meaning": "昆布。超市賣的多半是乾燥過的，煮高湯用",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "わかめ",
+   "ja": "わかめ",
+   "kana": "わかめ",
+   "romaji": "wakame",
+   "meaning": "海帶芽，味噌湯裡薄薄的那種",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "豆腐",
+   "ja": "<ruby>豆<rt>とう</rt>腐<rt>ふ</rt></ruby>",
+   "kana": "とうふ",
+   "romaji": "toufu",
+   "meaning": "豆腐",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "油揚げ",
+   "ja": "<ruby>油<rt>あぶら</rt>揚<rt>あ</rt></ruby>げ",
+   "kana": "あぶらあげ",
+   "romaji": "aburaage",
+   "meaning": "油豆腐皮，切成細條放進味噌湯",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "大根",
+   "ja": "<ruby>大<rt>だい</rt>根<rt>こん</rt></ruby>",
+   "kana": "だいこん",
+   "romaji": "daikon",
+   "meaning": "白蘿蔔",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "白菜",
+   "ja": "<ruby>白<rt>はく</rt>菜<rt>さい</rt></ruby>",
+   "kana": "はくさい",
+   "romaji": "hakusai",
+   "meaning": "白菜",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "ゆで卵",
+   "ja": "ゆで<ruby>卵<rt>たまご</rt></ruby>",
+   "kana": "ゆでたまご",
+   "romaji": "yudetamago",
+   "meaning": "水煮蛋。ゆで 是 茹でる（用熱水煮）去掉 る",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "生卵",
+   "ja": "<ruby>生<rt>なま</rt>卵<rt>たまご</rt></ruby>",
+   "kana": "なまたまご",
+   "romaji": "namatamago",
+   "meaning": "生雞蛋。生（なま）跟 生ビール 的 生 一樣",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-fuyu-nenmatsu-kaiwa.html",
+     "title": "寒くて、早く起きました"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "ギターならひけます。",
+   "ja": "ギターなら　<ruby>弾<rt>ひ</rt></ruby>けます。",
+   "kana": "ギターなら ひけます。",
+   "romaji": "gitaa nara hikemasu.",
+   "meaning": "吉他的話，我會彈 — 言下之意是別的樂器不會",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-nara.html",
+     "title": "名詞 ＋ なら"
+    }
+   ],
+   "grammar": [
+    "2026-12-23-nara"
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "味噌汁なら作れます。",
+   "ja": "<ruby>味<rt>み</rt>噌<rt>そ</rt>汁<rt>しる</rt></ruby>なら　<ruby>作<rt>つく</rt></ruby>れます。",
+   "kana": "みそしるなら つくれます。",
+   "romaji": "misoshiru nara tsukuremasu.",
+   "meaning": "味噌湯的話，我會做 — 別的菜就不一定了",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-nara.html",
+     "title": "名詞 ＋ なら"
+    }
+   ],
+   "grammar": [
+    "2026-12-23-nara"
+   ],
+   "tags": [
+    "問候・句型",
+    "食物"
+   ]
+  },
+  {
+   "text": "漫画なら読みます。",
+   "ja": "<ruby>漫<rt>まん</rt>画<rt>が</rt></ruby>なら　<ruby>読<rt>よ</rt></ruby>みます。",
+   "kana": "まんがなら よみます。",
+   "romaji": "manga nara yomimasu.",
+   "meaning": "漫畫的話，我會看 — 小說之類的不看",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-nara.html",
+     "title": "名詞 ＋ なら"
+    }
+   ],
+   "grammar": [
+    "2026-12-23-nara"
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "午後ならあいています。",
+   "ja": "<ruby>午<rt>ご</rt>後<rt>ご</rt></ruby>なら　<ruby>開<rt>あ</rt></ruby>いています。",
+   "kana": "ごごなら あいています。",
+   "romaji": "gogo nara aite imasu.",
+   "meaning": "下午的話有開 — 上午沒開",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-nara.html",
+     "title": "名詞 ＋ なら"
+    }
+   ],
+   "grammar": [
+    "2026-12-23-nara"
+   ],
+   "tags": [
+    "問候・句型",
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "水なら持っています。",
+   "ja": "<ruby>水<rt>みず</rt></ruby>なら　<ruby>持<rt>も</rt></ruby>っています。",
+   "kana": "みずなら もっています。",
+   "romaji": "mizu nara motte imasu.",
+   "meaning": "水的話，我有帶 — 沒有別的飲料",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-nara.html",
+     "title": "名詞 ＋ なら"
+    }
+   ],
+   "grammar": [
+    "2026-12-23-nara"
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "小銭ならあります。",
+   "ja": "<ruby>小<rt>こ</rt>銭<rt>ぜに</rt></ruby>なら　あります。",
+   "kana": "こぜになら あります。",
+   "romaji": "kozeni nara arimasu.",
+   "meaning": "零錢的話，我有 — 沒有鈔票",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-nara.html",
+     "title": "名詞 ＋ なら"
+    }
+   ],
+   "grammar": [
+    "2026-12-23-nara"
+   ],
+   "tags": [
+    "問候・句型",
+    "購物"
+   ]
+  },
+  {
+   "text": "小銭",
+   "ja": "<ruby>小<rt>こ</rt>銭<rt>ぜに</rt></ruby>",
+   "kana": "こぜに",
+   "romaji": "kozeni",
+   "meaning": "零錢。銭 單獨唸 ぜに（錢幣），前面加 小（小的）",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-nara.html",
+     "title": "名詞 ＋ なら"
+    }
+   ],
+   "tags": [
+    "購物"
+   ]
+  },
+  {
+   "text": "味噌汁",
+   "ja": "<ruby>味<rt>み</rt>噌<rt>そ</rt>汁<rt>しる</rt></ruby>",
+   "kana": "みそしる",
+   "romaji": "misoshiru",
+   "meaning": "味噌湯。味噌（みそ）＋ 汁（しる，湯汁）",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-nara.html",
+     "title": "名詞 ＋ なら"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "持つ",
+   "ja": "<ruby>持<rt>も</rt></ruby>つ",
+   "kana": "もつ",
+   "romaji": "motsu",
+   "meaning": "拿、帶。持つ → 持った → 持って；「身上有帶」說 持っています，用的是持續的狀態",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-nara.html",
+     "title": "名詞 ＋ なら"
+    }
+   ],
+   "tags": [
+    "動詞"
+   ]
+  },
+  {
+   "text": "ピアノはひけません。でも、ギターならひけます。",
+   "ja": "ピアノは　<ruby>弾<rt>ひ</rt></ruby>けません。でも、ギターなら　<ruby>弾<rt>ひ</rt></ruby>けます。",
+   "kana": "ピアノは ひけません。でも、ギターなら ひけます。",
+   "romaji": "piano wa hikemasen. demo, gitaa nara hikemasu.",
+   "meaning": "鋼琴我不會彈，不過吉他的話我會",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-nara.html",
+     "title": "名詞 ＋ なら"
+    }
+   ],
+   "grammar": [
+    "2026-12-23-nara"
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "午前はあいていません。午後ならあいています。",
+   "ja": "<ruby>午<rt>ご</rt>前<rt>ぜん</rt></ruby>は　<ruby>開<rt>あ</rt></ruby>いていません。<ruby>午<rt>ご</rt>後<rt>ご</rt></ruby>なら　<ruby>開<rt>あ</rt></ruby>いています。",
+   "kana": "ごぜんは あいていません。ごごなら あいています。",
+   "romaji": "gozen wa aite imasen. gogo nara aite imasu.",
+   "meaning": "上午沒有開，下午的話有開",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-nara.html",
+     "title": "名詞 ＋ なら"
+    }
+   ],
+   "grammar": [
+    "2026-12-23-nara"
+   ],
+   "tags": [
+    "問候・句型",
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "お茶はありません。水ならあります。",
+   "ja": "お<ruby>茶<rt>ちゃ</rt></ruby>は　ありません。<ruby>水<rt>みず</rt></ruby>なら　あります。",
+   "kana": "おちゃは ありません。みずなら あります。",
+   "romaji": "ocha wa arimasen. mizu nara arimasu.",
+   "meaning": "沒有茶，水的話有",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-nara.html",
+     "title": "名詞 ＋ なら"
+    }
+   ],
+   "grammar": [
+    "2026-12-23-nara"
+   ],
+   "tags": [
+    "問候・句型",
+    "食物"
+   ]
+  },
+  {
+   "text": "味噌汁なら作れます。時々作ります。",
+   "ja": "<ruby>味<rt>み</rt>噌<rt>そ</rt>汁<rt>しる</rt></ruby>なら　<ruby>作<rt>つく</rt></ruby>れます。<ruby>時々<rt>ときどき</rt></ruby>　<ruby>作<rt>つく</rt></ruby>ります。",
+   "kana": "みそしるなら つくれます。ときどき つくります。",
+   "romaji": "misoshiru nara tsukuremasu. tokidoki tsukurimasu.",
+   "meaning": "味噌湯的話我會做，有時候會煮 — 後面再補一句多常做，回答就更完整",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-nara.html",
+     "title": "名詞 ＋ なら"
+    }
+   ],
+   "grammar": [
+    "2026-12-23-nara"
+   ],
+   "tags": [
+    "問候・句型",
+    "食物"
+   ]
+  },
   {
    "text": "箸が。",
    "ja": "<ruby>箸<rt>はし</rt></ruby>",
@@ -8252,6 +9247,11 @@
      "date": "2026-10-28",
      "href": "lessons/2026-10-28-te-iru-meishi.html",
      "title": "〜ている＋名詞"
+    },
+    {
+     "date": "2026-12-23",
+     "href": "lessons/2026-12-23-nara.html",
+     "title": "名詞 ＋ なら"
     }
    ],
    "tags": [

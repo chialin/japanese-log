@@ -74,3 +74,12 @@ test('對不上時回傳 null（熟字訓）', () => {
 test('字典沒有該漢字時回傳 null', () => {
   assert.equal(align('龘', 'とう', DICT), null);
 });
+
+test('align：接頭形訓讀（こ-）去掉結尾橫線後對得上', () => {
+  const d = {
+    小: { on: ['ショウ'], kun: ['ちい.さい', 'こ-', 'お-', 'さ-'] },
+    葱: { on: ['ソウ'], kun: ['ねぎ'] },
+  };
+  assert.deepEqual(align('小', 'こ', d), [{ ch: '小', reading: 'こ', type: 'kun' }]);
+  assert.deepEqual(align('小葱', 'こねぎ', d).map((s) => s.reading), ['こ', 'ねぎ']);
+});

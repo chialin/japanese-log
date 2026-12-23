@@ -25,8 +25,8 @@ export function readingVariants(r) {
   return [...out];
 }
 
-/** 去掉 KANJIDIC 訓讀標記：'あ.う' → 'あ'、'-び' → 'び' */
-const stripKun = (k) => k.replace(/^-/, '').split('.')[0];
+/** 去掉 KANJIDIC 訓讀標記：'あ.う' → 'あ'、'-び' → 'び'、'こ-' → 'こ' */
+const stripKun = (k) => k.replace(/^-|-$/g, '').split('.')[0];
 
 function candidates(ch, dict) {
   const entry = dict[ch];

@@ -21,7 +21,7 @@ There is no build, lint, or test step. Development workflow:
 ```
 index.html                       ← 首頁：calendar + log（棕色主題）
 shared.css                       ← 全站共用元件樣式（masthead/word-item/play-btn/...）
-grammar.html                     ← 文法書：66 篇文法課照學習順序排成十一章＋附錄，最後一段「還沒學的文法」是手寫清單（青碧，手寫）
+grammar.html                     ← 文法書：73 篇文法課照學習順序排成十一章＋附錄，最後一段「還沒學的文法」是手寫清單（青碧，手寫）
 kamoku.html                      ← 課程：文法課以外的課分成五部（棕橘，手寫）
 kioku.html                       ← 日語單字記憶法：精選單字入口＋全站記憶貼紙＋我的筆記（產物，build-kioku.mjs 產生，從 kamoku.html 的入口卡進去）
 kioku/<slug>.html                ← 一個字一頁的單字記憶法頁（產物，資料在 data/kioku-share.json），給分享和搜尋用

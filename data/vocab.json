@@ -1,6 +1,363 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "words": [
+  {
+   "text": "なにか頼みましたか？",
+   "ja": "<ruby>何<rt>なに</rt></ruby>か　<ruby>頼<rt>たの</rt></ruby>みましたか？",
+   "kana": "なにか たのみましたか？",
+   "romaji": "nanika tanomimashita ka?",
+   "meaning": "有點什麼嗎？ — 在餐廳裡是問點餐，其他場合也可以是「有拜託什麼事嗎」",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-24",
+     "href": "lessons/2026-12-24-nanika.html",
+     "title": "なにか〜ましたか"
+    }
+   ],
+   "grammar": [
+    "2026-12-24-nanika"
+   ],
+   "tags": [
+    "問候・句型",
+    "動詞"
+   ]
+  },
+  {
+   "text": "なにか気になりましたか？",
+   "ja": "<ruby>何<rt>なに</rt></ruby>か　<ruby>気<rt>き</rt></ruby>になりましたか？",
+   "kana": "なにか きになりましたか？",
+   "romaji": "nanika ki ni narimashita ka?",
+   "meaning": "有什麼讓你在意、好奇的嗎？",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-24",
+     "href": "lessons/2026-12-24-nanika.html",
+     "title": "なにか〜ましたか"
+    }
+   ],
+   "grammar": [
+    "2026-12-24-nanika"
+   ],
+   "tags": [
+    "問候・句型",
+    "動詞"
+   ]
+  },
+  {
+   "text": "なにか食べましたか？",
+   "ja": "<ruby>何<rt>なに</rt></ruby>か　<ruby>食<rt>た</rt></ruby>べましたか？",
+   "kana": "なにか たべましたか？",
+   "romaji": "nanika tabemashita ka?",
+   "meaning": "有吃點什麼嗎？",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-24",
+     "href": "lessons/2026-12-24-nanika.html",
+     "title": "なにか〜ましたか"
+    }
+   ],
+   "grammar": [
+    "2026-12-24-nanika"
+   ],
+   "tags": [
+    "問候・句型",
+    "食物",
+    "動詞"
+   ]
+  },
+  {
+   "text": "なにか買いましたか？",
+   "ja": "<ruby>何<rt>なに</rt></ruby>か　<ruby>買<rt>か</rt></ruby>いましたか？",
+   "kana": "なにか かいましたか？",
+   "romaji": "nanika kaimashita ka?",
+   "meaning": "有買什麼嗎？",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-24",
+     "href": "lessons/2026-12-24-nanika.html",
+     "title": "なにか〜ましたか"
+    }
+   ],
+   "grammar": [
+    "2026-12-24-nanika"
+   ],
+   "tags": [
+    "問候・句型",
+    "購物",
+    "動詞"
+   ]
+  },
+  {
+   "text": "なにか飲みますか？",
+   "ja": "<ruby>何<rt>なに</rt></ruby>か　<ruby>飲<rt>の</rt></ruby>みますか？",
+   "kana": "なにか のみますか？",
+   "romaji": "nanika nomimasu ka?",
+   "meaning": "要喝點什麼嗎？ — 句尾換成 ますか，問的是接下來要不要",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-24",
+     "href": "lessons/2026-12-24-nanika.html",
+     "title": "なにか〜ましたか"
+    }
+   ],
+   "grammar": [
+    "2026-12-24-nanika"
+   ],
+   "tags": [
+    "問候・句型",
+    "食物",
+    "動詞"
+   ]
+  },
+  {
+   "text": "はい、ビールを頼みました。",
+   "ja": "はい、ビールを　<ruby>頼<rt>たの</rt></ruby>みました。",
+   "kana": "はい、ビールを たのみました。",
+   "romaji": "hai, biiru o tanomimashita.",
+   "meaning": "有，我點了啤酒",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-24",
+     "href": "lessons/2026-12-24-nanika.html",
+     "title": "なにか〜ましたか"
+    }
+   ],
+   "grammar": [
+    "2026-12-24-nanika"
+   ],
+   "tags": [
+    "食物",
+    "動詞"
+   ]
+  },
+  {
+   "text": "いいえ、まだなにも頼んでいません。",
+   "ja": "いいえ、まだ　<ruby>何<rt>なに</rt></ruby>も　<ruby>頼<rt>たの</rt></ruby>んでいません。",
+   "kana": "いいえ、まだ なにも たのんでいません。",
+   "romaji": "iie, mada nani mo tanonde imasen.",
+   "meaning": "沒有，我還什麼都沒點",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-24",
+     "href": "lessons/2026-12-24-nanika.html",
+     "title": "なにか〜ましたか"
+    }
+   ],
+   "grammar": [
+    "2026-12-24-nanika"
+   ],
+   "tags": [
+    "問候・句型",
+    "動詞"
+   ]
+  },
+  {
+   "text": "このケーキが気になりました。",
+   "ja": "このケーキが　<ruby>気<rt>き</rt></ruby>になりました。",
+   "kana": "このケーキが きになりました。",
+   "romaji": "kono keeki ga ki ni narimashita.",
+   "meaning": "我對這個蛋糕有興趣 — 讓你在意的東西後面接 が",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-24",
+     "href": "lessons/2026-12-24-nanika.html",
+     "title": "なにか〜ましたか"
+    }
+   ],
+   "grammar": [
+    "2026-12-24-nanika"
+   ],
+   "tags": [
+    "食物",
+    "動詞"
+   ]
+  },
+  {
+   "text": "ラーメンを注文しました。",
+   "ja": "ラーメンを　<ruby>注<rt>ちゅう</rt>文<rt>もん</rt></ruby>しました。",
+   "kana": "ラーメンを ちゅうもんしました。",
+   "romaji": "raamen o chuumon shimashita.",
+   "meaning": "我點了拉麵 — 換成 頼みました 也可以",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-24",
+     "href": "lessons/2026-12-24-nanika.html",
+     "title": "なにか〜ましたか"
+    }
+   ],
+   "grammar": [
+    "2026-12-24-nanika"
+   ],
+   "tags": [
+    "食物",
+    "動詞"
+   ]
+  },
+  {
+   "text": "ネットで靴を注文しました。",
+   "ja": "ネットで　<ruby>靴<rt>くつ</rt></ruby>を　<ruby>注<rt>ちゅう</rt>文<rt>もん</rt></ruby>しました。",
+   "kana": "ネットで くつを ちゅうもんしました。",
+   "romaji": "netto de kutsu o chuumon shimashita.",
+   "meaning": "我在網路上訂了鞋子 — 網購多半用 注文する",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-24",
+     "href": "lessons/2026-12-24-nanika.html",
+     "title": "なにか〜ましたか"
+    }
+   ],
+   "grammar": [
+    "2026-12-24-nanika"
+   ],
+   "tags": [
+    "購物",
+    "動詞"
+   ]
+  },
+  {
+   "text": "友達に仕事を頼みました。",
+   "ja": "<ruby>友<rt>とも</rt>達<rt>だち</rt></ruby>に　<ruby>仕<rt>し</rt>事<rt>ごと</rt></ruby>を　<ruby>頼<rt>たの</rt></ruby>みました。",
+   "kana": "ともだちに しごとを たのみました。",
+   "romaji": "tomodachi ni shigoto o tanomimashita.",
+   "meaning": "我拜託朋友幫忙工作 — 拜託的對象後面接 に，這句不能換成 注文しました",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-24",
+     "href": "lessons/2026-12-24-nanika.html",
+     "title": "なにか〜ましたか"
+    }
+   ],
+   "grammar": [
+    "2026-12-24-nanika"
+   ],
+   "tags": [
+    "學校・工作",
+    "動詞"
+   ]
+  },
+  {
+   "text": "これは頼んでいません。",
+   "ja": "これは　<ruby>頼<rt>たの</rt></ruby>んでいません。",
+   "kana": "これは たのんでいません。",
+   "romaji": "kore wa tanonde imasen.",
+   "meaning": "這個我沒有點 — 店員送錯餐的時候用",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-24",
+     "href": "lessons/2026-12-24-nanika.html",
+     "title": "なにか〜ましたか"
+    }
+   ],
+   "grammar": [
+    "2026-12-24-nanika"
+   ],
+   "tags": [
+    "問候・句型",
+    "食物",
+    "動詞"
+   ]
+  },
+  {
+   "text": "なにか",
+   "ja": "<ruby>何<rt>なに</rt></ruby>か",
+   "kana": "なにか",
+   "romaji": "nanika",
+   "meaning": "某個東西、什麼。聊天時也會說成 なんか（nanka）",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-24",
+     "href": "lessons/2026-12-24-nanika.html",
+     "title": "なにか〜ましたか"
+    }
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "頼む",
+   "ja": "<ruby>頼<rt>たの</rt></ruby>む",
+   "kana": "たのむ",
+   "romaji": "tanomu",
+   "meaning": "拜託；點餐。頼む → 頼んだ → 頼んで（tanomu → tanonda → tanonde）",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-24",
+     "href": "lessons/2026-12-24-nanika.html",
+     "title": "なにか〜ましたか"
+    }
+   ],
+   "tags": [
+    "動詞"
+   ]
+  },
+  {
+   "text": "注文",
+   "ja": "<ruby>注<rt>ちゅう</rt>文<rt>もん</rt></ruby>",
+   "kana": "ちゅうもん",
+   "romaji": "chuumon",
+   "meaning": "點餐、訂單。注文する → 注文した → 注文して（chuumon suru → chuumon shita → chuumon shite）",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-24",
+     "href": "lessons/2026-12-24-nanika.html",
+     "title": "なにか〜ましたか"
+    }
+   ],
+   "tags": [
+    "購物",
+    "動詞"
+   ]
+  },
+  {
+   "text": "気になる",
+   "ja": "<ruby>気<rt>き</rt></ruby>になる",
+   "kana": "きになる",
+   "romaji": "ki ni naru",
+   "meaning": "在意、好奇、有興趣。気になる → 気になった → 気になって（ki ni naru → ki ni natta → ki ni natte）",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-24",
+     "href": "lessons/2026-12-24-nanika.html",
+     "title": "なにか〜ましたか"
+    }
+   ],
+   "tags": [
+    "動詞"
+   ]
+  },
   {
    "text": "寒くて、早く起きました。",
    "ja": "<ruby>寒<rt>さむ</rt></ruby>くて、<ruby>早<rt>はや</rt></ruby>く　<ruby>起<rt>お</rt></ruby>きました。",

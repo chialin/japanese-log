@@ -16,7 +16,7 @@
 //
 // 2026-12-15 起預設用 Azure（ja-JP-MayuNeural），音檔放 Cloudflare R2，不進 git：
 //   audio/ 只是本機快取（.gitignore），生完跑 node scripts/upload-audio.mjs 上傳。
-//   Azure 金鑰：local/azure-tts.env 的 AZURE_KEY_REF（1Password 位置）＋ AZURE_REGION，用 op read 取。
+//   Azure 金鑰：~/.config/nihongo/azure-tts.env（舊位置 local/azure-tts.env 也可以）的 AZURE_KEY_REF（1Password 位置）＋ AZURE_REGION，用 op read 取。
 //   免費方案有每分鐘請求上限，一次一句、句間隔 3.2 秒，429 會等待重試。
 //   設計見 docs/superpowers/specs/2026-12-15-audio-azure-r2-design.md
 //
@@ -31,14 +31,15 @@
 //   node scripts/generate-audio.mjs --speaker 16       # 換角色（例：store-phrasebook 用九州そら 16）
 //   node scripts/generate-audio.mjs --list-speakers    # 列出所有可選角色
 //   node scripts/generate-audio.mjs --force            # 強制重新生成（即使 cache 已存在）
-//   node scripts/generate-audio.mjs --from-json local/kaiwa --out local/kaiwa/audio
+//   node scripts/generate-audio.mjs --from-json ../fukushuu/kaiwa --out ../fukushuu/kaiwa/audio
 //       # 不掃 HTML，改讀資料夾裡每個 *.json 的 items[].text（有 audioText 就用 audioText），
-//       # 輸出到 --out。給私人 repo local/ 的會話句子用，音檔不進公開的 audio/。
+//       # 輸出到 --out。給私人的複習 repo 的會話句子用，音檔不進公開的 audio/。
 
 import { readFile, writeFile, mkdir, readdir, access, unlink } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { spawn, execFileSync } from 'node:child_process';
 import path from 'node:path';
+import { homedir } from 'node:os';
 
 // 用 127.0.0.1 而非 localhost：Node fetch 會把 localhost 解析成 IPv6 ::1，
 // 但 VOICEVOX engine 只監聽 IPv4，會導致連線失敗。
@@ -62,10 +63,17 @@ if (!['azure', 'voicevox'].includes(ENGINE_NAME)) { console.error('--engine 只�
 
 // ── Azure ────────────────────────────────
 let AZ = null; // { key, region }，只放記憶體
+// 設定檔的位置：先看 AZURE_TTS_ENV，再看 ~/.config/nihongo/，最後是舊位置 local/
+async function findAzureEnv() {
+  const files = [process.env.AZURE_TTS_ENV, path.join(homedir(), '.config/nihongo/azure-tts.env'), path.join(ROOT, 'local/azure-tts.env')].filter(Boolean);
+  for (const f of files) if (await access(f).then(() => true, () => false)) return f;
+  throw new Error(`找不到 azure-tts.env，找過：${files.join('、')}`);
+}
 async function azureInit() {
-  const env = Object.fromEntries((await readFile(path.join(ROOT, 'local/azure-tts.env'), 'utf8'))
+  const file = await findAzureEnv();
+  const env = Object.fromEntries((await readFile(file, 'utf8'))
     .split('\n').map(l => l.match(/^\s*([A-Z_]+)\s*=\s*'?([^']*?)'?\s*$/)).filter(Boolean).map(m => [m[1], m[2]]));
-  if (!/^[a-z0-9]+$/.test(env.AZURE_REGION || '')) throw new Error('local/azure-tts.env 的 AZURE_REGION 不對');
+  if (!/^[a-z0-9]+$/.test(env.AZURE_REGION || '')) throw new Error('azure-tts.env 的 AZURE_REGION 不對');
   const key = execFileSync('op', ['read', env.AZURE_KEY_REF], { encoding: 'utf8' }).trim();
   if (!key) throw new Error('1Password 沒有拿到 Azure 金鑰');
   AZ = { key, region: env.AZURE_REGION };

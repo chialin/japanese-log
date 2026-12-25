@@ -14,3 +14,6 @@ node_modules/
 # 音檔放 Cloudflare R2（2026-12-15 起），本機 audio/ 只是快取，見 scripts/upload-audio.mjs
 /audio/
 .wrangler/
+
+# 私人的複習 repo（舊位置），不能跟網站一起 commit
+/local/

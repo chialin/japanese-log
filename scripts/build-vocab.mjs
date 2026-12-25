@@ -5,7 +5,7 @@
 // JS 生成卡片的頁面（數字、日にち）登記在 data/vocab-extra.json。
 // 文法標籤 grammar：文法書 grammar.html 收錄的課裡，沒有詞性（.word-pos）的卡＝例句或變化練習，
 // 自動標上那一課的檔名（去掉 .html）；有詞性的是那一課順便教的新字，不貼。
-// 卡片上有 data-grammar 就改用它（補標其他課的句子、或修正自動標錯的）。規則見 docs/adr/0001。
+// 卡片上有 data-grammar 就改用它（補標其他課的句子、或修正自動標錯的）。規則見複習 repo 的 docs/adr/0001。
 // form：sentence（完整句子，複習出成作文題）／phrase（片語）／word（單字）。有詞性的卡是 word，
 // 其他卡看 data-kind；兩個都沒有的列警告（新課要補，見 docs/adr/0002）。
 // 用法：寫完新課程後 `node scripts/build-vocab.mjs`，產物一起 commit。

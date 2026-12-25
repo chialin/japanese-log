@@ -29,4 +29,4 @@ date: 2026-12-12
 
 - 作文題從 269 句變成 929 句（含會話課），練組句的題目多了三倍。已經練過、換到作文的三題，下次作答時跟著換。
 - 新課的例句卡要記得標 `data-kind`，`build-vocab.mjs` 會提醒。
-- 取代 [ADR 0001](0001-review-strategy-leitner-grammar-tags.md) 的「句子判定」那一列。
+- 取代 複習 repo 的 ADR 0001 的「句子判定」那一列。

@@ -21,7 +21,7 @@ There is no build, lint, or test step. Development workflow:
 ```
 index.html                       ← 首頁：calendar + log（棕色主題）
 shared.css                       ← 全站共用元件樣式（masthead/word-item/play-btn/...）
-grammar.html                     ← 文法書：73 篇文法課照學習順序排成十一章＋附錄，最後一段「還沒學的文法」是手寫清單（青碧，手寫）
+grammar.html                     ← 文法書：74 篇文法課照學習順序排成十一章＋附錄，最後一段「還沒學的文法」是手寫清單（青碧，手寫）
 kamoku.html                      ← 課程：文法課以外的課分成五部（棕橘，手寫）
 kioku.html                       ← 日語單字記憶法：精選單字入口＋全站記憶貼紙＋我的筆記（產物，build-kioku.mjs 產生，從 kamoku.html 的入口卡進去）
 kioku/<slug>.html                ← 一個字一頁的單字記憶法頁（產物，資料在 data/kioku-share.json），給分享和搜尋用
@@ -76,7 +76,7 @@ Scarlett 在對話裡講自己的記法時（例如「借りる 我都想成…�
 - **屬於某一課**→ 照〈記憶小撇步 `.mnemonic`〉的規則寫成貼紙，放進那一課（台語線索紅、其他藍）。
 - **不屬於任何一課**（整體的心得、跨很多課的規律）→ 寫進 `data/my-notes.html`，會出現在 kioku.html 最上面的「我的筆記」。
   標題寫「我的筆記 — …（日期）」。
-- 兩種都公開在網站上；提到真實的人等私人內容才放 `local/`。寫完跑 `build-all.sh`。
+- 兩種都公開在網站上；提到真實的人等私人內容才放私人的複習 repo。寫完跑 `build-all.sh`。
 
 #### 單字記憶法頁 kioku/<slug>.html（2026-12-15 起）
 
@@ -225,16 +225,14 @@ canonical 會指回 `xxx.html` 且不進 sitemap。
 （比對 `.cache/og/<slug>.html`），整批重出加 `--force`。產物要一起 commit。
 這些頁的描述也不是取副標，是 `wordDescription()` 組的「字（讀音，romaji）是『意思』。記法。」＋貼紙內文，約 120 字。
 
-### 複習系統（2026-11-09 起）
+### 複習系統（2026-11-09 起，2026-12-25 起是獨立專案）
 
-補充 Duolingo 的每日複習，一律在複習 app 裡做（Mac app 和手機版，2026-12-23 起不在對話裡出題）。整理會話、整理街拍、處理回報、改 app 的做法寫在 `fukushuu` skill 裡。
-- 題庫直接讀 `data/vocab.json`：卡片標 `data-kind="sentence"` 的句子進「瞬間作文」，片語和單字進「単語」（[ADR 0002](docs/adr/0002-card-kind-sentence-phrase-word.md)）；`review.mjs mastery` 照文法書的章算每個文法練到哪了。新課跑完 `build-vocab` 就自動進題庫。
-- Native Camp 自由會話（2026-11-14 起）：課前用 [kaiwa-junbi.html](kaiwa-junbi.html) 的工作表準備，下課後她貼聊天室紀錄，
-  照 `fukushuu` skill 第 1 節整理成 `local/kaiwa/*.json`，音檔用 `generate-audio.mjs --from-json local/kaiwa --out local/kaiwa/audio`
-  放在私人 repo，題庫自動併進來。做法的研究見 [docs/research/2026-11-14-native-camp-free-talk.md](docs/research/2026-11-14-native-camp-free-talk.md)。
-- 排程、連續天數由 `local/review/review.mjs` 計算（Leitner 七格 1・3・7・14・30・60・120 天、答錯退兩格、每天新題 8 題；當天答滿 10 題算有練；規則來由見 [ADR 0001](docs/adr/0001-review-strategy-leitner-grammar-tags.md)），
-  紀錄在 `local/review/state.json`。`local/` 是獨立的私人 git repo，**不會部署**。
-- `local/` 的 remote 是 private 的 `chialin/japanese-log-local`（2026-11-12 建立）。iPhone 上用手機版練，紀錄先存在雲端資料庫，Mac app 打開時合併進 `state.json`。雲端 session 要整理會話或改 app 時，才把它 clone／pull 到 `local/`。
+複習 app（Mac 和手機版）、作答紀錄、會話句子都在私人 repo `chialin/japanese-log-local`（之後改名 `fukushuu`），跟這個 repo 並排放。
+app 只讀這裡的 `data/vocab.json`、`js/book-data.js`、`grammar.html` 和本機的 `audio/`，**改這幾個檔案的格式前先確認 app 還讀得到**。
+- 她說「複習」「考我」「整理會話」「整理街拍」「處理回報」，或要改 app 時，讀那個 repo 的 `.claude/skills/fukushuu/SKILL.md` 照做。
+  位置是 `../fukushuu`、`../japanese-log-local`，Mac 還沒搬資料夾前是 `local/`。
+- 新課跑完 `build-vocab` 就會進題庫：標 `data-kind="sentence"` 的句子進作文，片語和單字進單字（[ADR 0002](docs/adr/0002-card-kind-sentence-phrase-word.md)）。
+- 會話課前用 [kaiwa-junbi.html](kaiwa-junbi.html) 的工作表準備，研究見 [docs/research/2026-11-14-native-camp-free-talk.md](docs/research/2026-11-14-native-camp-free-talk.md)。
 
 ### TTS — Azure Mayu 預生 mp3，放 Cloudflare R2（2026-12-15 起）＋ speechSynthesis（fallback）
 
@@ -246,7 +244,7 @@ canonical 會指回 `xxx.html` 且不進 sitemap。
 **新增／更新教材發音的工作流：**
 1. 可發音元素照舊帶 `data-text="<日文>"`（kanji+kana 混寫即可）。
 2. 跑 `node scripts/generate-audio.mjs`：掃全站 `data-text`，增量生成 `audio/<sha256-16>.mp3`。
-   金鑰從 1Password 拿（`local/azure-tts.env` 只寫位置與區域），會跳 1Password 授權。
+   金鑰從 1Password 拿（`~/.config/nihongo/azure-tts.env` 只寫位置與區域，舊位置 `local/azure-tts.env` 也讀得到），會跳 1Password 授權。
    免費方案每分鐘最多 20 次請求，腳本一句隔 3.2 秒；新課幾十句約兩三分鐘。
 3. 跑 `node scripts/upload-audio.mjs` 上傳新檔到 R2（只傳沒傳過的，記在 `.cache/audio-uploaded-mayu.txt`）。
    需要先 `npx wrangler login` 過一次。**上傳完才 push 課程頁**，不然線上會退回機器音。
@@ -476,7 +474,7 @@ SVG 是寫死在頁面裡的靜態圖，樣式只寫在那一頁的 `<style>`。
 複習 app 照這個出題：句子出作文題（組句、打整句），其他出單字題。沒標的卡 `build-vocab.mjs` 會列警告。
 例：`<div class="word-item" data-kind="sentence" data-text="昨日、寿司を食べた">`。
 ⚠️ 詞性也是**文法標籤**的依據（2026-12-12 起）：文法書收錄的課裡，沒有 `.word-pos` 的卡會被 `build-vocab.mjs` 當成例句或變化練習，
-自動標上那一課的文法，給複習 app 算文法熟練度（見 [ADR 0001](docs/adr/0001-review-strategy-leitner-grammar-tags.md)）。
+自動標上那一課的文法，給複習 app 算文法熟練度（見複習 repo 的 ADR 0001）。
 所以文法課的新字一定要標詞性，否則會被算進文法；別的課裡練到某個文法的句子，可以在卡上加 `data-grammar="2026-12-08-shi-shi"`（文法課檔名去掉 .html，多個用空白隔開）手動補標。
 2026-11-22 已用 Sudachi 斷詞＋人工校對，把全站舊頁的單字卡一次補齊（句子、片語、「名詞＋です」的卡片沒有標）。
 範例見 [tari-tari](lessons/2026-11-19-tari-tari.html)。

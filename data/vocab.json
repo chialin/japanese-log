@@ -427,7 +427,7 @@
    "ja": "<ruby>重<rt>かさ</rt></ruby>ねる",
    "kana": "かさねる",
    "romaji": "kasaneru",
-   "meaning": "疊起來。重ねる → 重ねた；同一個 重 在 重い（おもい）裡唸 おも，意思是「重」",
+   "meaning": "疊起來。重ねる → 重ねた",
    "kind": "word",
    "form": "word",
    "lessons": [
@@ -439,6 +439,26 @@
    ],
    "tags": [
     "動詞"
+   ]
+  },
+  {
+   "text": "じゅうばこ",
+   "ja": "<ruby>重<rt>じゅう</rt>箱<rt>ばこ</rt></ruby>",
+   "kana": "じゅうばこ",
+   "romaji": "juubako",
+   "meaning": "裝年菜的疊層盒，一層一層疊起來。箱 單獨唸 はこ，接在後面變成 ばこ",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "食物",
+    "生活雜貨"
    ]
   },
   {

@@ -197,10 +197,9 @@ Calendar 會自動重算——`data-date` 提供即可，新月份不必動 cale
 > 更新 `data/kanji-readings.json`（會連網下載 KANJIDIC2）。腳本會列出查無讀音的字。
 
 **Step 7 — 主動問要不要複習**：課程頁做完、`build-all.sh` 跑完、截完圖之後，
-**主動問 Scarlett「要不要現在複習？」**（不用等她開口）。她答應就直接打開 Mac app（2026-12-11 起）：
-`open ~/Applications/"Claude Apps"/複習.app`，不在對話裡出題。
-沒有 Mac app 的環境（iPhone 雲端 session）就給她手機版的連結：https://claude.ai/artifact/7PPdk1JnVvYyfipSHmKfcQ 。
-剛做好的課合併進 `main`、網站部署好之後，手機打開複習頁就會有新題，不用先開 Mac。
+**主動問 Scarlett「要不要現在複習？」**（不用等她開口）。她答應就給她複習的網址（2026-12-31 起，手機和 Mac 共用）：
+https://nihongo-fukushuu.chialin.me ，不在對話裡出題。
+剛做好的課合併進 `main`、網站部署好之後，打開複習頁就會有新題，不用先開 Mac。
 
 ### SEO（2026-12-15 起）
 
@@ -230,7 +229,7 @@ canonical 會指回 `xxx.html` 且不進 sitemap。
 
 ### 複習系統（2026-11-09 起，2026-12-25 起是獨立專案）
 
-複習 app（Mac 和手機版）、作答紀錄、會話句子都在私人 repo `chialin/nihongo-fukushuu`（2026-12-31 前叫 `japanese-log-local`），跟這個 repo 並排放。
+複習的網址是 https://nihongo-fukushuu.chialin.me ，作答紀錄在 Cloudflare 的資料庫。程式和會話句子在私人 repo `chialin/nihongo-fukushuu`（2026-12-31 前叫 `japanese-log-local`），跟這個 repo 並排放。
 app 只讀這裡的 `data/vocab.json`、`js/book-data.js`、`grammar.html` 和本機的 `audio/`，**改這幾個檔案的格式前先確認 app 還讀得到**。
 - 她說「複習」「考我」「整理會話」「整理街拍」「處理回報」，或要改 app 時，讀那個 repo 的 `.claude/skills/fukushuu/SKILL.md` 照做。
   位置是 `../nihongo-fukushuu`、`../japanese-log-local`（雲端 session 可能還用舊名稱），Mac 還沒搬資料夾前是 `local/`。

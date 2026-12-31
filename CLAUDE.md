@@ -261,14 +261,22 @@ app 只讀這裡的 `data/vocab.json`、`js/book-data.js`、`grammar.html` 和�
 - 換聲音：`--voice <Azure 聲音名>` 生成、`upload-audio.mjs --prefix <新資料夾>` 上傳、`js/tts.js` 的 `AUDIO_BASE` 換資料夾。
 - 舊的 VOICEVOX 還能用：`--engine voicevox`（短字補「。」與讀音比對只在 VOICEVOX 做）。
 
-**雲端 session（手機上的 Claude Code）做不出音檔**（2026-12-17 評估後決定不另外打通）：
-container 裡有 Node 和 ffmpeg，但拿不到 1Password 的 Azure 金鑰、連不到 Azure，也沒有 `wrangler login`，
-所以上面 2～3 步只能在 Mac 上跑。手機上做課的流程：
-1. 照常寫課程頁、跑 `build-all.sh`、commit，**只 push 到 `claude/...` 工作分支，不要合併進 `main`**
-   （合併了網站就會上線沒有音檔的頁面，新句子會退回機器音）。
-2. 做完時**主動提醒 Scarlett**：「這課的音檔還沒做，回 Mac 切到 `<分支名>`，跑
-   `node scripts/generate-audio.mjs` ＋ `node scripts/upload-audio.mjs`，聽過再合併進 `main`。」把分支名寫出來。
-3. `build-og.mjs` 在雲端找不到 Chrome 會警告並跳過，新增單字記憶法頁的字時，預覽圖也要回 Mac 再跑一次 `build-all.sh` 補上。
+**雲端 session（手機上的 Claude Code）用 `--cloud` 做音檔**（2026-12-31 起，不需要 1Password 和 wrangler）：
+合成和上傳都經過自己的發音服務（Cloudflare Worker，在複習 repo 的 `mcp-azure-tts/`），Azure 金鑰只存在那裡。
+通行碼存在雲端環境的 Network secrets，由代理補上，Claude 看不到，**也不要想辦法把它讀出來**。
+設定步驟在複習 repo 的 `machi/README.md`〈課程音檔 API〉。
+1. 照常寫課程頁、跑 `build-all.sh`、commit。
+2. 跑 `node scripts/generate-audio.mjs --cloud --dry-run` 看缺哪些，再跑 `node scripts/generate-audio.mjs --cloud` 生成並上傳，
+   不用跑 `upload-audio.mjs`。一句隔 3.2 秒，每天最多 500 句。
+3. push 到 `claude/...` 工作分支，請 Scarlett 在預覽網址聽過短字再合併進 `main`。唸錯就改 `data-text`（檔名會變）再跑一次；
+   這個模式不能覆寫或刪除線上的音檔。
+4. 列在 `data/accent-audio.json` 的句子要用 VOICEVOX，`--cloud` 會跳過並列出來，回 Mac 再做。
+5. 如果 `--cloud` 連不上或不認得通行碼，**只 push 到工作分支、不要合併**，把分支名告訴 Scarlett，回 Mac 做音檔。
+6. `build-og.mjs` 在雲端找不到 Chrome 會警告並跳過，新增單字記憶法頁的字時，預覽圖也要回 Mac 再跑一次 `build-all.sh` 補上。
+
+雲端做的音檔不會出現在 Mac 的 `audio/`。複習 app 要用時，在 Mac 跑 `node scripts/generate-audio.mjs --pull` 下載。
+
+**不要印出金鑰**：測試 1Password 或 Azure 時，不要跑會把金鑰輸出到畫面的指令（例如單獨跑 `op read`），只看成功或失敗。
 
 **單音不發音：** 單一假名（`data-text` 只有 1 個 kana）一律不生 mp3、也不綁 click→speak，
 kana 卡片純視覺對照。只有單字／句子（含外來語）才有發音。
@@ -536,6 +544,9 @@ SVG 是寫死在頁面裡的靜態圖，樣式只寫在那一頁的 `<style>`。
 [kanji.html](kanji.html) 是**產物，不要手改**——由 `node scripts/build-kanji.mjs` 從全站
 `<ruby>` 標音自動產生。課程頁的漢字徽章與頁尾「本課出現的漢字」由 `js/kanji-link.js`
 在執行期插入（掛在 `js/site-chrome.js` 上），**新頁不必做任何事**就會自己長出來。
+
+同一個漢字有好幾種唸法、想寫怎麼分辨時，手寫在 `data/kanji-notes.json`（字 → 標題、說明、每種唸法的例字、詳細說明的那一課），
+`build-kanji.mjs` 會把它放進漢字頁那個字的讀音上方。例：重。
 
 要讓一個漢字進入這個系統，唯一條件是**在課程頁用 `<ruby>` 標音**。內文裡沒標音的漢字不會被收。
 

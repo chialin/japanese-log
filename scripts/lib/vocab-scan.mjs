@@ -34,6 +34,14 @@ function field(chunk, ...classes) {
   return '';
 }
 
+// 講拍子的卡沒有 word-ja，只有一格一拍的 <div class="mora">：日文用 data-text，假名把每一格接起來
+function moraJa(chunk, text) {
+  const m = /<div class="mora">([\s\S]*?)<\/div>/.exec(chunk);
+  if (!m) return '';
+  const kana = [...m[1].matchAll(/<span[^>]*>([^<]*)<\/span>/g)].map((x) => x[1].trim()).join('');
+  return kana === text ? text : `<ruby>${text}<rt>${kana}</rt></ruby>`;
+}
+
 // 重音那一行整個 div：<div><span class="acc">…</span><span class="acc-note">…</span></div>
 function accentOf(chunk) {
   const m = /<div>\s*<span class="acc">[\s\S]*?<\/div>/.exec(chunk);
@@ -80,7 +88,7 @@ export function extractFromHtml(html) {
       dtMatch = /<button[^>]*data-text="([^"]*)"/.exec(chunk);
     }
     if (!dtMatch) continue;  // 無 data-text 則跳過（如參照卡）
-    push(dtMatch[1], field(chunk, 'word-ja'), field(chunk, 'word-romaji'),
+    push(dtMatch[1], field(chunk, 'word-ja') || moraJa(chunk, dtMatch[1]), field(chunk, 'word-romaji'),
       field(chunk, 'word-meaning'), 'word', accentOf(chunk), grammarOf(openTag),
       /class="word-pos"/.test(chunk), formOf(openTag));  // 有詞性＝本課的新字；沒有＝例句或變化練習
   }

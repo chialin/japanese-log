@@ -182,9 +182,12 @@ Calendar 會自動重算——`data-date` 提供即可，新月份不必動 cale
 
 **Step 6 — 跑 `scripts/build-all.sh`**：一次跑完 `build-kanji.mjs`（重新產生 `kanji.html`、
 `js/kanji-data.js`、`js/kanji-index.js`，掃全站 `<ruby>` 標音）＋ `build-vocab.mjs`（重新產生
-`js/vocab-data.js`、`data/vocab.json`，掃全站單字卡）＋ `build-book.mjs`（重新產生 `js/book-data.js`）＋ `build-kioku.mjs`（重新產生 `kioku.html`、`kioku/*.html`、`js/kioku-share-index.js`）＋ `build-seo.mjs`（見下方〈SEO〉），任一步失敗就中止。
+`js/vocab-data.js`、`data/vocab.json`，掃全站單字卡）＋ `check-vocab.mjs`（檢查 `data/vocab.json` 的格式）＋ `build-book.mjs`（重新產生 `js/book-data.js`）＋ `build-kioku.mjs`（重新產生 `kioku.html`、`kioku/*.html`、`js/kioku-share-index.js`）＋ `build-seo.mjs`（見下方〈SEO〉），任一步失敗就中止。
 跟 `generate-audio.mjs` 同性質——內容改了就要重跑，產物 kanji／vocab／book／kioku **一起跟這次的課程 commit**。
 （Anki 牌組功能已於 2026-11-23 移除，複習改用複習 app；要撈舊版看 `git log -- anki/`。）
+
+> `check-vocab.mjs` 失敗＝有卡片的日文、讀音、意思是空的，或 `<ruby>` 沒寫好、漢字沒標讀音，這種卡進了複習 app 題目會壞。
+> 照它列的課程頁改好再重跑。push 到 `main` 或開 PR 時，GitHub Actions 也會跑一次。
 
 > 新單字沒登記 tag 時，`build-vocab.mjs` 會列警告（沒 tag 的字仍會產出，只是 vocab.html
 > 篩選不到）。照警告把該字補進 `data/vocab-tags.json` 再重跑一次——tag 集合見該檔既有 15 類，
@@ -197,7 +200,7 @@ Calendar 會自動重算——`data-date` 提供即可，新月份不必動 cale
 **主動問 Scarlett「要不要現在複習？」**（不用等她開口）。她答應就直接打開 Mac app（2026-12-11 起）：
 `open ~/Applications/"Claude Apps"/複習.app`，不在對話裡出題。
 沒有 Mac app 的環境（iPhone 雲端 session）就給她手機版的連結：https://claude.ai/artifact/7PPdk1JnVvYyfipSHmKfcQ 。
-剛做好的課要先合併進 `main`、在 Mac 打開一次複習 app，新題才會出現在手機上。
+剛做好的課合併進 `main`、網站部署好之後，手機打開複習頁就會有新題，不用先開 Mac。
 
 ### SEO（2026-12-15 起）
 

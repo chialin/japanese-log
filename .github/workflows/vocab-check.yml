@@ -1,0 +1,15 @@
+# 確認複習 app 用的題庫 data/vocab.json 格式正確。失敗時 GitHub 會寄信，照紀錄裡列的課程頁修。
+name: 題庫格式檢查
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/check-vocab.mjs
+      - run: node --test scripts/test/*.test.mjs

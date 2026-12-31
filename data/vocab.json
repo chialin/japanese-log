@@ -385,7 +385,7 @@
    ]
   },
   {
-   "text": "箱をみっつ重ねます。",
+   "text": "箱をみっつ、かさねます。",
    "ja": "<ruby>箱<rt>はこ</rt></ruby>を　<ruby>三<rt>みっ</rt></ruby>つ　<ruby>重<rt>かさ</rt></ruby>ねます。",
    "kana": "はこを みっつ かさねます。",
    "romaji": "hako o mittsu kasanemasu.",
@@ -423,7 +423,7 @@
    ]
   },
   {
-   "text": "重ねる",
+   "text": "かさねる",
    "ja": "<ruby>重<rt>かさ</rt></ruby>ねる",
    "kana": "かさねる",
    "romaji": "kasaneru",

@@ -915,3 +915,12 @@ a.rs-old:hover { background: #f6ead2; }
   align-self: flex-end; min-height: 44px; padding: 0 6px; border: none; background: none; cursor: pointer;
   color: var(--accent); font-size: 14px; text-decoration: underline;
 }
+
+/* 漢字頁：手寫的唸法說明（data/kanji-notes.json） */
+.knote { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; padding: 14px 16px; margin: 14px 0; font-size: 14px; line-height: 1.8; color: var(--ink-soft); }
+.knote p { margin: 4px 0 8px; }
+.knote a { color: var(--accent); }
+.knote-row { display: grid; grid-template-columns: 4.5em 1fr; gap: 10px; padding: 8px 0; border-top: 1px dashed var(--line); }
+.knote-rd { font-family: 'Klee One', 'Shippori Mincho', serif; font-size: 19px; color: var(--accent); }
+.knote-when { font-size: 13px; color: var(--ink-mute); }
+.knote-word b { font-family: 'Klee One', 'Shippori Mincho', serif; font-size: 17px; color: var(--ink); }

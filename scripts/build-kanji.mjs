@@ -17,6 +17,13 @@ const dict = JSON.parse(await readFile('data/kanji-readings.json', 'utf8'));
 const records = await scanAll();
 const data = buildKanjiData(records, dict);
 
+// 手寫的唸法說明（data/kanji-notes.json），顯示在漢字頁那個字的讀音上方
+const notes = JSON.parse(await readFile('data/kanji-notes.json', 'utf8'));
+for (const [ch, note] of Object.entries(notes)) {
+  if (data[ch]) data[ch].note = note;
+  else console.warn(`⚠️ kanji-notes.json 的「${ch}」還沒在任何一課出現，沒有放進漢字頁`);
+}
+
 const entries = Object.entries(data).sort((a, b) => b[1].days - a[1].days || a[0].localeCompare(b[0]));
 
 await mkdir('js', { recursive: true });

@@ -43,6 +43,19 @@
       (same ? `<br>同款收 ${esc(e.taigi.coda)} 的字：${esc(same)}` : '') + `</div>`;
   }
 
+  // data/kanji-notes.json 手寫的唸法說明
+  function noteCard(note) {
+    if (!note) return '';
+    const rows = note.rows.map((r) =>
+      `<div class="knote-row"><div class="knote-rd">${esc(r.reading)}</div><div>` +
+      `<div class="knote-when">${esc(r.when)}</div>` +
+      r.words.map(([w, kana, ro, zh]) =>
+        `<div class="knote-word"><b>${esc(w)}</b>（${esc(kana)}，<i>${esc(ro)}</i>）${esc(zh)}</div>`).join('') +
+      `</div></div>`).join('');
+    return `<div class="knote"><strong>${esc(note.title)}</strong><p>${esc(note.lead)}</p>${rows}` +
+      (note.lesson ? `<a href="${esc(note.lesson.href)}">${esc(note.lesson.title)} →</a>` : '') + `</div>`;
+  }
+
   function renderMissing(ch) {
     detail.innerHTML =
       `<div class="kcard">
@@ -71,6 +84,7 @@
             <div class="kcount">遇過 ${e.days} 天${Object.keys(e.on).length + Object.keys(e.kun).length ? ` · ${Object.keys(e.on).length + Object.keys(e.kun).length} 種讀音` : ''}</div>
           </div>
         </div>
+        ${noteCard(e.note)}
         ${Object.keys(e.on).length ? `<div class="klbl">— 音讀 · On —</div>${branchRows(e.on, 'on')}` : ''}
         ${Object.keys(e.kun).length ? `<div class="klbl">— 訓讀 · Kun —</div>${branchRows(e.kun, 'kun')}` : ''}
         ${e.other.length ? `<div class="klbl">— 其他（拆不開的讀法）—</div>

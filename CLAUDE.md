@@ -200,7 +200,7 @@ Calendar 會自動重算——`data-date` 提供即可，新月份不必動 cale
 **主動問 Scarlett「要不要現在複習？」**（不用等她開口）。她答應就直接打開 Mac app（2026-12-11 起）：
 `open ~/Applications/"Claude Apps"/複習.app`，不在對話裡出題。
 沒有 Mac app 的環境（iPhone 雲端 session）就給她手機版的連結：https://claude.ai/artifact/7PPdk1JnVvYyfipSHmKfcQ 。
-剛做好的課要先合併進 `main`、在 Mac 打開一次複習 app，新題才會出現在手機上。
+剛做好的課合併進 `main`、網站部署好之後，手機打開複習頁就會有新題，不用先開 Mac。
 
 ### SEO（2026-12-15 起）
 

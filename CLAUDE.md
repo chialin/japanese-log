@@ -230,10 +230,10 @@ canonical 會指回 `xxx.html` 且不進 sitemap。
 
 ### 複習系統（2026-11-09 起，2026-12-25 起是獨立專案）
 
-複習 app（Mac 和手機版）、作答紀錄、會話句子都在私人 repo `chialin/japanese-log-local`（之後改名 `fukushuu`），跟這個 repo 並排放。
+複習 app（Mac 和手機版）、作答紀錄、會話句子都在私人 repo `chialin/nihongo-fukushuu`（2026-12-31 前叫 `japanese-log-local`），跟這個 repo 並排放。
 app 只讀這裡的 `data/vocab.json`、`js/book-data.js`、`grammar.html` 和本機的 `audio/`，**改這幾個檔案的格式前先確認 app 還讀得到**。
 - 她說「複習」「考我」「整理會話」「整理街拍」「處理回報」，或要改 app 時，讀那個 repo 的 `.claude/skills/fukushuu/SKILL.md` 照做。
-  位置是 `../fukushuu`、`../japanese-log-local`，Mac 還沒搬資料夾前是 `local/`。
+  位置是 `../nihongo-fukushuu`、`../japanese-log-local`（雲端 session 可能還用舊名稱），Mac 還沒搬資料夾前是 `local/`。
 - 新課跑完 `build-vocab` 就會進題庫：標 `data-kind="sentence"` 的句子進作文，片語和單字進單字（[ADR 0002](docs/adr/0002-card-kind-sentence-phrase-word.md)）。
 - 會話課前用 [kaiwa-junbi.html](kaiwa-junbi.html) 的工作表準備，研究見 [docs/research/2026-11-14-native-camp-free-talk.md](docs/research/2026-11-14-native-camp-free-talk.md)。
 

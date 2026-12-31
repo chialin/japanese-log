@@ -24,7 +24,15 @@
 //   改用 VOICEVOX 照 kana（AquesTalk 記法，' 標在重音那一拍後面）唸，給講重音的課用。
 //   需要先開 VOICEVOX app。Azure 沒辦法指定日語重音，SSML phoneme 的標記實測沒有作用。
 //
+// 雲端模式（2026-12-31 起）：--cloud 給雲端的 Claude Code 用，不需要 1Password、wrangler。
+//   合成和上傳都交給自己的發音服務（Cloudflare Worker，在複習 repo 的 mcp-azure-tts/），Azure 金鑰只存在那裡。
+//   呼叫服務的通行碼存在雲端環境的 Network secrets，由代理在送出時補上，這支程式不讀也不帶任何金鑰。
+//   已經有哪些音檔是問服務，不看本機的 audio/；生完直接上傳，不用再跑 upload-audio.mjs。
+//
 // 用法：
+//   node scripts/generate-audio.mjs --cloud            # 雲端：生成並上傳線上還沒有的音檔
+//   node scripts/generate-audio.mjs --cloud --dry-run  # 雲端：只列出缺哪些，不生成
+//   node scripts/generate-audio.mjs --pull             # 把線上已有、本機沒有的音檔下載到 audio/（給 Mac 的複習 app）
 //   node scripts/generate-audio.mjs                    # Azure Mayu（預設）
 //   node scripts/generate-audio.mjs --voice ja-JP-NanamiNeural   # 換 Azure 聲音（R2 資料夾也要跟著換）
 //   node scripts/generate-audio.mjs --engine voicevox  # 改用 VOICEVOX（預設角色 波音リツ, id=9）
@@ -37,7 +45,7 @@
 
 import { readFile, writeFile, mkdir, readdir, access, unlink } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-import { spawn, execFileSync } from 'node:child_process';
+import { spawn, spawnSync, execFileSync } from 'node:child_process';
 import path from 'node:path';
 import { homedir } from 'node:os';
 
@@ -59,6 +67,15 @@ const SPEED = 1.0;
 const ENGINE_NAME = argAfter('--engine') || 'azure';
 const AZ_VOICE = argAfter('--voice') || 'ja-JP-MayuNeural';
 const AZ_GAP_MS = 3200;
+const CLOUD = args.includes('--cloud');
+const DRY_RUN = args.includes('--dry-run');
+const PULL = args.includes('--pull');
+const PUBLIC_BASE = 'https://audio.nihongo.chialin.me/mayu/';
+const SERVICE = (process.env.NIHONGO_AUDIO_SERVICE || 'https://nihongo-azure-tts-mcp.chialin-shr.workers.dev').replace(/\/$/, '');
+if (CLOUD && ['--from-json', '--out', '--force', '--engine', '--voice', '--speaker', '--list-speakers', '--pull'].some((f) => args.includes(f))) {
+  console.error('--cloud 只做網站的課程音檔，只能搭配 --dry-run'); process.exit(1);
+}
+if (DRY_RUN && !CLOUD) { console.error('--dry-run 只能搭配 --cloud'); process.exit(1); }
 if (!['azure', 'voicevox'].includes(ENGINE_NAME)) { console.error('--engine 只能是 azure 或 voicevox'); process.exit(1); }
 
 // ── Azure ────────────────────────────────
@@ -109,6 +126,77 @@ async function synthesizeAzure(text) {
     }
     throw new Error(`Azure ${res.status}`);
   }
+}
+
+// ── 雲端模式：發音服務 ─────────────────────
+// Node 的 fetch 要設 NODE_USE_ENV_PROXY=1 才會走代理，通行碼是代理補上的；沒設就帶著它重開自己。
+if (CLOUD && process.env.HTTPS_PROXY && process.env.NODE_USE_ENV_PROXY !== '1') {
+  const r = spawnSync(process.execPath, process.argv.slice(1), { stdio: 'inherit', env: { ...process.env, NODE_USE_ENV_PROXY: '1' } });
+  process.exit(r.status ?? 1);
+}
+
+async function service(method, route, body) {
+  for (let attempt = 1; ; attempt++) {
+    const res = await fetch(SERVICE + route, { method, body });
+    if (res.status === 429 && attempt < 6) {
+      const ra = parseInt(res.headers.get('retry-after') || '', 10);
+      await sleep((Number.isFinite(ra) ? ra : 10 * attempt) * 1000);
+      continue;
+    }
+    return res;
+  }
+}
+
+async function serviceError(res) {
+  const { error } = await res.json().catch(() => ({}));
+  return new Error(`發音服務 ${res.status}${error ? '：' + error : ''}`);
+}
+
+async function listOnline() {
+  let res;
+  try { res = await service('GET', '/audio/list'); }
+  catch (e) { throw new Error(`連不到發音服務 ${SERVICE}（${e.cause?.message || e.message}）。確認雲端環境的 Network secrets 有加這個網域`); }
+  if (res.status === 404) throw new Error('發音服務不認得通行碼，或還沒部署新版。設定步驟見複習 repo 的 machi/README.md');
+  if (!res.ok) throw await serviceError(res);
+  return new Set((await res.json()).files);
+}
+
+async function synthesizeCloud(text) {
+  const wait = azLast + AZ_GAP_MS - Date.now();
+  if (wait > 0) await sleep(wait);
+  azLast = Date.now();
+  const res = await service('POST', '/audio/speak', JSON.stringify({ text }));
+  if (!res.ok) throw await serviceError(res);
+  return { wav: Buffer.from(await res.arrayBuffer()), warning: null };
+}
+
+async function uploadCloud(filename, filepath) {
+  const res = await service('PUT', `/audio/file/${filename}`, await readFile(filepath));
+  if (!res.ok && res.status !== 409) throw await serviceError(res); // 409：線上已經有了
+}
+
+// ── --pull：下載線上已有的音檔 ─────────────
+async function pullMissing(texts) {
+  const names = [];
+  for (const text of texts.keys()) {
+    const f = hashText(text) + '.mp3';
+    if (!(await access(path.join(AUDIO_DIR, f)).then(() => true, () => false))) names.push(f);
+  }
+  let ok = 0, missing = 0, failed = 0, next = 0;
+  await Promise.all(Array.from({ length: 6 }, async () => {
+    while (next < names.length) {
+      const f = names[next++];
+      try {
+        const res = await fetch(PUBLIC_BASE + f);
+        if (res.status === 404) { missing++; continue; }
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        await writeFile(path.join(AUDIO_DIR, f), Buffer.from(await res.arrayBuffer()));
+        ok++;
+      } catch (e) { failed++; console.log(`✗ ${f} ${e.message}`); }
+    }
+  }));
+  console.log(`完成。下載: ${ok}, 線上也沒有: ${missing}, 失敗: ${failed}`);
+  if (failed) process.exitCode = 1;
 }
 
 // ── 1. ping engine ───────────────────────
@@ -337,8 +425,18 @@ console.log(`📝 ${texts.size} 句獨立文字（去重）`);
 
 await mkdir(AUDIO_DIR, { recursive: true });
 
+if (PULL) { await pullMissing(texts); process.exit(); }
+
+let online = null; // 雲端模式：線上已有的檔名
+if (CLOUD) {
+  try { online = await listOnline(); } catch (e) { console.error('❌ ' + e.message); process.exit(1); }
+  console.log(`☁️  線上已有 ${online.size} 個音檔`);
+}
+
 let generated = 0, skipped = 0, failed = 0;
 const readingWarnings = [];
+const needMac = []; // 指定重音的句子要用 Mac 上的 VOICEVOX
+let missingCount = 0;
 const total = texts.size;
 let i = 0;
 
@@ -347,7 +445,11 @@ for (const [text, files] of texts) {
   const filename = hashText(text) + '.mp3';
   const filepath = path.join(AUDIO_DIR, filename);
 
-  if (!force) {
+  if (CLOUD) {
+    if (online.has(filename)) { skipped++; continue; }
+    if (ACCENT.has(text)) { needMac.push(text); continue; }
+    if (DRY_RUN) { console.log(`缺 ${filename}  ${text}`); missingCount++; continue; }
+  } else if (!force) {
     try {
       await access(filepath);
       skipped++;
@@ -358,20 +460,27 @@ for (const [text, files] of texts) {
   process.stdout.write(`[${i}/${total}] ${text.slice(0, 30).padEnd(30)} → ${filename}  `);
   try {
     const { wav, warning } = ACCENT.has(text) ? await synthesizeAccent(text, ACCENT.get(text))
+      : CLOUD ? await synthesizeCloud(text)
       : ENGINE_NAME === 'azure' ? await synthesizeAzure(text) : await synthesize(text);
     await wavToMp3(wav, filepath);
+    if (CLOUD) await uploadCloud(filename, filepath);
     generated++;
     console.log(warning ? '✓ ⚠️ 讀音' : '✓');
     if (warning) readingWarnings.push({ text, files, warning, filename });
   } catch (err) {
     failed++;
     console.log('✗ ' + err.message);
+    if (CLOUD && err.message.includes('用量已滿')) { console.log('今天的額度用完了，剩下的明天（日本時間）再跑一次。'); break; }
   }
 }
 
+if (needMac.length) console.log(`\n⚠️  ${needMac.length} 句指定重音的要在 Mac 用 VOICEVOX 做：${needMac.join('、')}`);
+if (DRY_RUN) { console.log(`\n線上缺 ${missingCount} 句，已存在: ${skipped}`); process.exit(); }
 console.log(`\n完成。新生成: ${generated}, 已存在: ${skipped}, 失敗: ${failed}`);
 console.log(`輸出資料夾: ${AUDIO_DIR}/`);
-if (ENGINE_NAME === 'azure' && AUDIO_DIR === 'audio' && generated) console.log('➡️  記得上傳：node scripts/upload-audio.mjs');
+if (ENGINE_NAME === 'azure' && AUDIO_DIR === 'audio' && generated && !CLOUD) console.log('➡️  記得上傳：node scripts/upload-audio.mjs');
+
+if (CLOUD && failed) process.exitCode = 1;
 
 if (readingWarnings.length) {
   console.log(`\n⚠️  ${readingWarnings.length} 個短字的讀音可能被 VOICEVOX 唸錯，請聽一下：`);

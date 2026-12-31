@@ -1,6 +1,739 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-31",
  "words": [
+  {
+   "text": "大晦日は一年の最後の日です。",
+   "ja": "<ruby>大晦日<rt>おおみそか</rt></ruby>は　<ruby>一<rt>いち</rt>年<rt>ねん</rt></ruby>の　<ruby>最<rt>さい</rt>後<rt>ご</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>です。",
+   "kana": "おおみそかは いちねんの さいごのひです。",
+   "romaji": "oomisoka wa ichinen no saigo no hi desu.",
+   "meaning": "大晦日是一年的最後一天",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "大晦日にそばを食べます。",
+   "ja": "<ruby>大晦日<rt>おおみそか</rt></ruby>に　そばを　<ruby>食<rt>た</rt></ruby>べます。",
+   "kana": "おおみそかに そばを たべます。",
+   "romaji": "oomisoka ni soba o tabemasu.",
+   "meaning": "12 月 31 日吃蕎麥麵 — 講哪一天做，日子後面用 に",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "食物"
+   ]
+  },
+  {
+   "text": "大晦日",
+   "ja": "<ruby>大晦日<rt>おおみそか</rt></ruby>",
+   "kana": "おおみそか",
+   "romaji": "oomisoka",
+   "meaning": "12 月 31 日、一年的最後一天。中文常翻成「除夕」，不過日本過的是新曆，日期固定",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "最後",
+   "ja": "<ruby>最<rt>さい</rt>後<rt>ご</rt></ruby>",
+   "kana": "さいご",
+   "romaji": "saigo",
+   "meaning": "最後。後面接名詞時加 の：最後の日（最後一天）、最後の電車（最後一班電車）",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "年越しそば",
+   "ja": "<ruby>年<rt>とし</rt>越<rt>こ</rt></ruby>しそば",
+   "kana": "としこしそば",
+   "romaji": "toshikoshi soba",
+   "meaning": "跨年蕎麥麵，日本人 12 月 31 日吃的麵。年越し 是「跨過這一年」，習慣在過午夜以前吃完",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "食物"
+   ]
+  },
+  {
+   "text": "おせちはさんだんがさねです。",
+   "ja": "おせちは　<ruby>三<rt>さん</rt>段<rt>だん</rt>重<rt>がさ</rt></ruby>ねです。",
+   "kana": "おせちは さんだんがさねです。",
+   "romaji": "osechi wa sandangasane desu.",
+   "meaning": "年菜是疊三層的",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "食物"
+   ]
+  },
+  {
+   "text": "箱をみっつ重ねます。",
+   "ja": "<ruby>箱<rt>はこ</rt></ruby>を　<ruby>三<rt>みっ</rt></ruby>つ　<ruby>重<rt>かさ</rt></ruby>ねます。",
+   "kana": "はこを みっつ かさねます。",
+   "romaji": "hako o mittsu kasanemasu.",
+   "meaning": "把三個盒子疊起來 — 重ねる → 重ねた",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "さんだんがさね",
+   "ja": "<ruby>三<rt>さん</rt>段<rt>だん</rt>重<rt>がさ</rt></ruby>ね",
+   "kana": "さんだんがさね",
+   "romaji": "sandangasane",
+   "meaning": "疊三層。段 是「層」，兩層是 二段重ね（にだんがさね）",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "數字"
+   ]
+  },
+  {
+   "text": "重ねる",
+   "ja": "<ruby>重<rt>かさ</rt></ruby>ねる",
+   "kana": "かさねる",
+   "romaji": "kasaneru",
+   "meaning": "疊起來。重ねる → 重ねた；同一個 重 在 重い（おもい）裡唸 おも，意思是「重」",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "動詞"
+   ]
+  },
+  {
+   "text": "旧暦のお正月は毎年日にちが違います。",
+   "ja": "<ruby>旧<rt>きゅう</rt>暦<rt>れき</rt></ruby>の　お<ruby>正<rt>しょう</rt>月<rt>がつ</rt></ruby>は　<ruby>毎<rt>まい</rt>年<rt>とし</rt></ruby>　<ruby>日<rt>ひ</rt></ruby>にちが　<ruby>違<rt>ちが</rt></ruby>います。",
+   "kana": "きゅうれきの おしょうがつは まいとし ひにちが ちがいます。",
+   "romaji": "kyuureki no oshougatsu wa maitoshi hinichi ga chigaimasu.",
+   "meaning": "農曆新年每年日期都不一樣",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "台湾ではお正月に爆竹を鳴らします。",
+   "ja": "<ruby>台<rt>たい</rt>湾<rt>わん</rt></ruby>では　お<ruby>正<rt>しょう</rt>月<rt>がつ</rt></ruby>に　<ruby>爆<rt>ばく</rt>竹<rt>ちく</rt></ruby>を　<ruby>鳴<rt>な</rt></ruby>らします。",
+   "kana": "たいわんでは おしょうがつに ばくちくを ならします。",
+   "romaji": "taiwan dewa oshougatsu ni bakuchiku o narashimasu.",
+   "meaning": "在台灣，過年會放鞭炮 — 鳴らす → 鳴らした",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "新暦",
+   "ja": "<ruby>新<rt>しん</rt>暦<rt>れき</rt></ruby>",
+   "kana": "しんれき",
+   "romaji": "shinreki",
+   "meaning": "新曆、陽曆，現在日常用的曆法",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "爆竹",
+   "ja": "<ruby>爆<rt>ばく</rt>竹<rt>ちく</rt></ruby>",
+   "kana": "ばくちく",
+   "romaji": "bakuchiku",
+   "meaning": "鞭炮",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "生活雜貨"
+   ]
+  },
+  {
+   "text": "鳴らす",
+   "ja": "<ruby>鳴<rt>な</rt></ruby>らす",
+   "kana": "ならす",
+   "romaji": "narasu",
+   "meaning": "弄出聲音、弄響。鳴らす → 鳴らした；放鞭炮說 爆竹を鳴らす",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "動詞"
+   ]
+  },
+  {
+   "text": "毎年",
+   "ja": "<ruby>毎<rt>まい</rt>年<rt>とし</rt></ruby>",
+   "kana": "まいとし",
+   "romaji": "maitoshi",
+   "meaning": "每年。也可以唸 まいねん",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "違う",
+   "ja": "<ruby>違<rt>ちが</rt></ruby>う",
+   "kana": "ちがう",
+   "romaji": "chigau",
+   "meaning": "不一樣、不對。違う → 違った；日にちが違います 是「日期不一樣」",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "動詞"
+   ]
+  },
+  {
+   "text": "彼はまじめな人です。",
+   "ja": "<ruby>彼<rt>かれ</rt></ruby>は　<ruby>真面目<rt>まじめ</rt></ruby>な　<ruby>人<rt>ひと</rt></ruby>です。",
+   "kana": "かれは まじめな ひとです。",
+   "romaji": "kare wa majime na hito desu.",
+   "meaning": "他是個認真的人",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "家族・人"
+   ]
+  },
+  {
+   "text": "毎日まじめに勉強しています。",
+   "ja": "<ruby>毎<rt>まい</rt>日<rt>にち</rt></ruby>　<ruby>真面目<rt>まじめ</rt></ruby>に　<ruby>勉<rt>べん</rt>強<rt>きょう</rt></ruby>しています。",
+   "kana": "まいにち まじめに べんきょうしています。",
+   "romaji": "mainichi majime ni benkyou shite imasu.",
+   "meaning": "我每天都認真讀書 — 後面接動詞用 に",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "學校・工作"
+   ]
+  },
+  {
+   "text": "まじめ",
+   "ja": "<ruby>真面目<rt>まじめ</rt></ruby>",
+   "kana": "まじめ",
+   "romaji": "majime",
+   "meaning": "認真、老實。平常也常直接寫假名 まじめ",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "あけましておめでとうございます。",
+   "ja": "あけまして　おめでとうございます。",
+   "kana": "あけまして おめでとうございます。",
+   "romaji": "akemashite omedetou gozaimasu.",
+   "meaning": "新年快樂，元旦起見到人時說",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "今年もよろしくお願いします。",
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>も　よろしく　お<ruby>願<rt>ねが</rt></ruby>いします。",
+   "kana": "ことしも よろしく おねがいします。",
+   "romaji": "kotoshi mo yoroshiku onegai shimasu.",
+   "meaning": "今年也請多多指教 — 比 6/24 學過的 よろしくお願いします 多了 今年も；第一次見面的人不用加",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "こちらこそ、よろしくお願いします。",
+   "ja": "こちらこそ、よろしく　お<ruby>願<rt>ねが</rt></ruby>いします。",
+   "kana": "こちらこそ、よろしく おねがいします。",
+   "romaji": "kochira koso, yoroshiku onegai shimasu.",
+   "meaning": "我才要請你多多指教",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "私はビールにします。",
+   "ja": "<ruby>私<rt>わたし</rt></ruby>は　ビールにします。",
+   "kana": "わたしは ビールにします。",
+   "romaji": "watashi wa biiru ni shimasu.",
+   "meaning": "我要啤酒 — 點東西用 〜にします，10/5 學過",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "食物"
+   ]
+  },
+  {
+   "text": "みんなで乾杯しましょう。",
+   "ja": "みんなで　<ruby>乾<rt>かん</rt>杯<rt>ぱい</rt></ruby>しましょう。",
+   "kana": "みんなで かんぱいしましょう。",
+   "romaji": "minna de kanpai shimashou.",
+   "meaning": "大家一起乾杯吧",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "お正月はゆっくり過ごしました。",
+   "ja": "お<ruby>正<rt>しょう</rt>月<rt>がつ</rt></ruby>は　ゆっくり　<ruby>過<rt>す</rt></ruby>ごしました。",
+   "kana": "おしょうがつは ゆっくり すごしました。",
+   "romaji": "oshougatsu wa yukkuri sugoshimashita.",
+   "meaning": "新年過得很悠閒 — 過ごす → 過ごした",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "今年は日本語をたくさん話したいです。",
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は　<ruby>日<rt>に</rt>本<rt>ほん</rt>語<rt>ご</rt></ruby>を　たくさん　<ruby>話<rt>はな</rt></ruby>したいです。",
+   "kana": "ことしは にほんごを たくさん はなしたいです。",
+   "romaji": "kotoshi wa nihongo o takusan hanashitai desu.",
+   "meaning": "今年想多說日文",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "學校・工作"
+   ]
+  },
+  {
+   "text": "今年もいい年にしたいです。",
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>も　いい<ruby>年<rt>とし</rt></ruby>に　したいです。",
+   "kana": "ことしも いいとしに したいです。",
+   "romaji": "kotoshi mo ii toshi ni shitai desu.",
+   "meaning": "希望今年也過得很好 — いい年にする 是「把這一年變成好的一年」",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型",
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "そろそろ帰ります。",
+   "ja": "そろそろ　<ruby>帰<rt>かえ</rt></ruby>ります。",
+   "kana": "そろそろ かえります。",
+   "romaji": "sorosoro kaerimasu.",
+   "meaning": "我差不多該回去了",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "今日はとても楽しかったです。",
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>は　とても　<ruby>楽<rt>たの</rt></ruby>しかったです。",
+   "kana": "きょうは とても たのしかったです。",
+   "romaji": "kyou wa totemo tanoshikatta desu.",
+   "meaning": "今天很開心",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "また誘ってください。",
+   "ja": "また　<ruby>誘<rt>さそ</rt></ruby>ってください。",
+   "kana": "また さそってください。",
+   "romaji": "mata sasotte kudasai.",
+   "meaning": "下次再找我 — 誘う → 誘った",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "新年会",
+   "ja": "<ruby>新<rt>しん</rt>年<rt>ねん</rt>会<rt>かい</rt></ruby>",
+   "kana": "しんねんかい",
+   "romaji": "shinnenkai",
+   "meaning": "新年會，一月慶祝新年的聚餐",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "忘年会",
+   "ja": "<ruby>忘<rt>ぼう</rt>年<rt>ねん</rt>会<rt>かい</rt></ruby>",
+   "kana": "ぼうねんかい",
+   "romaji": "bounenkai",
+   "meaning": "忘年會，十二月辦的，把這一年的辛苦忘掉",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "時間・日期"
+   ]
+  },
+  {
+   "text": "よいお年を",
+   "ja": "よいお<ruby>年<rt>とし</rt></ruby>を",
+   "kana": "よいおとしを",
+   "romaji": "yoi otoshi o",
+   "meaning": "祝你過個好年。年底道別時說，後面省略了 お迎えください（omukae kudasai，請迎接）",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "こちらこそ",
+   "ja": "こちらこそ",
+   "kana": "こちらこそ",
+   "romaji": "kochira koso",
+   "meaning": "我才是。對方先道謝或說請多指教時，用這句回",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "乾杯",
+   "ja": "<ruby>乾<rt>かん</rt>杯<rt>ぱい</rt></ruby>",
+   "kana": "かんぱい",
+   "romaji": "kanpai",
+   "meaning": "乾杯。5/9 學 ぱ 行的時候出現過，漢字寫 乾杯",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "問候・句型"
+   ]
+  },
+  {
+   "text": "過ごす",
+   "ja": "<ruby>過<rt>す</rt></ruby>ごす",
+   "kana": "すごす",
+   "romaji": "sugosu",
+   "meaning": "度過、過（日子）。過ごす → 過ごした",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "動詞"
+   ]
+  },
+  {
+   "text": "誘う",
+   "ja": "<ruby>誘<rt>さそ</rt></ruby>う",
+   "kana": "さそう",
+   "romaji": "sasou",
+   "meaning": "邀請、約。誘う → 誘った",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "動詞"
+   ]
+  },
+  {
+   "text": "そろそろ",
+   "ja": "そろそろ",
+   "kana": "そろそろ",
+   "romaji": "sorosoro",
+   "meaning": "差不多該〜了。想離開時先說這個字，聽起來比較委婉",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2026-12-31",
+     "href": "lessons/2026-12-31-oomisoka-shinnenkai.html",
+     "title": "大晦日は一年の最後の日です"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
   {
    "text": "なにか頼みましたか？",
    "ja": "<ruby>何<rt>なに</rt></ruby>か　<ruby>頼<rt>たの</rt></ruby>みましたか？",

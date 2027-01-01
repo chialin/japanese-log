@@ -121,7 +121,7 @@ export function extractFromHtml(html) {
   return out;
 }
 
-const titleOf = (html) => {
+export const titleOf = (html) => {
   const m = /<title>([^<]*)<\/title>/.exec(html);
   return m ? m[1].split('—')[0].trim() : '';
 };

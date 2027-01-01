@@ -199,6 +199,10 @@ Calendar 會自動重算——`data-date` 提供即可，新月份不必動 cale
 > 只有在出現**全新的漢字**時才需要另外跑一次 `node scripts/fetch-kanjidic.mjs`
 > 更新 `data/kanji-readings.json`（會連網下載 KANJIDIC2）。腳本會列出查無讀音的字。
 
+**Step 6.5 — 複習的新題目先看過**：新課的單字和句子會自動進複習題庫，出題前要先由 Claude 看過選項和字塊。
+在複習 repo（`../nihongo-fukushuu`）跑 `node app/unreviewed.mjs` 列出新題目，照那邊 skill 的〈看過新題目〉寫好、開 PR，
+跟這次的課一起請 Scarlett 合併。沒看過的題目會照規則自動產生選項，品質比較差。
+
 **Step 7 — 主動問要不要複習**：課程頁做完、`build-all.sh` 跑完、截完圖之後，
 **主動問 Scarlett「要不要現在複習？」**（不用等她開口）。她答應就給她複習的網址（2026-12-31 起，手機和 Mac 共用）：
 https://nihongo-fukushuu.chialin.me ，不在對話裡出題。

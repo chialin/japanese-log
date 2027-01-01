@@ -20,6 +20,13 @@ window.JTalk = (function () {
   const AUDIO_BASE = AUDIO_ORIGIN + '/mayu/';
   // 同名的音檔換過聲音就加一，不然瀏覽器會用存了一年的舊檔（2：漏換的 94 個音檔，從 VOICEVOX 換成 Azure）
   const AUDIO_VER = '3';
+  // 漢字單獨出現時，Azure 會唸錯（壁 唸成 へき）的字，改播假名的音檔。data-text 照舊寫漢字，不要改：複習進度用它當編號。
+  // 要寫成合法的 JSON（最後一筆不加逗號），scripts/lib/yomi.mjs 會讀這一段給產生音檔和複習題庫用。
+  const YOMI = {
+    "壁": "かべ", "道": "みち", "北": "きた", "南": "みなみ", "紙": "かみ", "歯": "は", "車": "くるま", "店": "みせ",
+    "糊": "のり", "船": "ふね", "魚": "さかな", "蓋": "ふた", "煙": "けむり", "喉": "のど", "鮭": "しゃけ", "八回": "はっかい",
+    "牛皿": "ぎゅうざら", "その後": "そのあと", "私達": "わたしたち", "月会費": "げっかいひ", "本棚": "ほんだな"
+  };
 
   // 先跟音檔網域建立連線，第一次按播放時不用等
   try {
@@ -109,6 +116,7 @@ window.JTalk = (function () {
   // ── 主函式 ──
   async function speak(text, button, opts = {}) {
     const rate = opts.rate || 1.0;
+    if (Object.hasOwn(YOMI, text)) text = YOMI[text];
     stopAll();
     setBtnPlaying(button);
 

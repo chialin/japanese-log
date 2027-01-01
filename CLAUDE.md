@@ -43,6 +43,7 @@ my-name-katakana.html            ← 「私の名前」自我介紹（藍色主�
 lessons/YYYY-MM-DD-topic.html    ← 每日課程（棕色主題）
 readings/YYYY-MM-DD-topic.html   ← 閱讀筆記（深紅主題，真實日文短文素材；目前目錄為空）
 images/epub/*.png                ← EPUB 用的いらすとや插圖（build-epub.mjs 讀這裡）
+data/quiz.json                   ← 全站課後小測驗（產物，build-quiz.mjs 產生），複習 app 讀這份
 data/vocab*.json                 ← 単語帳資料（vocab.json／vocab-tags.json／vocab-extra.json），build-vocab.mjs 產出＋登記
 ```
 
@@ -184,7 +185,7 @@ Calendar 會自動重算——`data-date` 提供即可，新月份不必動 cale
 
 **Step 6 — 跑 `scripts/build-all.sh`**：一次跑完 `build-kanji.mjs`（重新產生 `kanji.html`、
 `js/kanji-data.js`、`js/kanji-index.js`，掃全站 `<ruby>` 標音）＋ `build-vocab.mjs`（重新產生
-`js/vocab-data.js`、`data/vocab.json`，掃全站單字卡）＋ `check-vocab.mjs`（檢查 `data/vocab.json` 的格式）＋ `build-book.mjs`（重新產生 `js/book-data.js`）＋ `build-kioku.mjs`（重新產生 `kioku.html`、`kioku/*.html`、`js/kioku-share-index.js`）＋ `build-seo.mjs`（見下方〈SEO〉），任一步失敗就中止。
+`js/vocab-data.js`、`data/vocab.json`，掃全站單字卡）＋ `check-vocab.mjs`（檢查 `data/vocab.json` 的格式）＋ `build-quiz.mjs`（重新產生 `data/quiz.json`，掃全站課後小測驗，複習 app 的「課程小測驗」用）＋ `build-book.mjs`（重新產生 `js/book-data.js`）＋ `build-kioku.mjs`（重新產生 `kioku.html`、`kioku/*.html`、`js/kioku-share-index.js`）＋ `build-seo.mjs`（見下方〈SEO〉），任一步失敗就中止。
 跟 `generate-audio.mjs` 同性質——內容改了就要重跑，產物 kanji／vocab／book／kioku **一起跟這次的課程 commit**。
 （Anki 牌組功能已於 2026-11-23 移除，複習改用複習 app；要撈舊版看 `git log -- anki/`。）
 
@@ -232,7 +233,7 @@ canonical 會指回 `xxx.html` 且不進 sitemap。
 ### 複習系統（2026-11-09 起，2026-12-25 起是獨立專案）
 
 複習的網址是 https://nihongo-fukushuu.chialin.me ，作答紀錄在 Cloudflare 的資料庫。程式和會話句子在私人 repo `chialin/nihongo-fukushuu`（2026-12-31 前叫 `japanese-log-local`），跟這個 repo 並排放。
-app 只讀這裡的 `data/vocab.json`、`js/book-data.js`、`grammar.html` 和本機的 `audio/`，**改這幾個檔案的格式前先確認 app 還讀得到**。
+app 只讀這裡的 `data/vocab.json`、`data/quiz.json`、`js/book-data.js`、`grammar.html` 和本機的 `audio/`，**改這幾個檔案的格式前先確認 app 還讀得到**。
 - 她說「複習」「考我」「整理會話」「整理街拍」「處理回報」，或要改 app 時，讀那個 repo 的 `.claude/skills/fukushuu/SKILL.md` 照做。
   位置是 `../nihongo-fukushuu`、`../japanese-log-local`（雲端 session 可能還用舊名稱），Mac 還沒搬資料夾前是 `local/`。
 - 新課跑完 `build-vocab` 就會進題庫：標 `data-kind="sentence"` 的句子進作文，片語和單字進單字（[ADR 0002](docs/adr/0002-card-kind-sentence-phrase-word.md)）。
@@ -671,6 +672,9 @@ curl -s "https://www.irasutoya.com/feeds/posts/default?q=<關鍵字URL編碼>&al
 - **課後複習小測驗 (Self-Quiz)**：每日課程講義與筆記末尾必須附上「課後複習小測驗（Self-Quiz）」，提供 3~5 題造句或單字翻譯測驗。**一題配一個解答，各自可以開合**（2026-11-03 起）：
   每個 `<li>` 裡放題目，緊接著一個 `<details class="quiz-ans"><summary><span class="ui-ic ui-ans" aria-hidden="true"></span>看解答</summary><p>日文<br>romaji</p></details>`，
   不要把全部答案塞進同一個 `<details>`。範例見 [bunka-no-hi-bouldering](lessons/2026-11-03-bunka-no-hi-bouldering.html)。
+  **這些題目也會進複習 app 的「課程小測驗」**（2027-01-01 起，`build-quiz.mjs` 產生 `data/quiz.json`）：解答第一行寫日文、第二行寫羅馬拼音，app 才能自動判對錯；
+  解答不是一句日文的（為什麼、差在哪），app 會讓她自己對答案。題目要離開課文也看得懂，不要寫「上面這三句」。
+  題目的編號就是作答紀錄的編號，已經上線的小測驗不要調換順序，新題加在最後面。跑 `node scripts/build-quiz.mjs --check` 可以看每題怎麼判斷。
 
 ### 音讀連結：漢字音／台語對應（必做）
 

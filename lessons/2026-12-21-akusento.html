@@ -33,6 +33,7 @@
 .formula b{color:var(--accent);}
 
 /* 拍數 × 型 的格子裡放重音箭頭 */
+.ga-grid .rl rt{color:#fff;}
 .sum-grid.beat-grid{grid-template-columns:2.6em repeat(5,minmax(0,1fr));gap:5px;}
 .sum-grid.beat-grid .rl{padding:8px 6px;text-align:center;}
 .sum-grid .c{min-width:0;padding:8px 7px;}
@@ -129,7 +130,7 @@
 
   <p class="lead">
     箸、橋、端 三個字都唸 はし hashi，差別只在音從哪裡往下掉。這是<a href="https://kotoba.ninjal.ac.jp/qa/yokuaru/qa-204/" target="_blank" rel="noopener" style="color:var(--accent);">國立國語研究所的問答</a>拿來說明重音的例子。
-    單獨唸的時候，橋和端聽起來一樣，要接上助詞 が (ga) 才分得出來：橋的 が 會掉下來，端的 が 維持高。所以記重音時，要連後面的助詞一起記。
+    其中橋和端要接上助詞 が (ga) 才分得出來，所以下面的音檔都連 が 一起唸。
   </p>
 
   <p class="lead">
@@ -200,6 +201,30 @@
       <button class="play-btn" aria-label="播放">▶</button>
     </div>
   </div>
+
+  <p class="lead">
+    不接 が 的話，箸還是聽得出來，因為第一拍就高、第二拍就低。橋和端單獨唸都是先低後高，聽起來幾乎一樣，差別要到後面的助詞才出現：橋的 が 會掉下來，端的 が 維持高。所以記重音時，要連後面的助詞一起記。
+  </p>
+
+  <div class="sum-grid ga-grid" style="--cols:2">
+    <div></div>
+    <div class="h">單獨唸</div>
+    <div class="h">接上 が</div>
+
+    <div class="rl"><ruby>箸<rt>はし</rt></ruby> 筷子</div>
+    <div class="c" data-h="單獨唸"><span class="acc-k"><span class="ar">↗</span>は<span class="ar">↘</span>し</span><span class="gloss">は 高、し 低，聽得出來</span><span class="ro">hashi</span></div>
+    <div class="c" data-h="接上 が"><span class="acc-k"><span class="ar">↗</span>は<span class="ar">↘</span>しが</span><span class="gloss">が 也低</span><span class="ro">hashi ga</span></div>
+    <div class="rl"><ruby>橋<rt>はし</rt></ruby> 橋梁</div>
+    <div class="c" data-h="單獨唸"><span class="acc-k"><span class="ar">↘</span>は<span class="ar">↗</span>し</span><span class="gloss">は 低、し 高</span><span class="ro">hashi</span></div>
+    <div class="c" data-h="接上 が"><span class="acc-k"><span class="ar">↘</span>は<span class="ar">↗</span>し<span class="ar">↘</span>が</span><span class="gloss">が 掉下來</span><span class="ro">hashi ga</span></div>
+    <div class="rl"><ruby>端<rt>はし</rt></ruby> 邊緣</div>
+    <div class="c" data-h="單獨唸"><span class="acc-k"><span class="ar">↘</span>は<span class="ar">↗</span>し</span><span class="gloss">は 低、し 高，跟橋幾乎一樣</span><span class="ro">hashi</span></div>
+    <div class="c" data-h="接上 が"><span class="acc-k"><span class="ar">↘</span>は<span class="ar">↗</span>しが<span class="ar">→</span></span><span class="gloss">が 維持高</span><span class="ro">hashi ga</span></div>
+  </div>
+
+  <p class="lead">
+    <ruby>夏<rt>なつ</rt>休<rt>やす</rt></ruby>み natsuyasumi 不接 が 也聽得出來，因為在字的中間、や 的後面就往下掉了。一定要接助詞才分得出來的，是尾高型和平板型。
+  </p>
 
   <div class="note">
     <span class="ui-ic ui-note" aria-hidden="true"></span><strong>橋 接 が 還是 はし，不會變成 ばし</strong><br>

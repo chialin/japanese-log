@@ -1,0 +1,19 @@
+# 用瀏覽器確認手機版選單在各種寬度下都排成一行。失敗時看紀錄裡列的頁面和寬度，改 shared.css 的 .site-nav。
+name: 手機版面檢查
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  layout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      # 瀏覽器用 GitHub 主機內建的 Chrome，不用另外下載
+      - run: npm install --no-save --no-package-lock playwright-core@1.63.0
+      - run: node --test scripts/test-browser/*.test.mjs
+        env:
+          BROWSER_CHANNEL: chrome

@@ -254,7 +254,7 @@ app 只讀這裡的 `data/vocab.json`、`js/book-data.js`、`grammar.html` 和�
    需要先 `npx wrangler login` 過一次。**上傳完才 push 課程頁**，不然線上會退回機器音。
 4. 聽一下短字有沒有唸錯漢字。唸錯就把該頁 `data-text` 改成假名、刪掉本機那個 mp3、重跑 1～3。
    重生同一句會覆寫 R2 上的同名檔，但線上快取一年，**要換掉已上線的音，改 data-text（檔名就會變）比較可靠**。
-- **要指定重音的句子不交給 Azure**（2026-12-21 起）：Azure 沒辦法指定日語重音（SSML `phoneme` 的 `'` 實測沒作用），
+- **要指定重音的句子不交給 Azure**（2026-12-21 起）：Azure 可以標日語重音（SSML `phoneme`，`alphabet="sapi"`，片假名加 `'` 或 `+`），但只當參考、不保證照做（2027-01-01 實測 Mayu 的 箸が 標了 は 還是不夠高；Scarlett 聽過後決定維持 VOICEVOX），
   講重音的課裡用來比較的音檔（箸が／橋が／端が 這種），列進 `data/accent-audio.json`（`text` 是 data-text，
   `kana` 用 AquesTalk 記法：`'` 放在重音那一拍後面，平板型放在片語最後一拍後面，`/` 分開片語，長音寫 ティイ 不寫 ー），
   `generate-audio.mjs` 會改用 VOICEVOX（波音リツ）照指定的重音唸，要先開 VOICEVOX app。

@@ -2,6 +2,723 @@
  "generated": "2027-01-01",
  "words": [
   {
+   "text": "花火はとてもきれいでした。",
+   "ja": "<ruby>花<rt>はな</rt>火<rt>び</rt></ruby>は　とても　きれいでした。",
+   "kana": "はなびは とても きれいでした。",
+   "romaji": "hanabi wa totemo kirei deshita.",
+   "meaning": "煙火非常漂亮",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "grammar": [
+    "2027-01-01-fukushi"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "季節・天氣"
+   ]
+  },
+  {
+   "text": "この店はとても安いです。",
+   "ja": "この<ruby>店<rt>みせ</rt></ruby>は　とても　<ruby>安<rt>やす</rt></ruby>いです。",
+   "kana": "このみせは とても やすいです。",
+   "romaji": "kono mise wa totemo yasui desu.",
+   "meaning": "這家店非常便宜",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "grammar": [
+    "2027-01-01-fukushi"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "場所"
+   ]
+  },
+  {
+   "text": "とてもきれいな花火でした。",
+   "ja": "とても　きれいな　<ruby>花<rt>はな</rt>火<rt>び</rt></ruby>でした。",
+   "kana": "とても きれいな はなびでした。",
+   "romaji": "totemo kirei na hanabi deshita.",
+   "meaning": "是非常漂亮的煙火 — とても 後面緊接著 きれいな，所以可以放在句子開頭",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "grammar": [
+    "2027-01-01-fukushi"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "季節・天氣"
+   ]
+  },
+  {
+   "text": "写真をたくさん撮りました。",
+   "ja": "<ruby>写<rt>しゃ</rt>真<rt>しん</rt></ruby>を　たくさん　<ruby>撮<rt>と</rt></ruby>りました。",
+   "kana": "しゃしんを たくさん とりました。",
+   "romaji": "shashin o takusan torimashita.",
+   "meaning": "拍了很多照片",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "grammar": [
+    "2027-01-01-fukushi"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "動詞"
+   ]
+  },
+  {
+   "text": "たぶん明日は雨です。",
+   "ja": "たぶん　<ruby>明日<rt>あした</rt></ruby>は　<ruby>雨<rt>あめ</rt></ruby>です。",
+   "kana": "たぶん あしたは あめです。",
+   "romaji": "tabun ashita wa ame desu.",
+   "meaning": "明天大概會下雨",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "grammar": [
+    "2027-01-01-fukushi"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "季節・天氣"
+   ]
+  },
+  {
+   "text": "すごく",
+   "ja": "すごく",
+   "kana": "すごく",
+   "romaji": "sugoku",
+   "meaning": "非常。意思接近 とても，聊天時很常用，作文或正式場合用 とても",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "このラーメンはすごくおいしいです。",
+   "ja": "このラーメンは　すごく　おいしいです。",
+   "kana": "このラーメンは すごく おいしいです。",
+   "romaji": "kono raamen wa sugoku oishii desu.",
+   "meaning": "這碗拉麵超好吃",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "grammar": [
+    "2027-01-01-fukushi"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "食物"
+   ]
+  },
+  {
+   "text": "かなり",
+   "ja": "かなり",
+   "kana": "かなり",
+   "romaji": "kanari",
+   "meaning": "相當。程度比一般高出不少",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "今日はかなり寒いです。",
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>は　かなり　<ruby>寒<rt>さむ</rt></ruby>いです。",
+   "kana": "きょうは かなり さむいです。",
+   "romaji": "kyou wa kanari samui desu.",
+   "meaning": "今天相當冷",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "grammar": [
+    "2027-01-01-fukushi"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "季節・天氣"
+   ]
+  },
+  {
+   "text": "少し",
+   "ja": "<ruby>少<rt>すこ</rt></ruby>し",
+   "kana": "すこし",
+   "romaji": "sukoshi",
+   "meaning": "一點點、有點。比 ちょっと 客氣一些",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "この靴は少し大きいです。",
+   "ja": "この<ruby>靴<rt>くつ</rt></ruby>は　<ruby>少<rt>すこ</rt></ruby>し　<ruby>大<rt>おお</rt></ruby>きいです。",
+   "kana": "このくつは すこし おおきいです。",
+   "romaji": "kono kutsu wa sukoshi ookii desu.",
+   "meaning": "這雙鞋有點大",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "grammar": [
+    "2027-01-01-fukushi"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "購物"
+   ]
+  },
+  {
+   "text": "本当に",
+   "ja": "<ruby>本<rt>ほん</rt>当<rt>とう</rt></ruby>に",
+   "kana": "ほんとうに",
+   "romaji": "hontou ni",
+   "meaning": "真的。加強語氣，表示說的是真心話",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "花火は本当にきれいでした。",
+   "ja": "<ruby>花<rt>はな</rt>火<rt>び</rt></ruby>は　<ruby>本<rt>ほん</rt>当<rt>とう</rt></ruby>に　きれいでした。",
+   "kana": "はなびは ほんとうに きれいでした。",
+   "romaji": "hanabi wa hontou ni kirei deshita.",
+   "meaning": "煙火真的很漂亮",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "grammar": [
+    "2027-01-01-fukushi"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "季節・天氣"
+   ]
+  },
+  {
+   "text": "もう",
+   "ja": "もう",
+   "kana": "もう",
+   "romaji": "mou",
+   "meaning": "已經。後面常接 ました",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "もう昼ご飯を食べました。",
+   "ja": "もう　<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を　<ruby>食<rt>た</rt></ruby>べました。",
+   "kana": "もう ひるごはんを たべました。",
+   "romaji": "mou hirugohan o tabemashita.",
+   "meaning": "我已經吃過午餐了",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "grammar": [
+    "2027-01-01-fukushi"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "食物",
+    "動詞"
+   ]
+  },
+  {
+   "text": "まだ",
+   "ja": "まだ",
+   "kana": "まだ",
+   "romaji": "mada",
+   "meaning": "還、還沒。說「還沒做」用 まだ〜ていません",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "まだ昼ご飯を食べていません。",
+   "ja": "まだ　<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を　<ruby>食<rt>た</rt></ruby>べていません。",
+   "kana": "まだ ひるごはんを たべていません。",
+   "romaji": "mada hirugohan o tabete imasen.",
+   "meaning": "我還沒吃午餐",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "grammar": [
+    "2027-01-01-fukushi"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "食物",
+    "動詞"
+   ]
+  },
+  {
+   "text": "すぐ",
+   "ja": "すぐ",
+   "kana": "すぐ",
+   "romaji": "sugu",
+   "meaning": "馬上、立刻。也可以說 すぐに",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "すぐ行きます。",
+   "ja": "すぐ　<ruby>行<rt>い</rt></ruby>きます。",
+   "kana": "すぐ いきます。",
+   "romaji": "sugu ikimasu.",
+   "meaning": "我馬上過去",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "grammar": [
+    "2027-01-01-fukushi"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "動詞"
+   ]
+  },
+  {
+   "text": "ゆっくり",
+   "ja": "ゆっくり",
+   "kana": "ゆっくり",
+   "romaji": "yukkuri",
+   "meaning": "慢慢地；好好地（休息、放鬆）",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "ゆっくり話してください。",
+   "ja": "ゆっくり　<ruby>話<rt>はな</rt></ruby>してください。",
+   "kana": "ゆっくり はなしてください。",
+   "romaji": "yukkuri hanashite kudasai.",
+   "meaning": "請慢慢說 — 聽不懂的時候可以用",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "grammar": [
+    "2027-01-01-fukushi"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "動詞"
+   ]
+  },
+  {
+   "text": "ちゃんと",
+   "ja": "ちゃんと",
+   "kana": "ちゃんと",
+   "romaji": "chanto",
+   "meaning": "好好地、確實地。口語",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "朝ご飯はちゃんと食べます。",
+   "ja": "<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>は　ちゃんと　<ruby>食<rt>た</rt></ruby>べます。",
+   "kana": "あさごはんは ちゃんと たべます。",
+   "romaji": "asagohan wa chanto tabemasu.",
+   "meaning": "早餐我會好好吃",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "grammar": [
+    "2027-01-01-fukushi"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "食物",
+    "動詞"
+   ]
+  },
+  {
+   "text": "全部",
+   "ja": "<ruby>全<rt>ぜん</rt>部<rt>ぶ</rt></ruby>",
+   "kana": "ぜんぶ",
+   "romaji": "zenbu",
+   "meaning": "全部。當名詞也可以，例如 全部で（zenbu de，總共）",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "全部食べました。",
+   "ja": "<ruby>全<rt>ぜん</rt>部<rt>ぶ</rt></ruby>　<ruby>食<rt>た</rt></ruby>べました。",
+   "kana": "ぜんぶ たべました。",
+   "romaji": "zenbu tabemashita.",
+   "meaning": "我全部吃完了",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "grammar": [
+    "2027-01-01-fukushi"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "食物",
+    "動詞"
+   ]
+  },
+  {
+   "text": "たぶん",
+   "ja": "たぶん",
+   "kana": "たぶん",
+   "romaji": "tabun",
+   "meaning": "大概、可能。漢字寫 多分，平常多寫假名",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "電車はたぶん遅れます。",
+   "ja": "<ruby>電<rt>でん</rt>車<rt>しゃ</rt></ruby>は　たぶん　<ruby>遅<rt>おく</rt></ruby>れます。",
+   "kana": "でんしゃは たぶん おくれます。",
+   "romaji": "densha wa tabun okuremasu.",
+   "meaning": "電車大概會誤點",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "grammar": [
+    "2027-01-01-fukushi"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "交通"
+   ]
+  },
+  {
+   "text": "きっと",
+   "ja": "きっと",
+   "kana": "きっと",
+   "romaji": "kitto",
+   "meaning": "一定。說話的人很有把握，但還是推測",
+   "kind": "word",
+   "form": "word",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "tags": [
+    "形容詞・副詞"
+   ]
+  },
+  {
+   "text": "友達はきっと来ます。",
+   "ja": "<ruby>友<rt>とも</rt>達<rt>だち</rt></ruby>は　きっと　<ruby>来<rt>き</rt></ruby>ます。",
+   "kana": "ともだちは きっと きます。",
+   "romaji": "tomodachi wa kitto kimasu.",
+   "meaning": "朋友一定會來",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "grammar": [
+    "2027-01-01-fukushi"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "家族・人",
+    "動詞"
+   ]
+  },
+  {
+   "text": "今朝は早く起きました。",
+   "ja": "<ruby>今朝<rt>けさ</rt></ruby>は　<ruby>早<rt>はや</rt></ruby>く　<ruby>起<rt>お</rt></ruby>きました。",
+   "kana": "けさは はやく おきました。",
+   "romaji": "kesa wa hayaku okimashita.",
+   "meaning": "今天早上很早就起床了",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "grammar": [
+    "2027-01-01-fukushi"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "動詞"
+   ]
+  },
+  {
+   "text": "昨日はよく寝ました。",
+   "ja": "<ruby>昨日<rt>きのう</rt></ruby>は　よく　<ruby>寝<rt>ね</rt></ruby>ました。",
+   "kana": "きのうは よく ねました。",
+   "romaji": "kinou wa yoku nemashita.",
+   "meaning": "昨天睡得很好 — 這裡的 よく 是「好好地」，不是「常常」",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "grammar": [
+    "2027-01-01-fukushi"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "動詞"
+   ]
+  },
+  {
+   "text": "図書館では静かに話します。",
+   "ja": "<ruby>図<rt>と</rt>書<rt>しょ</rt>館<rt>かん</rt></ruby>では　<ruby>静<rt>しず</rt></ruby>かに　<ruby>話<rt>はな</rt></ruby>します。",
+   "kana": "としょかんでは しずかに はなします。",
+   "romaji": "toshokan de wa shizuka ni hanashimasu.",
+   "meaning": "在圖書館會小聲說話",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "grammar": [
+    "2027-01-01-fukushi"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "場所",
+    "動詞"
+   ]
+  },
+  {
+   "text": "日本語を上手に話したいです。",
+   "ja": "<ruby>日<rt>に</rt>本<rt>ほん</rt>語<rt>ご</rt></ruby>を　<ruby>上手<rt>じょうず</rt></ruby>に　<ruby>話<rt>はな</rt></ruby>したいです。",
+   "kana": "にほんごを じょうずに はなしたいです。",
+   "romaji": "nihongo o jouzu ni hanashitai desu.",
+   "meaning": "我想把日文說好",
+   "kind": "word",
+   "form": "sentence",
+   "lessons": [
+    {
+     "date": "2027-01-01",
+     "href": "lessons/2027-01-01-fukushi.html",
+     "title": "花火はとてもきれいでした"
+    }
+   ],
+   "grammar": [
+    "2027-01-01-fukushi"
+   ],
+   "tags": [
+    "形容詞・副詞",
+    "動詞"
+   ]
+  },
+  {
    "text": "大晦日は一年の最後の日です。",
    "ja": "<ruby>大晦日<rt>おおみそか</rt></ruby>は　<ruby>一<rt>いち</rt>年<rt>ねん</rt></ruby>の　<ruby>最<rt>さい</rt>後<rt>ご</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>です。",
    "kana": "おおみそかは いちねんの さいごのひです。",

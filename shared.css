@@ -427,7 +427,7 @@ rt {
 }
 .site-header-inner .site-nav a {
   font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 14px; letter-spacing: .05em;
-  color: var(--ink-soft); text-decoration: none;
+  color: var(--ink-soft); text-decoration: none; white-space: nowrap;
   padding: 5px 13px; border-radius: 999px; transition: background .2s, color .2s;
 }
 .site-header-inner .site-nav a:hover { color: var(--accent); }
@@ -471,7 +471,9 @@ rt {
 /* 手機版 M1：導覽膠囊（含家圖示）整寬排第一排，音量膠囊置中換到第二排 */
 @media (max-width: 560px) {
   .site-header-inner { flex-wrap: wrap; justify-content: center; padding: 12px 20px; gap: 11px; }
-  .site-header-inner .site-nav { order: 1; width: 100%; justify-content: center; }
+  .site-header-inner .site-nav { order: 1; width: 100%; justify-content: center; gap: 2px; }
+  /* 五個分頁平分剩下的寬度；左右留白歸零，窄螢幕才不會把兩個字擠成上下兩行 */
+  .site-header-inner .site-nav a:not(.nav-home) { flex: 1; padding: 5px 0; text-align: center; }
   .site-control { order: 2; }
   .site-control .vol-slider { width: 54px; }
 }

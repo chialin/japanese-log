@@ -148,8 +148,11 @@ async function service(method, route, body) {
 }
 
 async function serviceError(res) {
-  const { error } = await res.json().catch(() => ({}));
-  return new Error(`發音服務 ${res.status}${error ? '：' + error : ''}`);
+  const { error, code } = await res.json().catch(() => ({}));
+  const e = new Error(`發音服務 ${res.status}${error ? '：' + error : ''}`);
+  // 新版發音服務（chialin/azure-tts-mcp）給 code，舊版只有中文訊息
+  e.dailyLimit = code === 'daily_limit' || Boolean(error?.includes('用量已滿'));
+  return e;
 }
 
 async function listOnline() {
@@ -470,7 +473,7 @@ for (const [text, files] of texts) {
   } catch (err) {
     failed++;
     console.log('✗ ' + err.message);
-    if (CLOUD && err.message.includes('用量已滿')) { console.log('今天的額度用完了，剩下的明天（日本時間）再跑一次。'); break; }
+    if (CLOUD && err.dailyLimit) { console.log('今天的額度用完了，剩下的明天（日本時間）再跑一次。'); break; }
   }
 }
 

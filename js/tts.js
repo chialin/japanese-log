@@ -18,6 +18,8 @@ window.JTalk = (function () {
   // 上傳用 scripts/upload-audio.mjs；設計見 docs/superpowers/specs/2026-12-15-audio-azure-r2-design.md
   const AUDIO_ORIGIN = 'https://audio.nihongo.chialin.me';
   const AUDIO_BASE = AUDIO_ORIGIN + '/mayu/';
+  // 同名的音檔換過聲音就加一，不然瀏覽器會用存了一年的舊檔（2：漏換的 94 個音檔，從 VOICEVOX 換成 Azure）
+  const AUDIO_VER = '2';
 
   // 先跟音檔網域建立連線，第一次按播放時不用等
   try {
@@ -113,7 +115,7 @@ window.JTalk = (function () {
     // 1. 嘗試本地 mp3
     try {
       const filename = (await hashText(text)) + '.mp3';
-      const url = AUDIO_BASE + filename;
+      const url = `${AUDIO_BASE}${filename}?v=${AUDIO_VER}`;
       const audio = new Audio(url);
       audio.playbackRate = rate;
       audio.volume = _volume;

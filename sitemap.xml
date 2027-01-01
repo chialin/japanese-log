@@ -2,13 +2,13 @@
 <!-- scripts/build-seo.mjs 產生，不要手改 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://nihongo.chialin.me/credits</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://nihongo.chialin.me/grammar</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://nihongo.chialin.me/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nihongo.chialin.me/grammar</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://nihongo.chialin.me/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://nihongo.chialin.me/jikan</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://nihongo.chialin.me/kaiwa-junbi</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://nihongo.chialin.me/kamoku</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://nihongo.chialin.me/kanji</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://nihongo.chialin.me/kioku</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nihongo.chialin.me/kanji</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://nihongo.chialin.me/kioku</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://nihongo.chialin.me/kioku/biru</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://nihongo.chialin.me/kioku/botan</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://nihongo.chialin.me/kioku/daigaku</loc><lastmod>2026-12-15</lastmod></url>
@@ -164,7 +164,7 @@
   <url><loc>https://nihongo.chialin.me/lessons/2026-08-18-x-wa-y-no-mae</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://nihongo.chialin.me/lessons/2026-08-19-hon</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://nihongo.chialin.me/lessons/2026-08-19-naka</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://nihongo.chialin.me/lessons/2026-08-20-hindo</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://nihongo.chialin.me/lessons/2026-08-20-hindo</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://nihongo.chialin.me/lessons/2026-08-21-bouldering-kaiwa</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://nihongo.chialin.me/lessons/2026-08-21-kagetsu</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://nihongo.chialin.me/lessons/2026-08-21-ni-kai</loc><lastmod>2026-12-16</lastmod></url>
@@ -248,7 +248,7 @@
   <url><loc>https://nihongo.chialin.me/lessons/2026-12-23-fuyu-nenmatsu-kaiwa</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://nihongo.chialin.me/lessons/2026-12-23-nara</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://nihongo.chialin.me/lessons/2026-12-24-nanika</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://nihongo.chialin.me/lessons/2026-12-31-oomisoka-shinnenkai</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://nihongo.chialin.me/lessons/2026-12-31-oomisoka-shinnenkai</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://nihongo.chialin.me/lessons/2027-01-01-fukushi</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://nihongo.chialin.me/my-name-katakana</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://nihongo.chialin.me/resources</loc><lastmod>2026-12-15</lastmod></url>

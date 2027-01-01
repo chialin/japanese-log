@@ -10,7 +10,9 @@ The learner (Scarlett) is studying from zero. She finished the hiragana 五十�
 
 ## No Build Commands
 
-There is no build, lint, or test step. Development workflow:
+沒有建置步驟。push 到 `main` 或開 PR 時 GitHub Actions 會跑兩個檢查：題庫格式（`vocab-check.yml`）和手機版選單（`layout-check.yml`，
+用瀏覽器量 320～641px，選項折成兩行就失敗；改導覽列或 `shared.css` 的 `.site-nav` 後先看它，本機跑法寫在 `scripts/test-browser/nav.test.mjs` 開頭）。
+Development workflow:
 - Open HTML files directly in a browser to preview
 - `git add . && git commit -m "..." && git push` — Cloudflare Pages auto-deploys in ~1 分鐘
 

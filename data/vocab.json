@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "words": [
   {
    "text": "大晦日は一年の最後の日です。",
@@ -2446,30 +2446,6 @@
    ],
    "tags": [
     "動詞"
-   ]
-  },
-  {
-   "text": "食べます",
-   "ja": "<ruby>食<rt>た</rt></ruby>べます",
-   "kana": "たべます",
-   "romaji": "tabemasu",
-   "meaning": "吃 — 原型 食べる（たべる）taberu 的重音在 べ",
-   "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">↘</span>た<span class=\"ar\">↗</span>べま<span class=\"ar\">↘</span>す</span></span><span class=\"acc-note\">重音在第三拍</span>",
-   "kind": "word",
-   "form": "word",
-   "lessons": [
-    {
-     "date": "2026-12-21",
-     "href": "lessons/2026-12-21-akusento.html",
-     "title": "日語的聲調"
-    }
-   ],
-   "grammar": [
-    "2026-12-21-akusento"
-   ],
-   "tags": [
-    "動詞",
-    "食物"
    ]
   },
   {
@@ -10837,26 +10813,6 @@
    "romaji": "midori",
    "meaning": "綠色 — 名詞，沒有 い 形容詞的形；講「綠色的鞋子」要說 緑の靴",
    "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">↗</span>み<span class=\"ar\">↘</span>どり</span></span>\n          <span class=\"acc-note\">頭高型</span>",
-   "kind": "word",
-   "form": "word",
-   "lessons": [
-    {
-     "date": "2026-10-29",
-     "href": "lessons/2026-10-29-atarashii-kutsu.html",
-     "title": "新しい靴を買いました"
-    }
-   ],
-   "tags": [
-    "形容詞・副詞"
-   ]
-  },
-  {
-   "text": "黒",
-   "ja": "<ruby>黒<rt>くろ</rt></ruby>",
-   "kana": "くろ",
-   "romaji": "kuro",
-   "meaning": "黑色 — 名詞；另外有い形容詞 黒い（くろい），黒い靴 和 黒の靴 都可以",
-   "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">↗</span>く<span class=\"ar\">↘</span>ろ</span></span>\n          <span class=\"acc-note\">頭高型</span>",
    "kind": "word",
    "form": "word",
    "lessons": [
@@ -19542,25 +19498,6 @@
    ]
   },
   {
-   "text": "本日",
-   "ja": "<ruby>本<rt>ほん</rt>日<rt>じつ</rt></ruby>",
-   "kana": "ほんじつ",
-   "romaji": "honjitsu",
-   "meaning": "本日 — 比今日（熟字訓）正式，店家公告與廣播常用",
-   "kind": "word",
-   "form": "word",
-   "lessons": [
-    {
-     "date": "2026-08-26",
-     "href": "lessons/2026-08-26-aite-imasu.html",
-     "title": "空いていますか"
-    }
-   ],
-   "tags": [
-    "時間・日期"
-   ]
-  },
-  {
    "text": "毎日",
    "ja": "<ruby>毎<rt>まい</rt>日<rt>にち</rt></ruby>",
    "kana": "まいにち",
@@ -22279,26 +22216,6 @@
    ]
   },
   {
-   "text": "商品",
-   "ja": "<ruby>商<rt>しょう</rt>品<rt>ひん</rt></ruby>",
-   "kana": "しょうひん",
-   "romaji": "shouhin",
-   "meaning": "商品 — 店裡賣的每一樣東西；摩斯點餐畫面上也是這個字",
-   "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">→</span>しょうひん<span class=\"ar\">→</span></span></span>\n          <span class=\"acc-note\">平板型</span>",
-   "kind": "word",
-   "form": "word",
-   "lessons": [
-    {
-     "date": "2026-08-18",
-     "href": "lessons/2026-08-18-machi-tana-shouhin.html",
-     "title": "街・棚・商品の単語"
-    }
-   ],
-   "tags": [
-    "購物"
-   ]
-  },
-  {
    "text": "値段",
    "ja": "<ruby>値<rt>ね</rt>段<rt>だん</rt></ruby>",
    "kana": "ねだん",
@@ -24413,26 +24330,6 @@
    ]
   },
   {
-   "text": "犬",
-   "ja": "<ruby>犬<rt>いぬ</rt></ruby>",
-   "kana": "いぬ",
-   "romaji": "inu",
-   "meaning": "狗 — い 低、ぬ 高，助詞接上去就掉回低（犬が↓）",
-   "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">↘</span>い<span class=\"ar\">↗</span>ぬ</span></span>\n          <span class=\"acc-note\">尾高型</span>",
-   "kind": "word",
-   "form": "word",
-   "lessons": [
-    {
-     "date": "2026-08-16",
-     "href": "lessons/2026-08-16-x-ga-imasu.html",
-     "title": "Xがいます"
-    }
-   ],
-   "tags": [
-    "自然"
-   ]
-  },
-  {
    "text": "銀行に警備員がいます。",
    "ja": "<ruby>銀<rt>ぎん</rt>行<rt>こう</rt></ruby>に<ruby>警<rt>けい</rt>備<rt>び</rt>員<rt>いん</rt></ruby>がいます。",
    "kana": "ぎんこうにけいびいんがいます。",
@@ -24914,25 +24811,6 @@
    "romaji": "niwa",
    "meaning": "院子、庭院 — 日式住宅的前後院",
    "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">→</span>にわ<span class=\"ar\">→</span></span></span>\n          <span class=\"acc-note\">平板型</span>",
-   "kind": "word",
-   "form": "word",
-   "lessons": [
-    {
-     "date": "2026-08-14",
-     "href": "lessons/2026-08-14-basho-mono-tango.html",
-     "title": "場所と物の単語 ＋ 雨が降る"
-    }
-   ],
-   "tags": [
-    "場所"
-   ]
-  },
-  {
-   "text": "家",
-   "ja": "<ruby>家<rt>いえ</rt></ruby>",
-   "kana": "いえ",
-   "romaji": "ie",
-   "meaning": "家、房子 — 指建築物本身；音讀是 か（家族 かぞく）",
    "kind": "word",
    "form": "word",
    "lessons": [
@@ -27092,26 +26970,6 @@
    ]
   },
   {
-   "text": "映画",
-   "ja": "<ruby>映画<rt>えいが</rt></ruby>",
-   "kana": "えいが",
-   "romaji": "eiga",
-   "meaning": "電影 — 映画を見ます＝看電影",
-   "accent": "<span class=\"acc\"><span class=\"acc-k\"><span class=\"ar\">→</span>えーが<span class=\"ar\">→</span></span></span><span class=\"acc-note\">平板型 · 唸 えーが</span>",
-   "kind": "word",
-   "form": "word",
-   "lessons": [
-    {
-     "date": "2026-08-11",
-     "href": "lessons/2026-08-11-masu-kei-tango.html",
-     "title": "助詞「を」：動作的對象"
-    }
-   ],
-   "tags": [
-    "生活雜貨"
-   ]
-  },
-  {
    "text": "山へ行きます",
    "ja": "<ruby>山<rt>やま</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
    "kana": "やまへ いきます。",
@@ -27343,29 +27201,6 @@
    ],
    "tags": [
     "身體・健康"
-   ]
-  },
-  {
-   "text": "聞こえますか",
-   "ja": "<ruby>聞<rt>き</rt></ruby>こえますか？",
-   "kana": "きこえますか？",
-   "romaji": "kikoemasu ka?",
-   "meaning": "（我的聲音）聽得到嗎？ — 聲音自己傳過去，跟對方想不想聽無關",
-   "kind": "word",
-   "form": "sentence",
-   "lessons": [
-    {
-     "date": "2026-08-07",
-     "href": "lessons/2026-08-07-kikoemasu.html",
-     "title": "〜が聞こえます・〜が見えます"
-    }
-   ],
-   "grammar": [
-    "2026-08-07-kikoemasu"
-   ],
-   "tags": [
-    "問候・句型",
-    "動詞"
    ]
   },
   {
@@ -31129,30 +30964,6 @@
    ]
   },
   {
-   "text": "絵",
-   "ja": "<ruby>絵<rt>え</rt></ruby>",
-   "kana": "え",
-   "romaji": "e",
-   "meaning": "畫作、圖畫",
-   "kind": "word",
-   "form": "word",
-   "lessons": [
-    {
-     "date": "2026-07-29",
-     "href": "lessons/2026-07-29-koko-soko-asoko.html",
-     "title": "ここ・そこ・あそこ"
-    },
-    {
-     "date": "2026-07-29",
-     "href": "lessons/2026-07-29-kono-sono-ano.html",
-     "title": "この・その・あの"
-    }
-   ],
-   "tags": [
-    "生活雜貨"
-   ]
-  },
-  {
    "text": "写真",
    "ja": "<ruby>写真<rt>しゃしん</rt></ruby>",
    "kana": "しゃしん",
@@ -32366,8 +32177,8 @@
   },
   {
    "text": "紙",
-   "ja": "紙（かみ）",
-   "kana": "紙（かみ）",
+   "ja": "<ruby>紙<rt>かみ</rt></ruby>",
+   "kana": "かみ",
    "romaji": "kami",
    "meaning": "紙",
    "kind": "word",
@@ -32404,8 +32215,8 @@
   },
   {
    "text": "読みます",
-   "ja": "読みます（よみます）",
-   "kana": "読みます（よみます）",
+   "ja": "<ruby>読<rt>よ</rt></ruby>みます",
+   "kana": "よみます",
    "romaji": "yomimasu",
    "meaning": "讀、閱讀",
    "kind": "word",
@@ -32424,8 +32235,8 @@
   },
   {
    "text": "買います",
-   "ja": "買います（かいます）",
-   "kana": "買います（かいます）",
+   "ja": "<ruby>買<rt>か</rt></ruby>います",
+   "kana": "かいます",
    "romaji": "kaimasu",
    "meaning": "買",
    "kind": "word",
@@ -32444,8 +32255,8 @@
   },
   {
    "text": "音楽を聞きます",
-   "ja": "音楽を聞きます（おんがくをききます）",
-   "kana": "音楽を聞きます（おんがくをききます）",
+   "ja": "<ruby>音<rt>おん</rt>楽<rt>がく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きます",
+   "kana": "おんがくをききます",
    "romaji": "ongaku o kikimasu",
    "meaning": "聽音樂 — 聞きます 也可以是「聽」或「問」，靠助詞跟前後文分辨",
    "kind": "word",
@@ -32927,8 +32738,8 @@
   },
   {
    "text": "食べます",
-   "ja": "食べます（たべます）",
-   "kana": "食べます（たべます）",
+   "ja": "<ruby>食<rt>た</rt></ruby>べます",
+   "kana": "たべます",
    "romaji": "tabemasu",
    "meaning": "吃 — 禮貌形・現在形",
    "kind": "word",
@@ -32938,7 +32749,15 @@
      "date": "2026-07-22",
      "href": "lessons/2026-07-22-tabemashita.html",
      "title": "口語練習"
+    },
+    {
+     "date": "2026-12-21",
+     "href": "lessons/2026-12-21-akusento.html",
+     "title": "日語的聲調"
     }
+   ],
+   "grammar": [
+    "2026-12-21-akusento"
    ],
    "tags": [
     "動詞",
@@ -32947,8 +32766,8 @@
   },
   {
    "text": "食べました",
-   "ja": "食べました（たべました）",
-   "kana": "食べました（たべました）",
+   "ja": "<ruby>食<rt>た</rt></ruby>べました",
+   "kana": "たべました",
    "romaji": "tabemashita",
    "meaning": "吃了 — 禮貌形・過去形",
    "kind": "word",
@@ -32967,8 +32786,8 @@
   },
   {
    "text": "何を食べましたか",
-   "ja": "何を食べましたか？（なにを たべましたか）",
-   "kana": "何を食べましたか？（なにを たべましたか）",
+   "ja": "<ruby>何<rt>なに</rt></ruby>を<ruby>食<rt>た</rt></ruby>べましたか？",
+   "kana": "なにをたべましたか？",
    "romaji": "nani o tabemashita ka",
    "meaning": "你吃了什麼？",
    "kind": "word",
@@ -32987,8 +32806,8 @@
   },
   {
    "text": "冷麺を食べました",
-   "ja": "冷麺を食べました。（れいめんを たべました）",
-   "kana": "冷麺を食べました。（れいめんを たべました）",
+   "ja": "<ruby>冷<rt>れい</rt>麺<rt>めん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べました。",
+   "kana": "れいめんをたべました。",
    "romaji": "reimen o tabemashita",
    "meaning": "我吃了冷麵。",
    "kind": "word",
@@ -33006,8 +32825,8 @@
   },
   {
    "text": "昨日なに食べた",
-   "ja": "昨日なに食べた？（きのう なに たべた）",
-   "kana": "昨日なに食べた？（きのう なに たべた）",
+   "ja": "<ruby>昨日<rt>きのう</rt></ruby>なに<ruby>食<rt>た</rt></ruby>べた？",
+   "kana": "きのうなにたべた？",
    "romaji": "kinou nani tabeta",
    "meaning": "昨天吃了什麼？ — 對朋友",
    "kind": "word",
@@ -33026,8 +32845,8 @@
   },
   {
    "text": "冷麺食べた",
-   "ja": "冷麺食べた。（れいめん たべた）",
-   "kana": "冷麺食べた。（れいめん たべた）",
+   "ja": "<ruby>冷<rt>れい</rt>麺<rt>めん</rt>食<rt>た</rt></ruby>べた。",
+   "kana": "れいめんたべた。",
    "romaji": "reimen tabeta",
    "meaning": "吃了冷麵。 — 對朋友（助詞を也常省略）",
    "kind": "word",
@@ -33045,8 +32864,8 @@
   },
   {
    "text": "昨日何を食べましたか",
-   "ja": "昨日何を食べましたか。（きのう なにを たべましたか）",
-   "kana": "昨日何を食べましたか。（きのう なにを たべましたか）",
+   "ja": "<ruby>昨日<rt>きのう</rt></ruby><ruby>何<rt>なに</rt></ruby>を<ruby>食<rt>た</rt></ruby>べましたか。",
+   "kana": "きのうなにをたべましたか。",
    "romaji": "kinou nani o tabemashita ka",
    "meaning": "昨天吃了什麼？ — 對老師",
    "kind": "word",
@@ -33066,8 +32885,8 @@
   },
   {
    "text": "冷麺",
-   "ja": "冷麺（れいめん）",
-   "kana": "冷麺（れいめん）",
+   "ja": "<ruby>冷<rt>れい</rt>麺<rt>めん</rt></ruby>",
+   "kana": "れいめん",
    "romaji": "reimen",
    "meaning": "冷麵 — cold noodle",
    "kind": "word",
@@ -33085,8 +32904,8 @@
   },
   {
    "text": "復習",
-   "ja": "復習（ふくしゅう）",
-   "kana": "復習（ふくしゅう）",
+   "ja": "<ruby>復<rt>ふく</rt>習<rt>しゅう</rt></ruby>",
+   "kana": "ふくしゅう",
    "romaji": "fukushuu",
    "meaning": "複習 — 上課常聽到的詞",
    "kind": "word",
@@ -33104,8 +32923,8 @@
   },
   {
    "text": "牛",
-   "ja": "牛（うし）",
-   "kana": "牛（うし）",
+   "ja": "<ruby>牛<rt>うし</rt></ruby>",
+   "kana": "うし",
    "romaji": "ushi",
    "meaning": "牛 — う低 ↗ し高",
    "kind": "word",
@@ -33123,8 +32942,8 @@
   },
   {
    "text": "絵",
-   "ja": "絵（え）",
-   "kana": "絵（え）",
+   "ja": "<ruby>絵<rt>え</rt></ruby>",
+   "kana": "え",
    "romaji": "e",
    "meaning": "畫、圖 — 短短一拍",
    "kind": "word",
@@ -33134,6 +32953,16 @@
      "date": "2026-07-22",
      "href": "lessons/2026-07-22-tabemashita.html",
      "title": "口語練習"
+    },
+    {
+     "date": "2026-07-29",
+     "href": "lessons/2026-07-29-koko-soko-asoko.html",
+     "title": "ここ・そこ・あそこ"
+    },
+    {
+     "date": "2026-07-29",
+     "href": "lessons/2026-07-29-kono-sono-ano.html",
+     "title": "この・その・あの"
     }
    ],
    "tags": [
@@ -33142,8 +32971,8 @@
   },
   {
    "text": "駅",
-   "ja": "駅（えき）",
-   "kana": "駅（えき）",
+   "ja": "<ruby>駅<rt>えき</rt></ruby>",
+   "kana": "えき",
    "romaji": "eki",
    "meaning": "車站 — え＋き，非長音",
    "kind": "word",
@@ -33161,8 +32990,8 @@
   },
   {
    "text": "映画",
-   "ja": "映画（えいが）",
-   "kana": "映画（えいが）",
+   "ja": "<ruby>映<rt>えい</rt>画<rt>が</rt></ruby>",
+   "kana": "えいが",
    "romaji": "eiga",
    "meaning": "電影 — 唸作「エーガ」",
    "kind": "word",
@@ -33172,6 +33001,11 @@
      "date": "2026-07-22",
      "href": "lessons/2026-07-22-tabemashita.html",
      "title": "口語練習"
+    },
+    {
+     "date": "2026-08-11",
+     "href": "lessons/2026-08-11-masu-kei-tango.html",
+     "title": "助詞「を」：動作的對象"
     }
    ],
    "tags": [
@@ -33180,8 +33014,8 @@
   },
   {
    "text": "丁寧な言葉",
-   "ja": "丁寧な言葉（ていねいな ことば）",
-   "kana": "丁寧な言葉（ていねいな ことば）",
+   "ja": "<ruby>丁<rt>てい</rt>寧<rt>ねい</rt></ruby>な<ruby>言<rt>こと</rt>葉<rt>ば</rt></ruby>",
+   "kana": "ていねいなことば",
    "romaji": "teinei na kotoba",
    "meaning": "客氣的用語",
    "kind": "word",
@@ -33202,8 +33036,8 @@
   },
   {
    "text": "丁寧に話します",
-   "ja": "丁寧に話します（ていねいに はなします）",
-   "kana": "丁寧に話します（ていねいに はなします）",
+   "ja": "<ruby>丁<rt>てい</rt>寧<rt>ねい</rt></ruby>に<ruby>話<rt>はな</rt></ruby>します",
+   "kana": "ていねいにはなします",
    "romaji": "teinei ni hanashimasu",
    "meaning": "講話有禮貌",
    "kind": "word",
@@ -33247,8 +33081,8 @@
   },
   {
    "text": "丁寧に書きます",
-   "ja": "丁寧に書きます（ていねいに かきます）",
-   "kana": "丁寧に書きます（ていねいに かきます）",
+   "ja": "<ruby>丁<rt>てい</rt>寧<rt>ねい</rt></ruby>に<ruby>書<rt>か</rt></ruby>きます",
+   "kana": "ていねいにかきます",
    "romaji": "teinei ni kakimasu",
    "meaning": "工整地寫、仔細地寫",
    "kind": "word",
@@ -33270,8 +33104,8 @@
   },
   {
    "text": "丁寧な仕事",
-   "ja": "丁寧な仕事（ていねいな しごと）",
-   "kana": "丁寧な仕事（ていねいな しごと）",
+   "ja": "<ruby>丁<rt>てい</rt>寧<rt>ねい</rt></ruby>な<ruby>仕<rt>し</rt>事<rt>ごと</rt></ruby>",
+   "kana": "ていねいなしごと",
    "romaji": "teinei na shigoto",
    "meaning": "做得很細的活兒",
    "kind": "word",
@@ -33293,8 +33127,8 @@
   },
   {
    "text": "丁寧語",
-   "ja": "丁寧語（ていねいご）",
-   "kana": "丁寧語（ていねいご）",
+   "ja": "<ruby>丁<rt>てい</rt>寧<rt>ねい</rt>語<rt>ご</rt></ruby>",
+   "kana": "ていねいご",
    "romaji": "teineigo",
    "meaning": "禮貌語 — 敬語三類中最基礎的一層",
    "kind": "word",
@@ -33312,8 +33146,8 @@
   },
   {
    "text": "丁寧",
-   "ja": "丁寧（ていねい）",
-   "kana": "丁寧（ていねい）",
+   "ja": "<ruby>丁<rt>てい</rt>寧<rt>ねい</rt></ruby>",
+   "kana": "ていねい",
    "romaji": "teinei",
    "meaning": "有禮貌的、仔細的 — 唸作「テーネー」",
    "kind": "word",
@@ -33447,8 +33281,8 @@
   },
   {
    "text": "久しい",
-   "ja": "久しい（ひさしい）",
-   "kana": "久しい（ひさしい）",
+   "ja": "<ruby>久<rt>ひさ</rt></ruby>しい",
+   "kana": "ひさしい",
    "romaji": "hisashii",
    "meaning": "（時間）很久的、久違的 — 形容詞",
    "kind": "word",
@@ -33467,8 +33301,8 @@
   },
   {
    "text": "三年ぶり",
-   "ja": "三年ぶり（さんねんぶり）",
-   "kana": "三年ぶり（さんねんぶり）",
+   "ja": "<ruby>三<rt>さん</rt>年<rt>ねん</rt></ruby>ぶり",
+   "kana": "さんねんぶり",
    "romaji": "san-nen buri",
    "meaning": "隔了三年 — 「ぶり」也能接具體時間",
    "kind": "word",
@@ -33487,8 +33321,8 @@
   },
   {
    "text": "聞こえますか",
-   "ja": "聞（き）こえますか？",
-   "kana": "聞（き）こえますか？",
+   "ja": "<ruby>聞<rt>き</rt></ruby>こえますか？",
+   "kana": "きこえますか？",
    "romaji": "kikoemasu ka",
    "meaning": "聽得到嗎？— 線上課開場的聲音測試",
    "kind": "word",
@@ -33498,7 +33332,15 @@
      "date": "2026-07-20",
      "href": "lessons/2026-07-20-pair-aisatsu.html",
      "title": "今日の単語"
+    },
+    {
+     "date": "2026-08-07",
+     "href": "lessons/2026-08-07-kikoemasu.html",
+     "title": "〜が聞こえます・〜が見えます"
     }
+   ],
+   "grammar": [
+    "2026-08-07-kikoemasu"
    ],
    "tags": [
     "問候・句型",
@@ -33507,8 +33349,8 @@
   },
   {
    "text": "はい、聞こえます",
-   "ja": "はい、聞（き）こえます",
-   "kana": "はい、聞（き）こえます",
+   "ja": "はい、<ruby>聞<rt>き</rt></ruby>こえます",
+   "kana": "はい、きこえます",
    "romaji": "hai, kikoemasu",
    "meaning": "聽得到 — 把「ますか」的か拿掉就是回答",
    "kind": "word",
@@ -33527,8 +33369,8 @@
   },
   {
    "text": "見えますか",
-   "ja": "見（み）えますか？",
-   "kana": "見（み）えますか？",
+   "ja": "<ruby>見<rt>み</rt></ruby>えますか？",
+   "kana": "みえますか？",
    "romaji": "miemasu ka",
    "meaning": "看得到嗎？— 跟上句同型：聞こえる（聽得到）／見える（看得到）",
    "kind": "word",
@@ -33547,8 +33389,8 @@
   },
   {
    "text": "はい、見えます",
-   "ja": "はい、見（み）えます",
-   "kana": "はい、見（み）えます",
+   "ja": "はい、<ruby>見<rt>み</rt></ruby>えます",
+   "kana": "はい、みえます",
    "romaji": "hai, miemasu",
    "meaning": "看得到",
    "kind": "word",
@@ -33716,8 +33558,8 @@
   },
   {
    "text": "見てください",
-   "ja": "見（み）てください",
-   "kana": "見（み）てください",
+   "ja": "<ruby>見<rt>み</rt></ruby>てください",
+   "kana": "みてください",
    "romaji": "mite kudasai",
    "meaning": "請看 — 見る → 見て ＋ ください",
    "kind": "word",
@@ -33736,8 +33578,8 @@
   },
   {
    "text": "聞いてください",
-   "ja": "聞（き）いてください",
-   "kana": "聞（き）いてください",
+   "ja": "<ruby>聞<rt>き</rt></ruby>いてください",
+   "kana": "きいてください",
    "romaji": "kiite kudasai",
    "meaning": "請聽 — 聞く → 聞いて ＋ ください",
    "kind": "word",
@@ -33801,8 +33643,8 @@
   },
   {
    "text": "正解",
-   "ja": "正解（せいかい）",
-   "kana": "正解（せいかい）",
+   "ja": "<ruby>正<rt>せい</rt>解<rt>かい</rt></ruby>",
+   "kana": "せいかい",
    "romaji": "seikai",
    "meaning": "正確答案、答對了 — 老師確認答案時會說的詞",
    "kind": "word",
@@ -33821,8 +33663,8 @@
   },
   {
    "text": "家",
-   "ja": "家（いえ）",
-   "kana": "家（いえ）",
+   "ja": "<ruby>家<rt>いえ</rt></ruby>",
+   "kana": "いえ",
    "romaji": "ie",
    "meaning": "家、房子 — 「い」「え」都是短音，兩拍唸得乾脆一點，別跟長音的「いいえ」搞混",
    "kind": "word",
@@ -33832,6 +33674,11 @@
      "date": "2026-07-14",
      "href": "lessons/2026-07-14-classroom-vocab.html",
      "title": "今日の単語"
+    },
+    {
+     "date": "2026-08-14",
+     "href": "lessons/2026-08-14-basho-mono-tango.html",
+     "title": "場所と物の単語 ＋ 雨が降る"
     }
    ],
    "tags": [
@@ -33840,8 +33687,8 @@
   },
   {
    "text": "椅子",
-   "ja": "椅子（いす）",
-   "kana": "椅子（いす）",
+   "ja": "<ruby>椅<rt>い</rt>子<rt>す</rt></ruby>",
+   "kana": "いす",
    "romaji": "isu",
    "meaning": "椅子",
    "kind": "word",
@@ -33859,8 +33706,8 @@
   },
   {
    "text": "犬",
-   "ja": "犬（いぬ）",
-   "kana": "犬（いぬ）",
+   "ja": "<ruby>犬<rt>いぬ</rt></ruby>",
+   "kana": "いぬ",
    "romaji": "inu",
    "meaning": "狗 — 平板型重音（0型）：「い」低、「ぬ」高，符號 ↘い↗ぬ 標示的就是這一低一高的走勢；後面接助詞（犬が、犬は…）音同樣維持高，不會再降下來",
    "kind": "word",
@@ -33870,6 +33717,11 @@
      "date": "2026-07-14",
      "href": "lessons/2026-07-14-classroom-vocab.html",
      "title": "今日の単語"
+    },
+    {
+     "date": "2026-08-16",
+     "href": "lessons/2026-08-16-x-ga-imasu.html",
+     "title": "Xがいます"
     }
    ],
    "tags": [
@@ -33897,8 +33749,8 @@
   },
   {
    "text": "雨",
-   "ja": "雨（あめ）",
-   "kana": "雨（あめ）",
+   "ja": "<ruby>雨<rt>あめ</rt></ruby>",
+   "kana": "あめ",
    "romaji": "ame",
    "meaning": "雨、下雨 — 天氣詞彙",
    "kind": "word",
@@ -33916,8 +33768,8 @@
   },
   {
    "text": "朝ご飯",
-   "ja": "朝ご飯（あさごはん）",
-   "kana": "朝ご飯（あさごはん）",
+   "ja": "<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>",
+   "kana": "あさごはん",
    "romaji": "asa gohan",
    "meaning": "早餐 — 朝（あさ，早上）＋ご飯（ごはん，飯、餐）",
    "kind": "word",
@@ -33956,8 +33808,8 @@
   },
   {
    "text": "赤",
-   "ja": "赤（あか）",
-   "kana": "赤（あか）",
+   "ja": "<ruby>赤<rt>あか</rt></ruby>",
+   "kana": "あか",
    "romaji": "aka",
    "meaning": "紅色（名詞）— 形容詞形是「赤い（あかい）」",
    "kind": "word",
@@ -33975,8 +33827,8 @@
   },
   {
    "text": "白",
-   "ja": "白（しろ）",
-   "kana": "白（しろ）",
+   "ja": "<ruby>白<rt>しろ</rt></ruby>",
+   "kana": "しろ",
    "romaji": "shiro",
    "meaning": "白色（名詞）— 形容詞形是「白い（しろい）」",
    "kind": "word",
@@ -33994,8 +33846,8 @@
   },
   {
    "text": "青",
-   "ja": "青（あお）",
-   "kana": "青（あお）",
+   "ja": "<ruby>青<rt>あお</rt></ruby>",
+   "kana": "あお",
    "romaji": "ao",
    "meaning": "藍色（名詞）— 形容詞形是「青い（あおい）」",
    "kind": "word",
@@ -34013,8 +33865,8 @@
   },
   {
    "text": "黒",
-   "ja": "黒（くろ）",
-   "kana": "黒（くろ）",
+   "ja": "<ruby>黒<rt>くろ</rt></ruby>",
+   "kana": "くろ",
    "romaji": "kuro",
    "meaning": "黑色（名詞）— 形容詞形是「黒い（くろい）」",
    "kind": "word",
@@ -34024,6 +33876,11 @@
      "date": "2026-07-12",
      "href": "lessons/2026-07-12-colors-asagohan.html",
      "title": "今日の単語"
+    },
+    {
+     "date": "2026-10-29",
+     "href": "lessons/2026-10-29-atarashii-kutsu.html",
+     "title": "新しい靴を買いました"
     }
    ],
    "tags": [
@@ -34032,8 +33889,8 @@
   },
   {
    "text": "次は渋谷です",
-   "ja": "次は〇〇です（つぎは〇〇です）",
-   "kana": "次は〇〇です（つぎは〇〇です）",
+   "ja": "<ruby>次<rt>つぎ</rt></ruby>は〇〇です",
+   "kana": "つぎは〇〇です",
    "romaji": "tsugi wa 〇〇 desu",
    "meaning": "下一站是〇〇 — 電車廣播開頭句型，〇〇代入站名；範例音檔唸的是「次は渋谷です」",
    "kind": "word",
@@ -34052,8 +33909,8 @@
   },
   {
    "text": "次の駅",
-   "ja": "次の駅（つぎのえき）",
-   "kana": "次の駅（つぎのえき）",
+   "ja": "<ruby>次<rt>つぎ</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>",
+   "kana": "つぎのえき",
    "romaji": "tsugi no eki",
    "meaning": "下一站、下一個車站",
    "kind": "word",
@@ -34071,8 +33928,8 @@
   },
   {
    "text": "次は渋谷、渋谷です",
-   "ja": "次は渋谷、渋谷です（つぎはしぶや、しぶやです）",
-   "kana": "次は渋谷、渋谷です（つぎはしぶや、しぶやです）",
+   "ja": "<ruby>次<rt>つぎ</rt></ruby>は<ruby>渋<rt>しぶ</rt>谷<rt>や</rt></ruby>、<ruby>渋<rt>しぶ</rt>谷<rt>や</rt></ruby>です",
+   "kana": "つぎはしぶや、しぶやです",
    "romaji": "tsugi wa Shibuya, Shibuya desu",
    "meaning": "下一站是澀谷、澀谷。— 實際廣播範例，站名常連唸兩次（先接在句型裡，再單獨重複一次）",
    "kind": "word",
@@ -34091,8 +33948,8 @@
   },
   {
    "text": "まもなく発車します",
-   "ja": "まもなく発車します（まもなくはっしゃします）",
-   "kana": "まもなく発車します（まもなくはっしゃします）",
+   "ja": "まもなく<ruby>発<rt>はっ</rt>車<rt>しゃ</rt></ruby>します",
+   "kana": "まもなくはっしゃします",
    "romaji": "mamonaku hassha shimasu",
    "meaning": "即將發車",
    "kind": "word",
@@ -34110,8 +33967,8 @@
   },
   {
    "text": "まもなく到着します",
-   "ja": "まもなく到着します（まもなくとうちゃくします）",
-   "kana": "まもなく到着します（まもなくとうちゃくします）",
+   "ja": "まもなく<ruby>到<rt>とう</rt>着<rt>ちゃく</rt></ruby>します",
+   "kana": "まもなくとうちゃくします",
    "romaji": "mamonaku tōchaku shimasu",
    "meaning": "即將到站",
    "kind": "word",
@@ -34129,8 +33986,8 @@
   },
   {
    "text": "渋谷ちゃく",
-   "ja": "〇〇着（〇〇ちゃく）",
-   "kana": "〇〇着（〇〇ちゃく）",
+   "ja": "〇〇<ruby>着<rt>ちゃく</rt></ruby>",
+   "kana": "〇〇ちゃく",
    "romaji": "〇〇 chaku",
    "meaning": "到達〇〇 — 常見於時刻表、電子看板顯示終點站；範例音檔唸的是「渋谷着（しぶやちゃく）」",
    "kind": "word",
@@ -34407,8 +34264,8 @@
   },
   {
    "text": "本日",
-   "ja": "本日（ほんじつ）",
-   "kana": "本日（ほんじつ）",
+   "ja": "<ruby>本<rt>ほん</rt>日<rt>じつ</rt></ruby>",
+   "kana": "ほんじつ",
    "romaji": "hon · jitsu",
    "meaning": "今天（正式說法）— 比日常說的「今日（きょう）」更書面、更常出現在菜單、公告上",
    "kind": "word",
@@ -34418,6 +34275,11 @@
      "date": "2026-07-08",
      "href": "lessons/2026-07-08-lunch-menu.html",
      "title": "午餐菜單"
+    },
+    {
+     "date": "2026-08-26",
+     "href": "lessons/2026-08-26-aite-imasu.html",
+     "title": "空いていますか"
     }
    ],
    "tags": [
@@ -34426,8 +34288,8 @@
   },
   {
    "text": "総菜",
-   "ja": "総菜（そうざい）",
-   "kana": "総菜（そうざい）",
+   "ja": "<ruby>総<rt>そう</rt>菜<rt>ざい</rt></ruby>",
+   "kana": "そうざい",
    "romaji": "sō · zai",
    "meaning": "家常配菜、小菜 — 「デリ風総菜」＝西式熟食風的配菜，超市熟食區也常看到這個字",
    "kind": "word",
@@ -34445,8 +34307,8 @@
   },
   {
    "text": "メイン料理",
-   "ja": "メイン料理（めいんりょうり）",
-   "kana": "メイン料理（めいんりょうり）",
+   "ja": "メイン<ruby>料<rt>りょう</rt>理<rt>り</rt></ruby>",
+   "kana": "メインりょうり",
    "romaji": "mein ryōri",
    "meaning": "主餐、主菜 — メイン（英語 main）＋ 料理（りょうり，料理）；「本日のメイン料理」＝今日主餐",
    "kind": "word",
@@ -34464,8 +34326,8 @@
   },
   {
    "text": "デザート盛り合わせ",
-   "ja": "デザート盛り合わせ（でざーともりあわせ）",
-   "kana": "デザート盛り合わせ（でざーともりあわせ）",
+   "ja": "デザート<ruby>盛<rt>も</rt></ruby>り<ruby>合<rt>あ</rt></ruby>わせ",
+   "kana": "デザートもりあわせ",
    "romaji": "dezāto moriawase",
    "meaning": "綜合甜點拼盤 — デザート（甜點）＋ 盛り合わせ（もりあわせ，拼盤、什錦）；布丁配冰淇淋這種組合就是典型例子",
    "kind": "word",
@@ -34521,8 +34383,8 @@
   },
   {
    "text": "合鴨",
-   "ja": "合鴨（あいがも）",
-   "kana": "合鴨（あいがも）",
+   "ja": "<ruby>合<rt>あい</rt>鴨<rt>がも</rt></ruby>",
+   "kana": "あいがも",
    "romaji": "ai · gamo",
    "meaning": "合鴨（真鴨與家鴨的雜交種）— 「合鴨スモーク」＝煙燻合鴨，是這家店的招牌トッピング之一",
    "kind": "word",
@@ -34540,8 +34402,8 @@
   },
   {
    "text": "うなぎ",
-   "ja": "鰻（うなぎ）",
-   "kana": "鰻（うなぎ）",
+   "ja": "<ruby>鰻<rt>うなぎ</rt></ruby>",
+   "kana": "うなぎ",
    "romaji": "u · nagi",
    "meaning": "鰻魚 — 跟合鴨、サーモン一樣是常見的日式食材蛋白質，蒲焼き（かばやき，蒲燒鰻）最有名；漢字筆畫多，日常常直接寫平假名うなぎ",
    "kind": "word",
@@ -34559,8 +34421,8 @@
   },
   {
    "text": "裏面",
-   "ja": "裏面（うらめん）",
-   "kana": "裏面（うらめん）",
+   "ja": "<ruby>裏<rt>うら</rt>面<rt>めん</rt></ruby>",
+   "kana": "うらめん",
    "romaji": "ura · men",
    "meaning": "背面、反面 — 「裏面よりお選びください」＝請從背面（的選項）挑選，指菜單背面還有更多品項",
    "kind": "word",
@@ -34578,8 +34440,8 @@
   },
   {
    "text": "お選びください",
-   "ja": "お選びください（おえらびください）",
-   "kana": "お選びください（おえらびください）",
+   "ja": "お<ruby>選<rt>えら</rt></ruby>びください",
+   "kana": "おえらびください",
    "romaji": "o · erabi kudasai",
    "meaning": "請挑選 — 動詞「選ぶ（えらぶ，挑選）」的敬語命令形；之前在摩斯漢堡點餐學過名詞「選択（せんたく）」，這裡是動詞版本",
    "kind": "word",
@@ -34598,8 +34460,8 @@
   },
   {
    "text": "入会",
-   "ja": "入会（にゅうかい）",
-   "kana": "入会（にゅうかい）",
+   "ja": "<ruby>入<rt>にゅう</rt>会<rt>かい</rt></ruby>",
+   "kana": "にゅうかい",
    "romaji": "nyū · kai",
    "meaning": "入會 — 入る（はいる，加入）＋ 会（かい，會、社團）；辦健身房、俱樂部會員時常用",
    "kind": "word",
@@ -34618,8 +34480,8 @@
   },
   {
    "text": "特典",
-   "ja": "特典（とくてん）",
-   "kana": "特典（とくてん）",
+   "ja": "<ruby>特<rt>とく</rt>典<rt>てん</rt></ruby>",
+   "kana": "とくてん",
    "romaji": "toku · ten",
    "meaning": "優惠、贈禮 — 傳單上「特典1〜4」就是入會送的四項好處",
    "kind": "word",
@@ -34657,8 +34519,8 @@
   },
   {
    "text": "施設料",
-   "ja": "施設料（しせつりょう）",
-   "kana": "施設料（しせつりょう）",
+   "ja": "<ruby>施<rt>し</rt>設<rt>せつ</rt>料<rt>りょう</rt></ruby>",
+   "kana": "しせつりょう",
    "romaji": "shisetsu · ryō",
    "meaning": "設施費 — 施設（しせつ，設施）＋ 料（りょう，費用）；健身房場地使用的相關費用",
    "kind": "word",
@@ -34676,8 +34538,8 @@
   },
   {
    "text": "月会費",
-   "ja": "月会費（げっかいひ）",
-   "kana": "月会費（げっかいひ）",
+   "ja": "<ruby>月<rt>げっ</rt>会<rt>かい</rt>費<rt>ひ</rt></ruby>",
+   "kana": "げっかいひ",
    "romaji": "gek · kaihi",
    "meaning": "月費 — 月（げつ，月）＋ 会費（かいひ，會費）；每月固定要繳的會員費用",
    "kind": "word",
@@ -34715,8 +34577,8 @@
   },
   {
    "text": "無料",
-   "ja": "無料（むりょう）",
-   "kana": "無料（むりょう）",
+   "ja": "<ruby>無<rt>む</rt>料<rt>りょう</rt></ruby>",
+   "kana": "むりょう",
    "romaji": "mu · ryō",
    "meaning": "免費 — 無（む，沒有）＋ 料（りょう，費用）；對比「有料（ゆうりょう）」= 需付費",
    "kind": "word",
@@ -34734,8 +34596,8 @@
   },
   {
    "text": "加圧トレーニング",
-   "ja": "加圧トレーニング（かあつトレーニング）",
-   "kana": "加圧トレーニング（かあつトレーニング）",
+   "ja": "<ruby>加<rt>か</rt>圧<rt>あつ</rt></ruby>トレーニング",
+   "kana": "かあつトレーニング",
    "romaji": "ka · atsu torēningu",
    "meaning": "加壓訓練 — 加圧（かあつ，加壓）＋ トレーニング（訓練）；用專用帶子限制血流的訓練法，是特典4的選項之一",
    "kind": "word",
@@ -34753,8 +34615,8 @@
   },
   {
    "text": "牛たん",
-   "ja": "牛たん（ぎゅうたん）",
-   "kana": "牛たん（ぎゅうたん）",
+   "ja": "<ruby>牛<rt>ぎゅう</rt></ruby>たん",
+   "kana": "ぎゅうたん",
    "romaji": "gyū · tan",
    "meaning": "牛舌 — 牛（うし，牛）＋ たん（舌頭）；仙台名物、燒烤料理常見食材",
    "kind": "word",
@@ -34772,8 +34634,8 @@
   },
   {
    "text": "牛皿",
-   "ja": "牛皿（ぎゅうざら）",
-   "kana": "牛皿（ぎゅうざら）",
+   "ja": "<ruby>牛<rt>ぎゅう</rt>皿<rt>ざら</rt></ruby>",
+   "kana": "ぎゅうざら",
    "romaji": "gyū · zara",
    "meaning": "牛肉盤 — 吉野家招牌牛丼「不加飯」的單點版本，牛肉＋皿（さら，盤子）",
    "kind": "word",
@@ -34791,8 +34653,8 @@
   },
   {
    "text": "4切",
-   "ja": "4切（よんきれ）",
-   "kana": "4切（よんきれ）",
+   "ja": "<ruby>4<rt>よん</rt>切<rt>きれ</rt></ruby>",
+   "kana": "よんきれ",
    "romaji": "yon · kire",
    "meaning": "4片 — 切（きれ）是「切片」的量詞，數牛たん的片數就用它",
    "kind": "word",
@@ -34811,8 +34673,8 @@
   },
   {
    "text": "8切",
-   "ja": "8切（はちきれ）",
-   "kana": "8切（はちきれ）",
+   "ja": "<ruby>8<rt>はち</rt>切<rt>きれ</rt></ruby>",
+   "kana": "はちきれ",
    "romaji": "hachi · kire",
    "meaning": "8片 — 看板上兩種份量分別是 4切と8切",
    "kind": "word",
@@ -34831,8 +34693,8 @@
   },
   {
    "text": "復活",
-   "ja": "復活（ふっかつ）",
-   "kana": "復活（ふっかつ）",
+   "ja": "<ruby>復<rt>ふっ</rt>活<rt>かつ</rt></ruby>",
+   "kana": "ふっかつ",
    "romaji": "fuk · katsu",
    "meaning": "復活、回歸 — 曾經下架的菜單重新販售時，日本店家很愛用這個字",
    "kind": "word",
@@ -34850,8 +34712,8 @@
   },
   {
    "text": "新",
-   "ja": "新（しん）",
-   "kana": "新（しん）",
+   "ja": "<ruby>新<rt>しん</rt></ruby>",
+   "kana": "しん",
    "romaji": "shin",
    "meaning": "新 — 貼在紅色標籤上，代表「新推出」的品項或套餐",
    "kind": "word",
@@ -34870,8 +34732,8 @@
   },
   {
    "text": "税込",
-   "ja": "税込（ぜいこみ）",
-   "kana": "税込（ぜいこみ）",
+   "ja": "<ruby>税<rt>ぜい</rt>込<rt>こみ</rt></ruby>",
+   "kana": "ぜいこみ",
    "romaji": "zei · komi",
    "meaning": "含稅 — 税（ぜい，稅）＋ 込み（こみ，包含在內）；價目表常見「本体価格（税込〇〇円）」的寫法",
    "kind": "word",
@@ -34890,8 +34752,8 @@
   },
   {
    "text": "お席",
-   "ja": "お席（おせき）",
-   "kana": "お席（おせき）",
+   "ja": "お<ruby>席<rt>せき</rt></ruby>",
+   "kana": "おせき",
    "romaji": "o · se · ki",
    "meaning": "您的座位（禮貌說法）",
    "kind": "word",
@@ -34929,8 +34791,8 @@
   },
   {
    "text": "店内飲食",
-   "ja": "店内飲食（てんないいんしょく）",
-   "kana": "店内飲食（てんないいんしょく）",
+   "ja": "<ruby>店<rt>てん</rt>内<rt>ない</rt>飲<rt>いん</rt>食<rt>しょく</rt></ruby>",
+   "kana": "てんないいんしょく",
    "romaji": "tennai · inshoku",
    "meaning": "內用、在店內飲食 — 對應「テイクアウト」（外帶）",
    "kind": "word",
@@ -34969,8 +34831,8 @@
   },
   {
    "text": "商品",
-   "ja": "商品（しょうひん）",
-   "kana": "商品（しょうひん）",
+   "ja": "<ruby>商<rt>しょう</rt>品<rt>ひん</rt></ruby>",
+   "kana": "しょうひん",
    "romaji": "shou · hin",
    "meaning": "商品、品項 — 菜單上的每一樣餐點都是「商品」",
    "kind": "word",
@@ -34980,6 +34842,11 @@
      "date": "2026-06-29",
      "href": "lessons/2026-06-29-mos-burger-order.html",
      "title": "モスバーガーで注文"
+    },
+    {
+     "date": "2026-08-18",
+     "href": "lessons/2026-08-18-machi-tana-shouhin.html",
+     "title": "街・棚・商品の単語"
     }
    ],
    "tags": [
@@ -34988,8 +34855,8 @@
   },
   {
    "text": "選択",
-   "ja": "選択（せんたく）",
-   "kana": "選択（せんたく）",
+   "ja": "<ruby>選<rt>せん</rt>択<rt>たく</rt></ruby>",
+   "kana": "せんたく",
    "romaji": "sen · taku",
    "meaning": "選擇、選取 — App 介面上按「選択」就是點選確認",
    "kind": "word",
@@ -35027,8 +34894,8 @@
   },
   {
    "text": "テーブル番号",
-   "ja": "テーブル番号（テーブルばんごう）",
-   "kana": "テーブル番号（テーブルばんごう）",
+   "ja": "テーブル<ruby>番<rt>ばん</rt>号<rt>ごう</rt></ruby>",
+   "kana": "テーブルばんごう",
    "romaji": "tēburu · bangou",
    "meaning": "桌號 — テーブル（table）＋番号（號碼）",
    "kind": "word",
@@ -35047,8 +34914,8 @@
   },
   {
    "text": "決済",
-   "ja": "決済（けっさい）",
-   "kana": "決済（けっさい）",
+   "ja": "<ruby>決<rt>けっ</rt>済<rt>さい</rt></ruby>",
+   "kana": "けっさい",
    "romaji": "kes · sai",
    "meaning": "付款、結帳 — 比「支払い」更正式，App 結帳頁常用",
    "kind": "word",
@@ -35066,8 +34933,8 @@
   },
   {
    "text": "現金不可",
-   "ja": "現金不可（げんきんふか）",
-   "kana": "現金不可（げんきんふか）",
+   "ja": "<ruby>現<rt>げん</rt>金<rt>きん</rt>不<rt>ふ</rt>可<rt>か</rt></ruby>",
+   "kana": "げんきんふか",
    "romaji": "genkin · fuka",
    "meaning": "不收現金 — 現金（genkin）＋不可（fuka，不行）；モスバーガーのセルフオーダーはカードのみ",
    "kind": "word",
@@ -35085,8 +34952,8 @@
   },
   {
    "text": "高円寺",
-   "ja": "高円寺（こうえんじ）",
-   "kana": "高円寺（こうえんじ）",
+   "ja": "<ruby>高<rt>こう</rt>円<rt>えん</rt>寺<rt>じ</rt></ruby>",
+   "kana": "こうえんじ",
    "romaji": "Kō · en · ji",
    "meaning": "東京都杉並區的車站與街區 — 古著、爵士、次文化聚集地",
    "kind": "word",
@@ -35104,8 +34971,8 @@
   },
   {
    "text": "中野",
-   "ja": "中野（なかの）",
-   "kana": "中野（なかの）",
+   "ja": "<ruby>中<rt>なか</rt>野<rt>の</rt></ruby>",
+   "kana": "なかの",
    "romaji": "Na · ka · no",
    "meaning": "東京都中野區的車站與街區 — 中野ブロードウェイ所在地",
    "kind": "word",
@@ -35119,25 +34986,6 @@
    ],
    "tags": [
     "場所"
-   ]
-  },
-  {
-   "text": "がっこう",
-   "ja": "学校（がっこう）",
-   "kana": "学校（がっこう）",
-   "romaji": "ga · k · kō",
-   "meaning": "學校 — 通学路的「学」就來自這裡 注意中間的促音「っ」：ga-k-ko-u，k 要稍微停一下",
-   "kind": "word",
-   "form": "word",
-   "lessons": [
-    {
-     "date": "2026-06-28",
-     "href": "lessons/2026-06-28-tokyo-life-vocab.html",
-     "title": "東京生活單字"
-    }
-   ],
-   "tags": [
-    "學校・工作"
    ]
   },
   {
@@ -35483,8 +35331,8 @@
   },
   {
    "text": "時期",
-   "ja": "時期（じき）",
-   "kana": "時期（じき）",
+   "ja": "<ruby>時<rt>じ</rt>期<rt>き</rt></ruby>",
+   "kana": "じき",
    "romaji": "ji · ki",
    "meaning": "時期、時節 — 常與旬搭配：旬の時期（最當季的時節）",
    "kind": "word",
@@ -35579,25 +35427,6 @@
    ]
   },
   {
-   "text": "もも",
-   "ja": "桃（もも）",
-   "kana": "桃（もも）",
-   "romaji": "momo",
-   "meaning": "桃子 — 牌子上的主角，山梨県名產",
-   "kind": "word",
-   "form": "word",
-   "lessons": [
-    {
-     "date": "2026-06-26",
-     "href": "lessons/2026-06-26-momo-fruit.html",
-     "title": "水果攤日語"
-    }
-   ],
-   "tags": [
-    "食物"
-   ]
-  },
-  {
    "text": "あんず",
    "ja": "あんず",
    "kana": "あんず",
@@ -35618,8 +35447,8 @@
   },
   {
    "text": "えん",
-   "ja": "円（えん）",
-   "kana": "円（えん）",
+   "ja": "<ruby>円<rt>えん</rt></ruby>",
+   "kana": "えん",
    "romaji": "en",
    "meaning": "日圓 — 380円、630円的「円」",
    "kind": "word",
@@ -35637,29 +35466,9 @@
    ]
   },
   {
-   "text": "ぜいこみ",
-   "ja": "税込（ぜいこみ）",
-   "kana": "税込（ぜいこみ）",
-   "romaji": "zeikomi",
-   "meaning": "含稅 — 標價已含稅，這個價就是最後付的錢",
-   "kind": "word",
-   "form": "word",
-   "lessons": [
-    {
-     "date": "2026-06-26",
-     "href": "lessons/2026-06-26-momo-fruit.html",
-     "title": "水果攤日語"
-    }
-   ],
-   "tags": [
-    "購物",
-    "數字"
-   ]
-  },
-  {
    "text": "とくばい",
-   "ja": "特売（とくばい）",
-   "kana": "特売（とくばい）",
+   "ja": "<ruby>特<rt>とく</rt>売<rt>ばい</rt></ruby>",
+   "kana": "とくばい",
    "romaji": "tokubai",
    "meaning": "特賣 — 限時特價，看到這兩字代表便宜",
    "kind": "word",
@@ -35677,8 +35486,8 @@
   },
   {
    "text": "うりきれ",
-   "ja": "売り切れ（うりきれ）",
-   "kana": "売り切れ（うりきれ）",
+   "ja": "<ruby>売<rt>う</rt></ruby>り<ruby>切<rt>き</rt></ruby>れ",
+   "kana": "うりきれ",
    "romaji": "urikire",
    "meaning": "售完 — 賣光了。牌子小字寫「売り切れの場合はご容赦ください」",
    "kind": "word",
@@ -35696,8 +35505,8 @@
   },
   {
    "text": "わけあり",
-   "ja": "訳あり（わけあり）",
-   "kana": "訳あり（わけあり）",
+   "ja": "<ruby>訳<rt>わけ</rt></ruby>あり",
+   "kana": "わけあり",
    "romaji": "wakeari",
    "meaning": "有瑕疵的特價品 — 有點碰傷所以便宜賣，味道一樣好",
    "kind": "word",
@@ -36030,8 +35839,8 @@
   },
   {
    "text": "お昼ごはん",
-   "ja": "お昼ご飯（おひるごはん）",
-   "kana": "お昼ご飯（おひるごはん）",
+   "ja": "お<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>",
+   "kana": "おひるごはん",
    "romaji": "o-hiru-go-han",
    "meaning": "午餐",
    "kind": "word",
@@ -36050,8 +35859,8 @@
   },
   {
    "text": "ひるま",
-   "ja": "昼間（ひるま）",
-   "kana": "昼間（ひるま）",
+   "ja": "<ruby>昼<rt>ひる</rt>間<rt>ま</rt></ruby>",
+   "kana": "ひるま",
    "romaji": "hiru-ma",
    "meaning": "白天（強調整段時間）",
    "kind": "word",
@@ -36069,8 +35878,8 @@
   },
   {
    "text": "ひるやすみ",
-   "ja": "昼休み（ひるやすみ）",
-   "kana": "昼休み（ひるやすみ）",
+   "ja": "<ruby>昼<rt>ひる</rt>休<rt>やす</rt></ruby>み",
+   "kana": "ひるやすみ",
    "romaji": "hiru-yasumi",
    "meaning": "午休、午休時間",
    "kind": "word",
@@ -36088,8 +35897,8 @@
   },
   {
    "text": "まひる",
-   "ja": "真昼（まひる）",
-   "kana": "真昼（まひる）",
+   "ja": "<ruby>真<rt>ま</rt>昼<rt>ひる</rt></ruby>",
+   "kana": "まひる",
    "romaji": "ma-hiru",
    "meaning": "正午、大白天（比 お昼 更強調「正中間」）",
    "kind": "word",
@@ -37941,8 +37750,8 @@
   },
   {
    "text": "ていしょく",
-   "ja": "定食(ていしょく)",
-   "kana": "定食(ていしょく)",
+   "ja": "<ruby>定<rt>てい</rt>食<rt>しょく</rt></ruby>",
+   "kana": "ていしょく",
    "romaji": "teishoku",
    "meaning": "套餐 — 主菜＋飯＋味海苔等的組合",
    "kind": "word",
@@ -37960,8 +37769,8 @@
   },
   {
    "text": "しょうがやき",
-   "ja": "生姜焼き(しょうがやき)",
-   "kana": "生姜焼き(しょうがやき)",
+   "ja": "<ruby>生<rt>しょう</rt>姜<rt>が</rt>焼<rt>や</rt></ruby>き",
+   "kana": "しょうがやき",
    "romaji": "shōgayaki",
    "meaning": "薑燒(豬肉)— 醬油＋生薑炒的豬肉",
    "kind": "word",
@@ -37979,8 +37788,8 @@
   },
   {
    "text": "ぶたバラ",
-   "ja": "豚バラ(ぶたバラ)",
-   "kana": "豚バラ(ぶたバラ)",
+   "ja": "<ruby>豚<rt>ぶた</rt></ruby>バラ",
+   "kana": "ぶたバラ",
    "romaji": "buta bara",
    "meaning": "豬五花肉(バラ＝肋條／五花)",
    "kind": "word",
@@ -37998,8 +37807,8 @@
   },
   {
    "text": "おおえび",
-   "ja": "大海老(おおえび)",
-   "kana": "大海老(おおえび)",
+   "ja": "<ruby>大<rt>おお</rt></ruby><ruby>海老<rt>えび</rt></ruby>",
+   "kana": "おおえび",
    "romaji": "ō-ebi",
    "meaning": "大蝦 — 大海老フライ＝炸大蝦(1本＝一隻)",
    "kind": "word",
@@ -38017,8 +37826,8 @@
   },
   {
    "text": "あじ",
-   "ja": "鯵(あじ)",
-   "kana": "鯵(あじ)",
+   "ja": "<ruby>鯵<rt>あじ</rt></ruby>",
+   "kana": "あじ",
    "romaji": "aji",
    "meaning": "竹筴魚 — 鯵フライ＝炸竹筴魚(1枚＝一片)",
    "kind": "word",
@@ -38036,8 +37845,8 @@
   },
   {
    "text": "あじのり",
-   "ja": "味海苔(あじのり)",
-   "kana": "味海苔(あじのり)",
+   "ja": "<ruby>味<rt>あじ</rt></ruby><ruby>海苔<rt>のり</rt></ruby>",
+   "kana": "あじのり",
    "romaji": "ajinori",
    "meaning": "調味海苔 — 這份定食固定附的小菜",
    "kind": "word",
@@ -38055,8 +37864,8 @@
   },
   {
    "text": "おおもり",
-   "ja": "大盛り(おおもり)",
-   "kana": "大盛り(おおもり)",
+   "ja": "<ruby>大<rt>おお</rt>盛<rt>も</rt></ruby>り",
+   "kana": "おおもり",
    "romaji": "ōmori",
    "meaning": "大份(飯量加大)— ご飯大盛り無料＝白飯加大免費",
    "kind": "word",
@@ -38074,8 +37883,8 @@
   },
   {
    "text": "ぜいこみ",
-   "ja": "税込(ぜいこみ)",
-   "kana": "税込(ぜいこみ)",
+   "ja": "<ruby>税<rt>ぜい</rt>込<rt>こみ</rt></ruby>",
+   "kana": "ぜいこみ",
    "romaji": "zeikomi",
    "meaning": "含稅 — 標的價格已含消費稅,不必再加",
    "kind": "word",
@@ -38085,6 +37894,11 @@
      "date": "2026-05-22",
      "href": "lessons/2026-05-22-katakana-menu.html",
      "title": "菜單上的片假名"
+    },
+    {
+     "date": "2026-06-26",
+     "href": "lessons/2026-06-26-momo-fruit.html",
+     "title": "水果攤日語"
     }
    ],
    "tags": [
@@ -38400,28 +38214,9 @@
    ]
   },
   {
-   "text": "せんせい",
-   "ja": "先生（せんせい）",
-   "kana": "先生（せんせい）",
-   "romaji": "sensei",
-   "meaning": "老師",
-   "kind": "word",
-   "form": "word",
-   "lessons": [
-    {
-     "date": "2026-05-13",
-     "href": "lessons/2026-05-13-onyomi-sensei.html",
-     "title": "音讀入門"
-    }
-   ],
-   "tags": [
-    "學校・工作"
-   ]
-  },
-  {
    "text": "がくせい",
-   "ja": "学生（がくせい）",
-   "kana": "学生（がくせい）",
+   "ja": "<ruby>学<rt>がく</rt></ruby><ruby>生<rt>せい</rt></ruby>",
+   "kana": "がくせい",
    "romaji": "gakusei",
    "meaning": "學生",
    "kind": "word",
@@ -38439,8 +38234,8 @@
   },
   {
    "text": "りゅうがくせい",
-   "ja": "留学生（りゅうがくせい）",
-   "kana": "留学生（りゅうがくせい）",
+   "ja": "<ruby>留<rt>りゅう</rt>学<rt>がく</rt></ruby><ruby>生<rt>せい</rt></ruby>",
+   "kana": "りゅうがくせい",
    "romaji": "ryūgakusei",
    "meaning": "留學生",
    "kind": "word",
@@ -39275,6 +39070,11 @@
      "date": "2026-05-09",
      "href": "lessons/2026-05-09-dakuten-sokuon.html",
      "title": "日文基礎 - 濁音、半濁音、促音"
+    },
+    {
+     "date": "2026-06-28",
+     "href": "lessons/2026-06-28-tokyo-life-vocab.html",
+     "title": "東京生活單字"
     }
    ],
    "grammar": [
@@ -39439,6 +39239,11 @@
      "date": "2026-05-08",
      "href": "lessons/2026-05-08-wa-row.html",
      "title": "日文 わ行 + ん 練習"
+    },
+    {
+     "date": "2026-05-13",
+     "href": "lessons/2026-05-13-onyomi-sensei.html",
+     "title": "音讀入門"
     },
     {
      "date": "2026-08-03",
@@ -40188,6 +39993,11 @@
      "date": "2026-05-05",
      "href": "lessons/2026-05-05-ma-row.html",
      "title": "日文 ま行 練習"
+    },
+    {
+     "date": "2026-06-26",
+     "href": "lessons/2026-06-26-momo-fruit.html",
+     "title": "水果攤日語"
     }
    ],
    "tags": [

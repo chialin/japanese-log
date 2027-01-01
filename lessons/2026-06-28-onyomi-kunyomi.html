@@ -35,6 +35,8 @@
 /* 音訓對比卡片 */
 .reading-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px;}
 .r-col{border:1px solid var(--line);border-radius:6px;padding:16px;background:rgba(255,255,255,.55);}
+/* word-item 是橫排，這裡要跟右邊的訓讀卡一樣由上往下排，不然標音和漢字徽章會把欄位擠扁 */
+.r-col.word-item{display:block;padding:16px;}
 .r-col.on{border-top:3px solid var(--accent);}
 .r-col.kun{border-top:3px solid var(--accent-soft);}
 .r-label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:8px;font-family:'Cormorant Garamond',serif;font-style:italic;}
@@ -140,14 +142,14 @@
       <div class="r-label">音読み</div>
       <div class="r-kana">つう</div>
       <div class="r-romaji">tsū</div>
-      <div class="r-example"><em>通学路</em>（つうがくろ）<br>通勤（つうきん）</div>
+      <div class="r-example"><em><ruby>通<rt>つう</rt>学<rt>がく</rt>路<rt>ろ</rt></ruby></em><br><ruby>通<rt>つう</rt>勤<rt>きん</rt></ruby></div>
       <button class="play-btn" aria-label="播放">▶</button>
     </div>
     <div class="r-col kun">
       <div class="r-label">訓読み</div>
       <div class="r-kana">とお・かよ</div>
       <div class="r-romaji">tō · kayo</div>
-      <div class="r-example"><em>通る</em>（とおる）通過<br><em>通う</em>（かよう）往返通勤</div>
+      <div class="r-example"><em><ruby>通<rt>とお</rt></ruby>る</em>　通過<br><em><ruby>通<rt>かよ</rt></ruby>う</em>　往返通勤</div>
     </div>
   </div>
 
@@ -165,14 +167,14 @@
       <div class="r-label">音読み</div>
       <div class="r-kana">がく</div>
       <div class="r-romaji">gaku</div>
-      <div class="r-example"><em>学校</em>（がっこう）學校<br><em>通学路</em>（つうがくろ）</div>
+      <div class="r-example"><em><ruby>学<rt>がっ</rt>校<rt>こう</rt></ruby></em>　學校<br><em><ruby>通<rt>つう</rt>学<rt>がく</rt>路<rt>ろ</rt></ruby></em></div>
       <button class="play-btn" aria-label="播放">▶</button>
     </div>
     <div class="r-col kun word-item" data-text="まなぶ">
       <div class="r-label">訓読み</div>
       <div class="r-kana">まな</div>
       <div class="r-romaji">mana</div>
-      <div class="r-example"><em>学ぶ</em>（まなぶ）學習<br>（後面接ぶ，是訓読み）</div>
+      <div class="r-example"><em><ruby>学<rt>まな</rt></ruby>ぶ</em>　學習<br>（後面接ぶ，是訓読み）</div>
       <button class="play-btn" aria-label="播放">▶</button>
     </div>
   </div>
@@ -191,14 +193,14 @@
       <div class="r-label">音読み</div>
       <div class="r-kana">こう</div>
       <div class="r-romaji">kō</div>
-      <div class="r-example"><em>高円寺</em>（こうえんじ）<br>高校（こうこう）高中</div>
+      <div class="r-example"><em><ruby>高<rt>こう</rt>円<rt>えん</rt>寺<rt>じ</rt></ruby></em><br><ruby>高<rt>こう</rt>校<rt>こう</rt></ruby>　高中</div>
       <button class="play-btn" aria-label="播放">▶</button>
     </div>
     <div class="r-col kun word-item" data-text="たかい">
       <div class="r-label">訓読み</div>
       <div class="r-kana">たか</div>
       <div class="r-romaji">taka</div>
-      <div class="r-example"><em>高い</em>（たかい）貴的・高的<br>（後面接い，是訓読み）</div>
+      <div class="r-example"><em><ruby>高<rt>たか</rt></ruby>い</em>　貴的・高的<br>（後面接い，是訓読み）</div>
       <button class="play-btn" aria-label="播放">▶</button>
     </div>
   </div>
@@ -217,14 +219,14 @@
       <div class="r-label">音読み</div>
       <div class="r-kana">あん</div>
       <div class="r-romaji">an</div>
-      <div class="r-example"><em>安心</em>（あんしん）放心<br>安全（あんぜん）安全</div>
+      <div class="r-example"><em><ruby>安<rt>あん</rt>心<rt>しん</rt></ruby></em>　放心<br><ruby>安<rt>あん</rt>全<rt>ぜん</rt></ruby>　安全</div>
       <button class="play-btn" aria-label="播放">▶</button>
     </div>
     <div class="r-col kun word-item" data-text="やすい">
       <div class="r-label">訓読み</div>
       <div class="r-kana">やす</div>
       <div class="r-romaji">yasu</div>
-      <div class="r-example"><em>安い</em>（やすい）便宜的<br>（後面接い，是訓読み）</div>
+      <div class="r-example"><em><ruby>安<rt>やす</rt></ruby>い</em>　便宜的<br>（後面接い，是訓読み）</div>
       <button class="play-btn" aria-label="播放">▶</button>
     </div>
   </div>
@@ -243,14 +245,14 @@
       <div class="r-label">音読み</div>
       <div class="r-kana">じょう・か</div>
       <div class="r-romaji">jō · ka</div>
-      <div class="r-example"><em>乗車</em>（じょうしゃ）上車<br><em>降車</em>（こうしゃ）下車</div>
+      <div class="r-example"><em><ruby>乗<rt>じょう</rt>車<rt>しゃ</rt></ruby></em>　上車<br><em><ruby>降<rt>こう</rt>車<rt>しゃ</rt></ruby></em>　下車</div>
       <button class="play-btn" aria-label="播放">▶</button>
     </div>
     <div class="r-col kun">
       <div class="r-label">訓読み</div>
       <div class="r-kana">のぼ・くだ</div>
       <div class="r-romaji">nobo · kuda</div>
-      <div class="r-example"><em>上り</em>（のぼり）往都心<br><em>下り</em>（くだり）離都心</div>
+      <div class="r-example"><em><ruby>上<rt>のぼ</rt></ruby>り</em>　往都心<br><em><ruby>下<rt>くだ</rt></ruby>り</em>　離都心</div>
     </div>
   </div>
 

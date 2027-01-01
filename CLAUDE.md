@@ -352,6 +352,8 @@ Speed slider: `0.5x` to `1.2x`, default **`0.8x`** (slightly slower for learning
 * 不依賴事後 JS 腳本轉換，維持靜態 HTML 直出的架構。
 * `<rt>` 一律標示**平假名 (Hiragana)**，字型顏色由 CSS (`var(--accent)`) 統一發揮調控。
 * **ruby / rt 的樣式統一寫在 [shared.css](shared.css)**（`ruby{margin-inline:.25em;line-height:2.1}`、`rt{font-size:.55em;letter-spacing:-.02em}`），舊頁 `<style>` 裡殘留的同名規則會被後載入的 shared.css 蓋掉，新頁不必再抄一份。
+* **讀音只標在漢字上方，不要再用括號寫一次**（2027-01-01 起）：單字卡、例句、句型卡、標題寫 `<ruby>丁<rt>てい</rt>寧<rt>ねい</rt></ruby>な<ruby>仕<rt>し</rt>事<rt>ごと</rt></ruby>`，不寫「丁寧な仕事（ていねいな しごと）」。
+  這種括號會跟著進單語帳和複習題目。中文解說裡順帶提到某個字的讀音，例如「今年（ことし）」，可以用括號。
 * **讀音要逐段對齊，不要整串壓在一個 base 上**——rt 比 base 寬時會往兩側溢出去擠到鄰字。
   例：`<ruby>18<rt>じゅうはっ</rt>歳<rt>さい</rt></ruby>`、`<ruby>29<rt>にじゅうきゅう</rt>分<rt>ふん</rt></ruby>`，
   而不是 `<ruby>18歳<rt>じゅうはっさい</rt></ruby>` 或把數字留在 ruby 外面（`29<ruby>分<rt>にじゅうきゅうふん</rt></ruby>`）。

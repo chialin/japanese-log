@@ -23,6 +23,16 @@ function rubyProblem(ja) {
   return '';
 }
 
+// 複習 app 拿「意思」開頭那一小段當中文題目，所以要先寫中文翻譯，說明放在「 — 」後面。
+// 開頭就是文法、發音說明，或根本沒有中文的，題目會變成「超口語版」「講哪一天做」這種看不懂的話
+const EXPLAIN = /口語|常體|敬體|丁寧體|丁寧形|禮貌形|辭書形|[てた]形|ます形|音變|促音|長音|連濁|助詞|動詞|形容詞|否定形|過去式|句型|講哪|[前後]面[要直]?[接加用]/;
+export function meaningProblem(meaning) {
+  const text = meaning.replace(/<[^>]+>/g, '').replace(/^\d\d\s+[^\s—（]*[ぁ-ヺ][^\s—（]*（[^（）]*）\s*—\s*/, '');   // 有一課開頭是「02 食べない（非過去・否定）— 」
+  const first = text.replace(/（[^（）]*）/g, '').split(/—|[。？！?!，、；：／/]/)[0].trim();
+  if (!/[\p{Script=Han}A-Za-z0-9]/u.test(first)) return '意思開頭沒有中文翻譯';
+  return EXPLAIN.test(first) ? `意思開頭是說明「${first}」，要先寫中文翻譯，說明放在「 — 」後面` : '';
+}
+
 export function checkVocab(data, { lessonExists = () => true } = {}) {
   const words = data?.words;
   if (!Array.isArray(words) || !words.length) return ['題庫是空的，或不是 { words: [...] } 的格式'];
@@ -46,6 +56,7 @@ export function checkVocab(data, { lessonExists = () => true } = {}) {
       if (!isText(l?.href) || !lessonExists(l.href)) bad(`找不到課程頁：${l?.href}`);
     }
     if (isText(w?.ja)) { const p = rubyProblem(w.ja); if (p) bad(p); }
+    if (isText(w?.meaning) && !/→/.test(w?.ja || '')) { const p = meaningProblem(w.meaning); if (p) bad(p); }   // 改錯題的意思本來就是解說，不會出現在題目上
     if (lessons[0]?.date >= STRICT_FROM && !/→/.test(w?.ja || '') && /\p{Script=Han}/u.test(w?.kana || '')) bad('漢字沒有標讀音');
 
     const key = `${w?.text}|${w?.kana}`;

@@ -40,3 +40,9 @@ test('只有拍子格的卡也有日文和假名', () => {
   assert.deepEqual([a.ja, a.kana], ['たまに', 'たまに']);
   assert.deepEqual([b.ja, b.kana], ['<ruby>全く<rt>まったく</rt></ruby>', 'まったく']);
 });
+
+test('意思要先寫中文翻譯，不能一開頭就是說明', () => {
+  for (const m of ['超口語版 — 朋友間最常講', '講哪一天做，日子後面用 に', '促音音變（じゅうはち ＋ さい）', '（常體）— です']) assert.match(check({ meaning: m }).join('\n'), /意思開頭/, m);
+  for (const m of ['12 月 31 日吃蕎麥麵 — 講哪一天做，日子後面用 に', '18 歲 — 促音音變', '肚子餓了（常體）／丁寧體＝お腹が空きました', '02 食べない（非過去・否定）— 我不吃肉', 'YouTube']) assert.deepEqual(check({ meaning: m }), [], m);
+  assert.deepEqual(check({ ja: '寒いでした → 寒かったです', meaning: 'い形容詞，時態在 寒い 身上' }), []);
+});

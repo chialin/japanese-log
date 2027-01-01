@@ -19,7 +19,7 @@ window.JTalk = (function () {
   const AUDIO_ORIGIN = 'https://audio.nihongo.chialin.me';
   const AUDIO_BASE = AUDIO_ORIGIN + '/mayu/';
   // 同名的音檔換過聲音就加一，不然瀏覽器會用存了一年的舊檔（2：漏換的 94 個音檔，從 VOICEVOX 換成 Azure）
-  const AUDIO_VER = '2';
+  const AUDIO_VER = '3';
 
   // 先跟音檔網域建立連線，第一次按播放時不用等
   try {

@@ -12,6 +12,7 @@
 
 import { readFile, writeFile } from 'node:fs/promises';
 import { scanLessons } from './lib/vocab-scan.mjs';
+import { readYomi } from './lib/yomi.mjs';
 
 export const slugOf = (href) => href.replace(/^.*\//, '').replace(/\.html$/, '');
 
@@ -77,8 +78,9 @@ if (process.argv[1] && process.argv[1].endsWith('build-vocab.mjs')) {
   const badGrammar = [...new Set(records.flatMap((r) => r.grammar || []).filter((g) => !grammarSlugs.has(g)))];
 
   const tagMap = await readJson('data/vocab-tags.json', {});
-  const untagged = [];
+  const untagged = [], yomi = readYomi();
   for (const w of words) {
+    if (yomi.has(w.text)) w.say = yomi.get(w.text);   // 唸的時候改用假名（複習 app 用）；text 是進度的編號，不能改
     w.tags = tagMap[w.text] ?? (w.kind === 'phrase' ? ['問候・句型'] : []);
     if (!w.tags.length) untagged.push(w.text);
   }

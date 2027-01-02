@@ -48,6 +48,7 @@ import { createHash } from 'node:crypto';
 import { spawn, spawnSync, execFileSync } from 'node:child_process';
 import path from 'node:path';
 import { homedir } from 'node:os';
+import { readYomi } from './lib/yomi.mjs';
 
 // 用 127.0.0.1 而非 localhost：Node fetch 會把 localhost 解析成 IPv6 ::1，
 // 但 VOICEVOX engine 只監聽 IPv4，會導致連線失敗。
@@ -248,12 +249,13 @@ async function collectTexts() {
     if (e.endsWith('.html') && e !== 'index.html') files.push(e);
   }
 
+  const yomi = readYomi(); // 單獨唸會唸錯的漢字，改做假名的音檔
   const texts = new Map(); // text → list of files
   for (const file of files) {
     const html = await readFile(path.join(ROOT, file), 'utf8');
     const matches = html.matchAll(/data-text="([^"]+)"/g);
     for (const m of matches) {
-      const text = decodeHtmlEntities(m[1]);
+      const raw = decodeHtmlEntities(m[1]), text = yomi.get(raw) ?? raw;
       if (!texts.has(text)) texts.set(text, []);
       texts.get(text).push(file);
     }
@@ -491,5 +493,5 @@ if (readingWarnings.length) {
     console.log(`   ${text}：${warning}`);
     console.log(`      → ${[...files].join(', ')}（${filename}）`);
   }
-  console.log('   唸錯的話：把該頁的 data-text 改成假名，刪掉上面的 mp3，再跑一次。');
+  console.log('   唸錯的話：把那個字加進 js/tts.js 的 YOMI，再跑一次。');
 }

@@ -257,8 +257,9 @@ app 只讀這裡的 `data/vocab.json`、`data/quiz.json`、`js/book-data.js`、`
    免費方案每分鐘最多 20 次請求，腳本一句隔 3.2 秒；新課幾十句約兩三分鐘。
 3. 跑 `node scripts/upload-audio.mjs` 上傳新檔到 R2（只傳沒傳過的，記在 `.cache/audio-uploaded-mayu.txt`）。
    需要先 `npx wrangler login` 過一次。**上傳完才 push 課程頁**，不然線上會退回機器音。
-4. 聽一下短字有沒有唸錯漢字。唸錯就把該頁 `data-text` 改成假名、刪掉本機那個 mp3、重跑 1～3。
-   重生同一句會覆寫 R2 上的同名檔，但線上快取一年，**要換掉已上線的音，改 data-text（檔名就會變）比較可靠**。
+4. 聽一下短字有沒有唸錯漢字。唸錯就把那個字和假名加進 `js/tts.js` 的 `YOMI`，重跑 1～3 和 `build-all.sh`
+   （2027-01-02 起；**不要改 `data-text`**，複習進度用它當編號，改了那個字會變回沒學過）。單獨一個漢字最容易唸錯：Azure 把 壁 唸成 へき、道 唸成 どう。
+   重生同一句會覆寫 R2 上的同名檔，但線上快取一年，**要換掉已上線的音，讓檔名變（加進 `YOMI`）比較可靠**。
 - **要指定重音的句子不交給 Azure**（2026-12-21 起）：Azure 可以標日語重音（SSML `phoneme`，`alphabet="sapi"`，片假名加 `'` 或 `+`），但只當參考、不保證照做（2027-01-01 實測 Mayu 的 箸が 標了 は 還是不夠高；Scarlett 聽過後決定維持 VOICEVOX），
   講重音的課裡用來比較的音檔（箸が／橋が／端が 這種），列進 `data/accent-audio.json`（`text` 是 data-text，
   `kana` 用 AquesTalk 記法：`'` 放在重音那一拍後面，平板型放在片語最後一拍後面，`/` 分開片語，長音寫 ティイ 不寫 ー），
@@ -274,7 +275,7 @@ app 只讀這裡的 `data/vocab.json`、`data/quiz.json`、`js/book-data.js`、`
 1. 照常寫課程頁、跑 `build-all.sh`、commit。
 2. 跑 `node scripts/generate-audio.mjs --cloud --dry-run` 看缺哪些，再跑 `node scripts/generate-audio.mjs --cloud` 生成並上傳，
    不用跑 `upload-audio.mjs`。一句隔 3.2 秒，每天最多 500 句。
-3. push 到 `claude/...` 工作分支，請 Scarlett 在預覽網址聽過短字再合併進 `main`。唸錯就改 `data-text`（檔名會變）再跑一次；
+3. push 到 `claude/...` 工作分支，請 Scarlett 在預覽網址聽過短字再合併進 `main`。唸錯就加進 `js/tts.js` 的 `YOMI` 再跑一次；
    這個模式不能覆寫或刪除線上的音檔。
 4. 列在 `data/accent-audio.json` 的句子要用 VOICEVOX，`--cloud` 會跳過並列出來，回 Mac 再做。
 5. 如果 `--cloud` 連不上或不認得通行碼，**只 push 到工作分支、不要合併**，把分支名告訴 Scarlett，回 Mac 做音檔。
